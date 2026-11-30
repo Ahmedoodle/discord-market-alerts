@@ -4,7 +4,14 @@
   "premarket_tickers": {},
   "regular_tickers": {},
   "afterhours_tickers": {},
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "SOL-USD": {
+      "last_price": 71.76,
+      "history": [
+        "+2.08%"
+      ]
+    }
+  },
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -93768,18 +93775,28 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/spacex-buys-tesla-30-premium-022502130.html",
     "title_ifspacexbuysteslaata30premiuma10000teslastakewouldturnintothismanyspacexshares_2026-11-29",
     "link_https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html?.tsrc=rss",
-    "title_asianmarketsextendgainsastechfirmsbuildonrecovery_2026-11-29"
+    "title_asianmarketsextendgainsastechfirmsbuildonrecovery_2026-11-29",
+    "link_https://finance.yahoo.com/markets/stocks/articles/west-african-resources-2-australian-031140789.html",
+    "title_westafricanresourcesand2australianpennystockstowatch_2026-11-29",
+    "link_https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html",
+    "title_operationalrisktoaustralianfinancialsystemrisingrbasays_2026-11-29",
+    "link_https://finance.yahoo.com/technology/ai/articles/amazon-prepares-sell-ai-chips-031419537.html",
+    "title_amazonpreparestosellitsaichipstoexternalcustomershereshowtrainiumstacksupagainstgoogletpusandnvidiaverarubins_2026-11-29",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-one-billionaire-tech-investor-030502265.html",
+    "title_whyonebillionairetechinvestorwasloadinguponthesemagnificentsevenstocks_2026-11-29",
+    "link_https://finance.yahoo.com/markets/stocks/articles/americans-takes-2-3-million-030840980.html",
+    "title_americanssayittakes23milliontobewealthykevinolearysmagicnumberismuchhigher_2026-11-29"
   ],
   "stats_today": {
-    "news_dispatches": 255,
-    "price_fires": 10,
+    "news_dispatches": 259,
+    "price_fires": 11,
     "earnings_cards": 310,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 42159,
-    "price_fires": 13471,
+    "news_dispatches": 42163,
+    "price_fires": 13472,
     "earnings_cards": 1310,
     "options_radars": 1254,
     "options_setups": 26400
