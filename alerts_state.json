@@ -1334,9 +1334,10 @@
       ]
     },
     "MSTR": {
-      "last_price": 81.1,
+      "last_price": 82.0,
       "history": [
-        "+1.95%"
+        "+1.95%",
+        "+3.08%"
       ]
     },
     "IBIT": {
@@ -1363,14 +1364,21 @@
       "history": [
         "+1.01%"
       ]
+    },
+    "BLSH": {
+      "last_price": 19.11,
+      "history": [
+        "+1.92%"
+      ]
     }
   },
   "crypto_tickers": {
     "SOL-USD": {
-      "last_price": 70.15,
+      "last_price": 71.75,
       "history": [
         "+2.08%",
-        "-2.60%"
+        "-2.60%",
+        "+1.86%"
       ]
     },
     "ETH-USD": {
@@ -97532,18 +97540,54 @@
     "link_https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss",
     "title_isoversupplycontributingtorisinggpupricesfallingtokencosts_2026-11-30",
     "link_https://finance.yahoo.com/video/us-warns-firms-deterioration-chinas-205940348.html?.tsrc=rss",
-    "title_uswarnsfirmsofdeteriorationinchinasinvestmentclimate_2026-11-30"
+    "title_uswarnsfirmsofdeteriorationinchinasinvestmentclimate_2026-11-30",
+    "link_https://finance.yahoo.com/markets/options/articles/bought-fund-65-without-realizing-224337110.html",
+    "title_boughtafundat65withoutrealizingitwasleveragedthese3etfsgiveyouthesamemarketwithoutthedailyreset_2026-11-30",
+    "link_https://finance.yahoo.com/m/7e5a147d-cb4d-3fb5-bf26-fd6cfd3fe9d7/oil-settles-mixed-as-traders.html",
+    "title_oilsettlesmixedastradersassessopecdecisionsupplyoutlook_2026-11-30",
+    "link_https://finance.yahoo.com/m/eb79fb5e-734f-37de-b824-c841584d71ee/oil-futures-settles-mixed-as.html",
+    "title_oilfuturessettlesmixedasmarketconsidersopecdecision_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/apple-inc-aapl-officially-12-224514330.html",
+    "title_appleincaaplisofficiallythe12stockamonghedgefunds_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/visa-inc-v-officially-8-224308773.html",
+    "title_visaincvisofficiallythe8stockamonghedgefunds_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-officially-9-224318320.html",
+    "title_mastercardincorporatedmaisofficiallythe9stockamonghedgefunds_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-officially-11-stock-224443401.html",
+    "title_broadcomavgoisofficiallythe11stockamonghedgefunds_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-stock-slides-214502342.html",
+    "title_johnsonjohnsonjnjstockslidesasmarketrisesfactstoknowbeforeyoutrade_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-officially-224616709.html",
+    "title_jpmorganchasecojpmisofficiallythe15stockamonghedgefunds_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-officially-224539707.html",
+    "title_advancedmicrodevicesamdisofficiallythe13stockamonghedgefunds_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/adobe-systems-adbe-stock-drops-214502551.html",
+    "title_adobesystemsadbestockdropsdespitemarketgainsimportantfactstonote_2026-11-30",
+    "link_https://finance.yahoo.com/markets/world-indices/articles/p-dow-jones-indices-msci-223900664.html",
+    "title_spdowjonesindicesandmsciannouncerevisionstotheglobalindustryclassificationstandardgicsstructurein2028_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-officially-10-224340092.html",
+    "title_microntechnologymuisofficiallythe10stockamonghedgefunds_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-synopsys-snps-outpaced-stock-214503668.html",
+    "title_whysynopsyssnpsoutpacedthestockmarkettoday_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/lululemon-lulu-stock-falls-amid-214503873.html",
+    "title_lululemonlulustockfallsamidmarketuptickwhatinvestorsneedtoknow_2026-11-30",
+    "link_https://finance.yahoo.com/technology/ai/articles/marvell-vs-credo-technology-either-214600417.html",
+    "title_marvellvscredotechnologyiseitheraistockabuyasearningsapproach_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/intel-corporation-intc-officially-7-224239708.html",
+    "title_intelcorporationintcisofficiallythe7stockamonghedgefunds_2026-11-30",
+    "link_https://finance.yahoo.com/video/coreweave-kicks-off-sale-4-173653103.html?.tsrc=rss",
+    "title_coreweavekicksoffsaleof43billionloantiedtometa_2026-11-30"
   ],
   "stats_today": {
-    "news_dispatches": 936,
-    "price_fires": 334,
+    "news_dispatches": 946,
+    "price_fires": 337,
     "earnings_cards": 310,
     "options_radars": 13,
     "options_setups": 1300
   },
   "stats_lifetime": {
-    "news_dispatches": 43106,
-    "price_fires": 13806,
+    "news_dispatches": 43116,
+    "price_fires": 13809,
     "earnings_cards": 1310,
     "options_radars": 1267,
     "options_setups": 27700
