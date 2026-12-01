@@ -1,6 +1,6 @@
 {
   "stock_session_date": "2026-11-30",
-  "crypto_session_date": "2026-11-30",
+  "crypto_session_date": "2026-12-01",
   "premarket_tickers": {
     "SI=F": {
       "last_price": 43.565,
@@ -1405,9 +1405,10 @@
       ]
     },
     "DASH": {
-      "last_price": 170.0,
+      "last_price": 168.2651,
       "history": [
-        "+1.12%"
+        "+1.12%",
+        "+0.09%"
       ]
     },
     "ARM": {
@@ -1427,43 +1428,33 @@
       "history": [
         "+1.40%"
       ]
-    }
-  },
-  "crypto_tickers": {
-    "SOL-USD": {
-      "last_price": 71.75,
+    },
+    "AVGO": {
+      "last_price": 329.0,
       "history": [
-        "+2.08%",
-        "-2.60%",
-        "+1.86%"
+        "+1.45%"
       ]
     },
-    "ETH-USD": {
-      "last_price": 1636.23,
+    "DXCM": {
+      "last_price": 83.4,
       "history": [
-        "+2.37%",
-        "-1.22%"
+        "+1.08%"
       ]
     },
-    "XRP-USD": {
-      "last_price": 0.9417,
+    "ZS": {
+      "last_price": 253.3245,
       "history": [
-        "+2.33%"
+        "-2.74%"
       ]
     },
-    "LINK-USD": {
-      "last_price": 9.074,
+    "NBIS": {
+      "last_price": 96.5,
       "history": [
-        "-2.07%"
-      ]
-    },
-    "BTC-USD": {
-      "last_price": 58448.31,
-      "history": [
-        "-2.44%"
+        "+1.23%"
       ]
     }
   },
+  "crypto_tickers": {},
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -97683,18 +97674,34 @@
     "link_https://finance.yahoo.com/video/nfibs-wade-impact-small-business-223155836.html?.tsrc=rss",
     "title_nfibswadeonimpactofsmallbusinesssaturday_2026-11-30",
     "link_https://finance.yahoo.com/markets/stocks/articles/brookfield-renewable-named-among-td-230821404.html?.tsrc=rss",
-    "title_brookfieldrenewablenamedamongtdcowensbeststockideasfor2027_2026-11-30"
+    "title_brookfieldrenewablenamedamongtdcowensbeststockideasfor2027_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/stock-picks-billionaires-love-204941647.html",
+    "title_stockpicksthatbillionaireslove_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-names-ceo-232015629.html",
+    "title_homedepothdnamesnewceocfoandcoo_2026-11-30",
+    "link_https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-gains.html",
+    "title_stockmarkettodaydowgainsasalphabetsurgesbillackmanmakesthisbullishcalllivecoverage_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-built-handle-231904162.html",
+    "title_3usstocksbuilttohandlehigherratesbetterthanmost_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-microchip-technology-mchp-spinning-231607879.html",
+    "title_whyismicrochiptechnologymchpspinningoffdcsandraisingguidance_2026-11-30",
+    "link_https://finance.yahoo.com/markets/crypto/articles/could-buying-bitcoin-under-60-230925887.html",
+    "title_couldbuyingbitcoinunder60000setyouupforlifein10years_2026-11-30",
+    "link_https://finance.yahoo.com/markets/crypto/articles/ethereum-price-prediction-thin-volumes-183945653.html?.tsrc=rss",
+    "title_ethereumpricepredictionthinvolumesincreaseoddsofabreakoutbelow15k_2026-11-30",
+    "link_https://myfirstmillion.videonest.co/videos/2509689/why-moving-fast-is-the-secret-aJRtLCdOT4?.tsrc=rss",
+    "title_whymovingfastisthesecret_2026-11-30"
   ],
   "stats_today": {
-    "news_dispatches": 962,
-    "price_fires": 349,
+    "news_dispatches": 965,
+    "price_fires": 354,
     "earnings_cards": 310,
     "options_radars": 13,
     "options_setups": 1300
   },
   "stats_lifetime": {
-    "news_dispatches": 43132,
-    "price_fires": 13821,
+    "news_dispatches": 43135,
+    "price_fires": 13826,
     "earnings_cards": 1310,
     "options_radars": 1267,
     "options_setups": 27700
