@@ -1467,7 +1467,14 @@
       ]
     }
   },
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "SOL-USD": {
+      "last_price": 73.5,
+      "history": [
+        "+2.42%"
+      ]
+    }
+  },
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -97803,18 +97810,42 @@
     "link_https://www.thestreet.com/crypto/technology/ethereum-races-2029-deadline-to-protect-your-wallet?.tsrc=rss",
     "title_ethereumraces2029deadlinetoprotectyourwallet_2026-11-30",
     "link_https://finance.yahoo.com/markets/stocks/articles/3-canadian-dividend-stocks-yields-010831183.html?.tsrc=rss",
-    "title_3canadiandividendstockswithyieldsover3_2026-11-30"
+    "title_3canadiandividendstockswithyieldsover3_2026-11-30",
+    "link_https://finance.yahoo.com/m/5d63ffd4-5d88-38f0-a7fe-9f52249b9570/gold-slips-on-stronger.html",
+    "title_goldslipsonstrongerdollarhawkishfedexpectations_2026-11-30",
+    "link_https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-pause-dollar-supported-020339209.html",
+    "title_asiastockspausedollarsupportedasaifedrisksinfocus_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/market-just-gave-gains-market-021602535.html",
+    "title_themarketjustgaveupallofitsgainsfromthisyearisamarketcrasharoundthecorner_2026-11-30",
+    "link_https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html",
+    "title_mostasianstocksriseastradersbuildontechrebound_2026-11-30",
+    "link_https://finance.yahoo.com/m/a2b4d3b6-0888-3d28-a993-b0595eaf12fa/%E2%80%98i%E2%80%99m-not-stopping%E2%80%99%3A.html",
+    "title_imnotstoppinglouisianasgovernorgoesallinondatacenters_2026-11-30",
+    "link_https://finance.yahoo.com/technology/ai/articles/does-visa-v-90-jump-020841702.html",
+    "title_whatdoesvisav90jumpinaicyberattacksmeanformerchants_2026-11-30",
+    "link_https://finance.yahoo.com/media-advertising/articles/visa-unveils-visa-marketing-360-020000519.html",
+    "title_visaunveilsvisamarketing360enablinghyperpersonalisedcustomerengagementforclientsinasiapacific_2026-11-30",
+    "link_https://finance.yahoo.com/small-business/articles/amazon-walmart-target-face-troubling-020300298.html",
+    "title_amazonwalmartandtargetfaceatroublingtheftproblem_2026-11-30",
+    "link_https://finance.yahoo.com/technology/ai/articles/3-software-stocks-riding-ai-020900933.html",
+    "title_3softwarestocksridingaidemandbeyondnvidiastock_2026-11-30",
+    "link_https://finance.yahoo.com/m/c783eda1-773f-334b-962b-0b14b882781f/the-nasdaq-had-a-terrible.html",
+    "title_thenasdaqhadaterriblenovemberhowthistechstockbuckedthetrend_2026-11-30",
+    "link_https://www.barchart.com/story/news/9062979/warmer-us-weather-forecasts-push-nat-gas-prices-lower?.tsrc=rss",
+    "title_warmerusweatherforecastspushnatgaspriceslower_2026-11-30",
+    "link_https://www.bisnow.com/news/national/data-center-development/canadas-data-center-boom-is-finally-here-but-the-rules-are-changing?.tsrc=rss",
+    "title_canadasdatacenterboomisfinallyherebuttherulesarechanging_2026-11-30"
   ],
   "stats_today": {
-    "news_dispatches": 994,
-    "price_fires": 357,
+    "news_dispatches": 1001,
+    "price_fires": 358,
     "earnings_cards": 310,
     "options_radars": 13,
     "options_setups": 1300
   },
   "stats_lifetime": {
-    "news_dispatches": 43164,
-    "price_fires": 13829,
+    "news_dispatches": 43171,
+    "price_fires": 13830,
     "earnings_cards": 1310,
     "options_radars": 1267,
     "options_setups": 27700
