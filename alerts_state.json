@@ -1,7 +1,134 @@
 {
   "stock_session_date": "2026-12-01",
   "crypto_session_date": "2026-12-01",
-  "premarket_tickers": {},
+  "premarket_tickers": {
+    "SI=F": {
+      "last_price": 44.14,
+      "history": [
+        "+2.85%"
+      ]
+    },
+    "CL=F": {
+      "last_price": 83.6,
+      "history": [
+        "+1.46%"
+      ]
+    },
+    "BZ=F": {
+      "last_price": 89.27,
+      "history": [
+        "-6.68%"
+      ]
+    },
+    "NG=F": {
+      "last_price": 3.448,
+      "history": [
+        "+1.92%"
+      ]
+    },
+    "SLV": {
+      "last_price": 39.37,
+      "history": [
+        "+1.47%"
+      ]
+    },
+    "USO": {
+      "last_price": 139.49,
+      "history": [
+        "+1.47%"
+      ]
+    },
+    "BNO": {
+      "last_price": 60.44,
+      "history": [
+        "+1.73%"
+      ]
+    },
+    "IBIT": {
+      "last_price": 34.45,
+      "history": [
+        "+4.65%"
+      ]
+    },
+    "ETHA": {
+      "last_price": 38.25,
+      "history": [
+        "+3.91%"
+      ]
+    },
+    "AVGO": {
+      "last_price": 328.61,
+      "history": [
+        "+1.33%"
+      ]
+    },
+    "AMD": {
+      "last_price": 432.06,
+      "history": [
+        "+1.00%"
+      ]
+    },
+    "PANW": {
+      "last_price": 392.22,
+      "history": [
+        "-2.91%"
+      ]
+    },
+    "LRCX": {
+      "last_price": 200.3,
+      "history": [
+        "+1.12%"
+      ]
+    },
+    "CRWD": {
+      "last_price": 227.85,
+      "history": [
+        "-3.14%"
+      ]
+    },
+    "MRVL": {
+      "last_price": 146.56,
+      "history": [
+        "+1.12%"
+      ]
+    },
+    "SMCI": {
+      "last_price": 24.08,
+      "history": [
+        "+1.26%"
+      ]
+    },
+    "ARM": {
+      "last_price": 173.4,
+      "history": [
+        "+1.21%"
+      ]
+    },
+    "MSTR": {
+      "last_price": 85.55,
+      "history": [
+        "+7.54%"
+      ]
+    },
+    "IREN": {
+      "last_price": 15.08,
+      "history": [
+        "+1.28%"
+      ]
+    },
+    "BLSH": {
+      "last_price": 19.15,
+      "history": [
+        "+2.13%"
+      ]
+    },
+    "SKHY": {
+      "last_price": 130.0,
+      "history": [
+        "+1.99%"
+      ]
+    }
+  },
   "regular_tickers": {},
   "afterhours_tickers": {},
   "crypto_tickers": {
@@ -21,6 +148,18 @@
       "last_price": 1698.77,
       "history": [
         "+2.21%"
+      ]
+    },
+    "BTC-USD": {
+      "last_price": 60846.72,
+      "history": [
+        "+2.79%"
+      ]
+    },
+    "XRP-USD": {
+      "last_price": 0.9533,
+      "history": [
+        "+2.13%"
       ]
     }
   },
@@ -96603,18 +96742,50 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/14-since-june-america-401-080909109.html",
     "title_up14sincejunehowamericas401kboomisfuelingraymondjames_2026-12-01",
     "link_https://www.fool.com/investing/2026/12/01/this-wall-street-bank-just-declared-an-end-to-the-stock-market-correction-and-it-expects-a-new-record-before-the-end-of-the-year/?.tsrc=rss",
-    "title_thiswallstreetbankjustdeclaredanendtothestockmarketcorrectionanditexpectsanewrecordbeforetheendoftheyeartimetobuy_2026-12-01"
+    "title_thiswallstreetbankjustdeclaredanendtothestockmarketcorrectionanditexpectsanewrecordbeforetheendoftheyeartimetobuy_2026-12-01",
+    "link_https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-rise-085208341.html",
+    "title_ftse100todaystocksriseasminersgainforthirdstraightsession_2026-12-01",
+    "link_https://finance.yahoo.com/news/mali-approves-large-scale-mining-083358283.html",
+    "title_maliapproveslargescaleminingpermitforroscanskandiolproject_2026-12-01",
+    "link_https://finance.yahoo.com/news/majestic-gold-buy-25-stake-083108275.html",
+    "title_majesticgoldtobuy25stakeintuvatuprojectinfiji_2026-12-01",
+    "link_https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html",
+    "title_europeansharesgainonstrengthinbankscommodityshares_2026-12-01",
+    "link_https://finance.yahoo.com/news/us-issues-advisory-saying-china-200817100.html",
+    "title_usissuesadvisorysayingchinaisriskierforbusiness_2026-12-01",
+    "link_https://finance.yahoo.com/markets/world-indices/articles/european-shares-kick-off-dec-083814353.html",
+    "title_europeanshareskickoffdecatoveroneweekhighsaheadofcpi_2026-12-01",
+    "link_https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-dropped-least-083402137.html",
+    "title_bloomenergystockhasdroppedatleast10in4ofthelast5decembershistorysayswhatcamenext_2026-12-01",
+    "link_https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-lufthansa-sees-maersk-085620720.html",
+    "title_jpmorgancutslufthansaseesmaerskmostatriskin2027europetransportoutlook_2026-12-01",
+    "link_https://finance.yahoo.com/healthcare/articles/zacks-industry-outlook-highlights-glaukos-074000932.html",
+    "title_zacksindustryoutlookhighlightsglaukosidexxandintuitivesurgical_2026-12-01",
+    "link_https://finance.yahoo.com/markets/crypto/articles/blackrock-crypto-chief-says-ai-044952975.html",
+    "title_blackrockcryptochiefsaysaibuildoutisweighingonbitcoin_2026-11-30",
+    "link_https://finance.yahoo.com/news/marriott-samhi-hotels-partner-outdoor-084107053.html",
+    "title_marriottandsamhihotelspartnerforoutdoorcollectionsapacdebut_2026-12-01",
+    "link_https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-climbs-nearly-40-022739151.html",
+    "title_sandiskstockclimbsnearly40inthreesessionsandanalystsseeroomtorun_2026-11-30",
+    "link_https://beincrypto.com/near-hbar-etfs-bitcoin-record-outflows/?.tsrc=rss",
+    "title_bitcoinetfslostarecord62billionwhichtwoaltcoinsescaped_2026-12-01",
+    "link_https://beincrypto.com/russia-crypto-market-6-major-changes/?.tsrc=rss",
+    "title_russiaopensitscryptomarketwith6bigchanges_2026-11-30",
+    "link_https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-themes-075000158.html?.tsrc=rss",
+    "title_thezacksanalystbloghighlightsthemeshumanoidroboticsetfglobalxroboticsandartificialintelligenceetfandnvidia_2026-12-01",
+    "link_https://stocktwits.com/news-articles/markets/equity/shop-stock-rises-overnight-shopify-is-building-more-than-online-stores-and-morningstar-sees-an-ai-proof-moat/cNP65NdR9oE?.tsrc=rss",
+    "title_shopstockrisesovernightshopifyisbuildingmorethanonlinestoresandmorningstarseesanaiproofmoat_2026-12-01"
   ],
   "stats_today": {
-    "news_dispatches": 51,
-    "price_fires": 1,
+    "news_dispatches": 61,
+    "price_fires": 24,
     "earnings_cards": 310,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 43247,
-    "price_fires": 13832,
+    "news_dispatches": 43257,
+    "price_fires": 13855,
     "earnings_cards": 1310,
     "options_radars": 1267,
     "options_setups": 27700
