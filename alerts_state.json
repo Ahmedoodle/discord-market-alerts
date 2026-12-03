@@ -1,10 +1,1492 @@
 {
-  "stock_session_date": "2026-12-02",
-  "crypto_session_date": "2026-12-03",
-  "premarket_tickers": {},
-  "regular_tickers": {},
+  "stock_session_date": "2026-12-01",
+  "crypto_session_date": "2026-12-01",
+  "premarket_tickers": {
+    "SI=F": {
+      "last_price": 44.005,
+      "history": [
+        "+2.85%",
+        "+3.92%",
+        "+2.53%"
+      ]
+    },
+    "CL=F": {
+      "last_price": 84.61,
+      "history": [
+        "+1.46%",
+        "+2.68%"
+      ]
+    },
+    "BZ=F": {
+      "last_price": 90.57,
+      "history": [
+        "-6.68%",
+        "-5.32%"
+      ]
+    },
+    "NG=F": {
+      "last_price": 3.511,
+      "history": [
+        "+1.92%",
+        "+3.78%"
+      ]
+    },
+    "SLV": {
+      "last_price": 39.4215,
+      "history": [
+        "+1.47%",
+        "+2.91%",
+        "+1.60%"
+      ]
+    },
+    "USO": {
+      "last_price": 141.71,
+      "history": [
+        "+1.47%",
+        "+3.08%"
+      ]
+    },
+    "BNO": {
+      "last_price": 61.04,
+      "history": [
+        "+1.73%",
+        "+0.40%",
+        "+1.65%",
+        "+2.74%"
+      ]
+    },
+    "IBIT": {
+      "last_price": 34.45,
+      "history": [
+        "+4.65%"
+      ]
+    },
+    "ETHA": {
+      "last_price": 38.66,
+      "history": [
+        "+3.91%",
+        "+5.03%"
+      ]
+    },
+    "AVGO": {
+      "last_price": 332.0,
+      "history": [
+        "+1.33%",
+        "+2.37%"
+      ]
+    },
+    "AMD": {
+      "last_price": 441.5,
+      "history": [
+        "+1.00%",
+        "+2.15%",
+        "+3.21%"
+      ]
+    },
+    "PANW": {
+      "last_price": 390.65,
+      "history": [
+        "-2.91%",
+        "-1.89%",
+        "-3.29%"
+      ]
+    },
+    "LRCX": {
+      "last_price": 203.37,
+      "history": [
+        "+1.12%",
+        "+2.64%",
+        "+3.82%",
+        "+2.67%"
+      ]
+    },
+    "CRWD": {
+      "last_price": 229.0,
+      "history": [
+        "-3.14%",
+        "-1.48%",
+        "-2.65%"
+      ]
+    },
+    "MRVL": {
+      "last_price": 149.9698,
+      "history": [
+        "+1.12%",
+        "+2.53%",
+        "+3.64%",
+        "+4.84%",
+        "+3.48%"
+      ]
+    },
+    "SMCI": {
+      "last_price": 24.57,
+      "history": [
+        "+1.26%",
+        "+3.32%"
+      ]
+    },
+    "ARM": {
+      "last_price": 176.91,
+      "history": [
+        "+1.21%",
+        "+3.26%"
+      ]
+    },
+    "MSTR": {
+      "last_price": 85.65,
+      "history": [
+        "+7.54%",
+        "+8.70%",
+        "+9.83%",
+        "+7.67%"
+      ]
+    },
+    "IREN": {
+      "last_price": 15.5,
+      "history": [
+        "+1.28%",
+        "+2.62%",
+        "+4.90%",
+        "+5.98%",
+        "+4.10%"
+      ]
+    },
+    "BLSH": {
+      "last_price": 20.06,
+      "history": [
+        "+2.13%",
+        "+4.00%",
+        "+5.87%",
+        "+7.41%",
+        "+6.13%",
+        "+4.91%",
+        "+6.99%"
+      ]
+    },
+    "SKHY": {
+      "last_price": 130.84,
+      "history": [
+        "+1.99%",
+        "+4.21%",
+        "+2.65%"
+      ]
+    },
+    "XOM": {
+      "last_price": 163.47,
+      "history": [
+        "+1.22%"
+      ]
+    },
+    "ORCL": {
+      "last_price": 113.14,
+      "history": [
+        "+1.19%",
+        "+2.44%"
+      ]
+    },
+    "AMAT": {
+      "last_price": 338.8,
+      "history": [
+        "+1.00%",
+        "+2.22%",
+        "+3.65%",
+        "+2.16%"
+      ]
+    },
+    "GS": {
+      "last_price": 839.85,
+      "history": [
+        "+1.12%"
+      ]
+    },
+    "PLTR": {
+      "last_price": 171.02,
+      "history": [
+        "+1.56%"
+      ]
+    },
+    "MU": {
+      "last_price": 698.662,
+      "history": [
+        "+1.60%",
+        "+2.82%",
+        "+1.19%"
+      ]
+    },
+    "ZS": {
+      "last_price": 253.1007,
+      "history": [
+        "-2.72%",
+        "-1.73%",
+        "-2.83%"
+      ]
+    },
+    "RKLB": {
+      "last_price": 55.2693,
+      "history": [
+        "+1.47%",
+        "+2.89%",
+        "+1.84%"
+      ]
+    },
+    "NBIS": {
+      "last_price": 98.44,
+      "history": [
+        "+1.54%",
+        "+4.66%",
+        "+3.26%"
+      ]
+    },
+    "NVDA": {
+      "last_price": 157.5,
+      "history": [
+        "+1.80%",
+        "+3.11%",
+        "+4.69%",
+        "+3.24%"
+      ]
+    },
+    "AMZN": {
+      "last_price": 256.6,
+      "history": [
+        "+1.05%",
+        "-0.83%"
+      ]
+    },
+    "ETN": {
+      "last_price": 339.0,
+      "history": [
+        "+1.31%",
+        "+2.58%"
+      ]
+    },
+    "ON": {
+      "last_price": 69.75,
+      "history": [
+        "+2.21%",
+        "+3.38%",
+        "+2.14%"
+      ]
+    },
+    "CBRS": {
+      "last_price": 118.16,
+      "history": [
+        "+3.56%",
+        "+8.92%",
+        "+17.01%",
+        "+20.54%",
+        "+18.88%",
+        "+20.23%",
+        "+18.68%"
+      ]
+    },
+    "KO": {
+      "last_price": 94.97,
+      "history": [
+        "-1.01%"
+      ]
+    },
+    "CAT": {
+      "last_price": 585.6,
+      "history": [
+        "+1.18%",
+        "+2.33%"
+      ]
+    },
+    "KLAC": {
+      "last_price": 150.18,
+      "history": [
+        "+1.25%",
+        "+2.88%"
+      ]
+    },
+    "NXPI": {
+      "last_price": 264.9897,
+      "history": [
+        "+1.26%",
+        "+2.81%"
+      ]
+    },
+    "ANSS": {
+      "last_price": 12.26,
+      "history": [
+        "+1.89%",
+        "+0.66%",
+        "-0.57%",
+        "+0.66%"
+      ]
+    },
+    "INTC": {
+      "last_price": 60.69,
+      "history": [
+        "+1.20%",
+        "+2.52%"
+      ]
+    },
+    "WMT": {
+      "last_price": 128.65,
+      "history": [
+        "-1.06%"
+      ]
+    },
+    "TMO": {
+      "last_price": 687.0,
+      "history": [
+        "+1.01%",
+        "-0.13%"
+      ]
+    },
+    "TXN": {
+      "last_price": 288.45,
+      "history": [
+        "+1.41%"
+      ]
+    },
+    "SYK": {
+      "last_price": 323.01,
+      "history": [
+        "-1.16%"
+      ]
+    },
+    "CEG": {
+      "last_price": 242.42,
+      "history": [
+        "+1.13%"
+      ]
+    },
+    "SNDK": {
+      "last_price": 90.47,
+      "history": [
+        "+2.17%",
+        "+0.71%"
+      ]
+    },
+    "ASML": {
+      "last_price": 1335.49,
+      "history": [
+        "+1.47%"
+      ]
+    },
+    "QQQ": {
+      "last_price": 664.84,
+      "history": [
+        "+1.02%"
+      ]
+    },
+    "GLD": {
+      "last_price": 335.61,
+      "history": [
+        "+1.04%"
+      ]
+    },
+    "META": {
+      "last_price": 640.4,
+      "history": [
+        "+1.09%"
+      ]
+    },
+    "CRM": {
+      "last_price": 193.0,
+      "history": [
+        "-1.32%",
+        "-0.29%"
+      ]
+    },
+    "MCD": {
+      "last_price": 275.5,
+      "history": [
+        "-1.05%"
+      ]
+    },
+    "CPRT": {
+      "last_price": 30.61,
+      "history": [
+        "-9.20%",
+        "-2.97%",
+        "-4.19%"
+      ]
+    },
+    "NQ=F": {
+      "last_price": 27392.5,
+      "history": [
+        "+1.08%"
+      ]
+    },
+    "QCOM": {
+      "last_price": 173.02,
+      "history": [
+        "+1.34%"
+      ]
+    },
+    "ADI": {
+      "last_price": 358.0,
+      "history": [
+        "+2.03%"
+      ]
+    },
+    "MCHP": {
+      "last_price": 63.1615,
+      "history": [
+        "+1.97%"
+      ]
+    },
+    "CVX": {
+      "last_price": 214.19,
+      "history": [
+        "+1.04%"
+      ]
+    },
+    "CSCO": {
+      "last_price": 99.26,
+      "history": [
+        "+1.15%"
+      ]
+    },
+    "CMCSA": {
+      "last_price": 25.31,
+      "history": [
+        "-1.13%"
+      ]
+    },
+    "SNPS": {
+      "last_price": 431.97,
+      "history": [
+        "+1.07%"
+      ]
+    },
+    "FTNT": {
+      "last_price": 142.41,
+      "history": [
+        "-1.39%"
+      ]
+    },
+    "SPCX": {
+      "last_price": 140.0,
+      "history": [
+        "+1.51%"
+      ]
+    },
+    "COP": {
+      "last_price": 139.98,
+      "history": [
+        "+1.08%"
+      ]
+    },
+    "LMT": {
+      "last_price": 602.6899,
+      "history": [
+        "-1.30%"
+      ]
+    },
+    "MDT": {
+      "last_price": 94.74,
+      "history": [
+        "+1.15%",
+        "+0.00%"
+      ]
+    },
+    "DXCM": {
+      "last_price": 81.0,
+      "history": [
+        "-1.83%"
+      ]
+    },
+    "DHR": {
+      "last_price": 226.5,
+      "history": [
+        "-1.08%"
+      ]
+    },
+    "EXC": {
+      "last_price": 45.44,
+      "history": [
+        "-1.07%"
+      ]
+    },
+    "BKR": {
+      "last_price": 48.6,
+      "history": [
+        "+1.48%"
+      ]
+    },
+    "MRNA": {
+      "last_price": 241.01,
+      "history": [
+        "-1.14%"
+      ]
+    }
+  },
+  "regular_tickers": {
+    "SI=F": {
+      "last_price": 43.835,
+      "history": [
+        "+2.14%"
+      ]
+    },
+    "CL=F": {
+      "last_price": 85.57,
+      "history": [
+        "+3.85%"
+      ]
+    },
+    "BZ=F": {
+      "last_price": 91.34,
+      "history": [
+        "-4.52%"
+      ]
+    },
+    "NG=F": {
+      "last_price": 3.544,
+      "history": [
+        "+4.76%"
+      ]
+    },
+    "USO": {
+      "last_price": 142.585,
+      "history": [
+        "+3.49%"
+      ]
+    },
+    "BNO": {
+      "last_price": 61.55,
+      "history": [
+        "+4.45%"
+      ]
+    },
+    "MSFT": {
+      "last_price": 481.88,
+      "history": [
+        "-2.23%"
+      ]
+    },
+    "AAPL": {
+      "last_price": 350.18,
+      "history": [
+        "-2.33%"
+      ]
+    },
+    "NVDA": {
+      "last_price": 158.635,
+      "history": [
+        "+5.41%"
+      ]
+    },
+    "GOOGL": {
+      "last_price": 296.35,
+      "history": [
+        "+7.78%"
+      ]
+    },
+    "GOOG": {
+      "last_price": 293.25,
+      "history": [
+        "+7.64%"
+      ]
+    },
+    "AVGO": {
+      "last_price": 341.4,
+      "history": [
+        "+6.97%",
+        "+9.30%"
+      ]
+    },
+    "TSLA": {
+      "last_price": 424.16,
+      "history": [
+        "+3.41%",
+        "+6.04%"
+      ]
+    },
+    "XOM": {
+      "last_price": 165.15,
+      "history": [
+        "+3.10%"
+      ]
+    },
+    "HD": {
+      "last_price": 354.13,
+      "history": [
+        "-2.21%"
+      ]
+    },
+    "CRM": {
+      "last_price": 193.03,
+      "history": [
+        "-2.61%"
+      ]
+    },
+    "CVX": {
+      "last_price": 217.005,
+      "history": [
+        "+2.14%"
+      ]
+    },
+    "WMT": {
+      "last_price": 129.07,
+      "history": [
+        "-3.05%"
+      ]
+    },
+    "AMD": {
+      "last_price": 458.272,
+      "history": [
+        "+4.01%",
+        "+7.95%"
+      ]
+    },
+    "KO": {
+      "last_price": 95.34,
+      "history": [
+        "-2.11%"
+      ]
+    },
+    "ACN": {
+      "last_price": 230.865,
+      "history": [
+        "-2.33%",
+        "-4.54%"
+      ]
+    },
+    "ADBE": {
+      "last_price": 224.97,
+      "history": [
+        "-4.18%"
+      ]
+    },
+    "MCD": {
+      "last_price": 275.02,
+      "history": [
+        "-2.69%"
+      ]
+    },
+    "CSCO": {
+      "last_price": 101.68,
+      "history": [
+        "+2.57%",
+        "+4.78%"
+      ]
+    },
+    "QCOM": {
+      "last_price": 167.91,
+      "history": [
+        "-4.32%",
+        "-6.34%"
+      ]
+    },
+    "ORCL": {
+      "last_price": 109.24,
+      "history": [
+        "+4.65%",
+        "+1.97%"
+      ]
+    },
+    "GE": {
+      "last_price": 332.055,
+      "history": [
+        "+2.51%"
+      ]
+    },
+    "CAT": {
+      "last_price": 585.658,
+      "history": [
+        "+4.26%"
+      ]
+    },
+    "TXN": {
+      "last_price": 292.355,
+      "history": [
+        "+3.73%"
+      ]
+    },
+    "AMAT": {
+      "last_price": 334.73,
+      "history": [
+        "+3.94%"
+      ]
+    },
+    "NOW": {
+      "last_price": 88.61,
+      "history": [
+        "-2.37%",
+        "-4.52%"
+      ]
+    },
+    "CMCSA": {
+      "last_price": 25.455,
+      "history": [
+        "-2.40%"
+      ]
+    },
+    "PM": {
+      "last_price": 180.01,
+      "history": [
+        "-2.19%",
+        "-4.15%"
+      ]
+    },
+    "COP": {
+      "last_price": 141.645,
+      "history": [
+        "+3.54%"
+      ]
+    },
+    "GS": {
+      "last_price": 840.792,
+      "history": [
+        "+3.43%"
+      ]
+    },
+    "SYK": {
+      "last_price": 317.75,
+      "history": [
+        "-2.99%",
+        "-4.94%"
+      ]
+    },
+    "TJX": {
+      "last_price": 137.74,
+      "history": [
+        "-4.19%"
+      ]
+    },
+    "PGR": {
+      "last_price": 231.685,
+      "history": [
+        "-3.12%"
+      ]
+    },
+    "VRTX": {
+      "last_price": 518.0,
+      "history": [
+        "-3.10%"
+      ]
+    },
+    "PANW": {
+      "last_price": 400.19,
+      "history": [
+        "+6.39%",
+        "+9.11%"
+      ]
+    },
+    "LRCX": {
+      "last_price": 204.19,
+      "history": [
+        "+3.85%",
+        "+5.97%"
+      ]
+    },
+    "ETN": {
+      "last_price": 346.76,
+      "history": [
+        "+4.11%",
+        "+6.39%"
+      ]
+    },
+    "MU": {
+      "last_price": 718.36,
+      "history": [
+        "+8.29%",
+        "+11.04%"
+      ]
+    },
+    "ADI": {
+      "last_price": 365.66,
+      "history": [
+        "+3.53%",
+        "+5.68%"
+      ]
+    },
+    "KLAC": {
+      "last_price": 151.02,
+      "history": [
+        "+4.70%",
+        "+7.21%"
+      ]
+    },
+    "CRWD": {
+      "last_price": 234.355,
+      "history": [
+        "+7.90%"
+      ]
+    },
+    "ORLY": {
+      "last_price": 94.26,
+      "history": [
+        "-2.10%"
+      ]
+    },
+    "NXPI": {
+      "last_price": 268.5,
+      "history": [
+        "+3.41%",
+        "+6.05%"
+      ]
+    },
+    "MRVL": {
+      "last_price": 151.96,
+      "history": [
+        "+5.92%",
+        "+8.13%"
+      ]
+    },
+    "MCHP": {
+      "last_price": 63.33,
+      "history": [
+        "+2.82%",
+        "+4.90%"
+      ]
+    },
+    "FTNT": {
+      "last_price": 146.085,
+      "history": [
+        "+2.63%",
+        "+4.74%"
+      ]
+    },
+    "KDP": {
+      "last_price": 34.39,
+      "history": [
+        "-2.99%"
+      ]
+    },
+    "LULU": {
+      "last_price": 103.67,
+      "history": [
+        "-6.12%",
+        "-4.02%"
+      ]
+    },
+    "KHC": {
+      "last_price": 24.775,
+      "history": [
+        "-4.42%",
+        "-6.47%"
+      ]
+    },
+    "PAYX": {
+      "last_price": 114.88,
+      "history": [
+        "-2.75%"
+      ]
+    },
+    "ROST": {
+      "last_price": 215.36,
+      "history": [
+        "-3.95%"
+      ]
+    },
+    "CHTR": {
+      "last_price": 149.14,
+      "history": [
+        "-3.07%"
+      ]
+    },
+    "CPRT": {
+      "last_price": 31.255,
+      "history": [
+        "-7.98%",
+        "-5.86%"
+      ]
+    },
+    "BKR": {
+      "last_price": 48.79,
+      "history": [
+        "+2.78%"
+      ]
+    },
+    "DDOG": {
+      "last_price": 182.72,
+      "history": [
+        "+4.35%",
+        "+6.80%",
+        "+10.24%"
+      ]
+    },
+    "ZS": {
+      "last_price": 258.75,
+      "history": [
+        "+8.04%"
+      ]
+    },
+    "ANSS": {
+      "last_price": 11.375,
+      "history": [
+        "-13.88%",
+        "-15.87%",
+        "-18.74%",
+        "-20.45%"
+      ]
+    },
+    "CSGP": {
+      "last_price": 32.11,
+      "history": [
+        "-5.74%",
+        "-8.05%"
+      ]
+    },
+    "ON": {
+      "last_price": 71.34,
+      "history": [
+        "+4.91%",
+        "+7.70%"
+      ]
+    },
+    "MRNA": {
+      "last_price": 242.44,
+      "history": [
+        "+5.38%",
+        "+8.90%",
+        "+6.04%"
+      ]
+    },
+    "ILMN": {
+      "last_price": 214.69,
+      "history": [
+        "+4.35%"
+      ]
+    },
+    "WDAY": {
+      "last_price": 171.48,
+      "history": [
+        "-3.59%",
+        "-5.74%"
+      ]
+    },
+    "SMCI": {
+      "last_price": 25.323,
+      "history": [
+        "+4.00%",
+        "+6.58%"
+      ]
+    },
+    "ARM": {
+      "last_price": 180.93,
+      "history": [
+        "+3.01%",
+        "+5.47%"
+      ]
+    },
+    "MSTR": {
+      "last_price": 85.425,
+      "history": [
+        "+4.66%"
+      ]
+    },
+    "IREN": {
+      "last_price": 16.405,
+      "history": [
+        "+15.39%",
+        "+20.54%"
+      ]
+    },
+    "BLSH": {
+      "last_price": 19.845,
+      "history": [
+        "-2.72%",
+        "-0.38%"
+      ]
+    },
+    "SNDK": {
+      "last_price": 91.01,
+      "history": [
+        "+4.42%",
+        "+6.62%"
+      ]
+    },
+    "INTC": {
+      "last_price": 61.935,
+      "history": [
+        "+4.93%",
+        "+7.90%"
+      ]
+    },
+    "CBRS": {
+      "last_price": 118.38,
+      "history": [
+        "+24.61%",
+        "+33.30%",
+        "+25.62%"
+      ]
+    },
+    "SKHY": {
+      "last_price": 132.0,
+      "history": [
+        "+10.46%"
+      ]
+    },
+    "SPCX": {
+      "last_price": 138.97,
+      "history": [
+        "+4.03%"
+      ]
+    },
+    "RKLB": {
+      "last_price": 57.03,
+      "history": [
+        "+9.15%",
+        "+12.09%"
+      ]
+    },
+    "NBIS": {
+      "last_price": 105.21,
+      "history": [
+        "+11.41%",
+        "+17.61%"
+      ]
+    },
+    "POW.TO": {
+      "last_price": 95.65,
+      "history": [
+        "+2.05%"
+      ]
+    },
+    "ENB.TO": {
+      "last_price": 68.45,
+      "history": [
+        "+2.29%"
+      ]
+    },
+    "CNQ.TO": {
+      "last_price": 69.0,
+      "history": [
+        "+3.95%"
+      ]
+    },
+    "SU.TO": {
+      "last_price": 96.74,
+      "history": [
+        "+3.41%"
+      ]
+    },
+    "TRP.TO": {
+      "last_price": 93.13,
+      "history": [
+        "+3.66%"
+      ]
+    },
+    "CVE.TO": {
+      "last_price": 41.08,
+      "history": [
+        "+4.53%"
+      ]
+    },
+    "IMO.TO": {
+      "last_price": 176.11,
+      "history": [
+        "+5.64%",
+        "+3.41%"
+      ]
+    },
+    "TOU.TO": {
+      "last_price": 65.89,
+      "history": [
+        "+2.60%"
+      ]
+    },
+    "PPL.TO": {
+      "last_price": 72.34,
+      "history": [
+        "+3.11%"
+      ]
+    },
+    "KEY.TO": {
+      "last_price": 55.19,
+      "history": [
+        "+3.70%"
+      ]
+    },
+    "TECK-B.TO": {
+      "last_price": 80.41,
+      "history": [
+        "+2.25%",
+        "+4.54%"
+      ]
+    },
+    "K.TO": {
+      "last_price": 27.73,
+      "history": [
+        "-2.32%"
+      ]
+    },
+    "CCO.TO": {
+      "last_price": 94.7,
+      "history": [
+        "+3.85%"
+      ]
+    },
+    "LUN.TO": {
+      "last_price": 25.6,
+      "history": [
+        "+2.42%",
+        "+5.13%"
+      ]
+    },
+    "SHOP.TO": {
+      "last_price": 199.54,
+      "history": [
+        "-4.11%",
+        "-1.66%"
+      ]
+    },
+    "CSU.TO": {
+      "last_price": 3157.0,
+      "history": [
+        "+2.62%",
+        "+0.26%",
+        "+2.83%"
+      ]
+    },
+    "TRI.TO": {
+      "last_price": 149.88,
+      "history": [
+        "-5.59%"
+      ]
+    },
+    "LSPD.TO": {
+      "last_price": 14.0,
+      "history": [
+        "-2.85%"
+      ]
+    },
+    "STN.TO": {
+      "last_price": 124.17,
+      "history": [
+        "-2.38%",
+        "-0.31%"
+      ]
+    },
+    "MG.TO": {
+      "last_price": 90.96,
+      "history": [
+        "+2.33%"
+      ]
+    },
+    "MRU.TO": {
+      "last_price": 95.065,
+      "history": [
+        "-2.38%"
+      ]
+    },
+    "BIP-UN.TO": {
+      "last_price": 61.66,
+      "history": [
+        "-4.71%"
+      ]
+    },
+    "BEP-UN.TO": {
+      "last_price": 47.85,
+      "history": [
+        "+5.21%",
+        "+7.50%"
+      ]
+    },
+    "QQQ": {
+      "last_price": 664.511,
+      "history": [
+        "+2.08%"
+      ]
+    },
+    "META": {
+      "last_price": 646.6,
+      "history": [
+        "+2.80%"
+      ]
+    },
+    "COST": {
+      "last_price": 1075.14,
+      "history": [
+        "-2.07%"
+      ]
+    },
+    "MRK": {
+      "last_price": 144.727,
+      "history": [
+        "+2.41%"
+      ]
+    },
+    "PEP": {
+      "last_price": 141.7,
+      "history": [
+        "-2.01%"
+      ]
+    },
+    "VZ": {
+      "last_price": 46.44,
+      "history": [
+        "-2.31%"
+      ]
+    },
+    "T": {
+      "last_price": 22.675,
+      "history": [
+        "-2.31%"
+      ]
+    },
+    "ELV": {
+      "last_price": 375.328,
+      "history": [
+        "-2.57%",
+        "-4.55%"
+      ]
+    },
+    "PLTR": {
+      "last_price": 177.77,
+      "history": [
+        "+3.25%"
+      ]
+    },
+    "BA": {
+      "last_price": 170.668,
+      "history": [
+        "+2.05%"
+      ]
+    },
+    "SNPS": {
+      "last_price": 430.625,
+      "history": [
+        "+2.51%"
+      ]
+    },
+    "CDNS": {
+      "last_price": 310.97,
+      "history": [
+        "+2.32%"
+      ]
+    },
+    "TMUS": {
+      "last_price": 166.54,
+      "history": [
+        "-2.14%"
+      ]
+    },
+    "PCAR": {
+      "last_price": 107.6,
+      "history": [
+        "-2.16%"
+      ]
+    },
+    "DLTR": {
+      "last_price": 144.44,
+      "history": [
+        "-2.75%"
+      ]
+    },
+    "CEG": {
+      "last_price": 251.43,
+      "history": [
+        "+3.29%",
+        "+5.60%"
+      ]
+    },
+    "TTD": {
+      "last_price": 14.73,
+      "history": [
+        "+2.01%"
+      ]
+    },
+    "FM.TO": {
+      "last_price": 28.23,
+      "history": [
+        "+3.75%"
+      ]
+    },
+    "WCN.TO": {
+      "last_price": 259.97,
+      "history": [
+        "-2.22%"
+      ]
+    },
+    "ATD.TO": {
+      "last_price": 83.4,
+      "history": [
+        "-2.43%"
+      ]
+    },
+    "BCE.TO": {
+      "last_price": 30.37,
+      "history": [
+        "-2.54%"
+      ]
+    },
+    "RCI-B.TO": {
+      "last_price": 49.62,
+      "history": [
+        "-2.53%"
+      ]
+    },
+    "LIN": {
+      "last_price": 521.11,
+      "history": [
+        "-2.16%"
+      ]
+    },
+    "MDT": {
+      "last_price": 93.41,
+      "history": [
+        "-2.10%"
+      ]
+    },
+    "EXC": {
+      "last_price": 45.645,
+      "history": [
+        "-2.18%"
+      ]
+    },
+    "BIIB": {
+      "last_price": 257.615,
+      "history": [
+        "-2.49%"
+      ]
+    },
+    "OTEX.TO": {
+      "last_price": 33.53,
+      "history": [
+        "-2.07%"
+      ]
+    },
+    "L.TO": {
+      "last_price": 70.15,
+      "history": [
+        "-2.22%"
+      ]
+    },
+    "IBIT": {
+      "last_price": 34.55,
+      "history": [
+        "+2.04%"
+      ]
+    },
+    "JNJ": {
+      "last_price": 269.475,
+      "history": [
+        "-2.19%"
+      ]
+    },
+    "ODFL": {
+      "last_price": 180.99,
+      "history": [
+        "+2.83%"
+      ]
+    },
+    "TFII.TO": {
+      "last_price": 136.24,
+      "history": [
+        "+2.56%"
+      ]
+    },
+    "DOL.TO": {
+      "last_price": 218.61,
+      "history": [
+        "-2.05%"
+      ]
+    },
+    "T.TO": {
+      "last_price": 14.92,
+      "history": [
+        "-2.36%"
+      ]
+    },
+    "DIS": {
+      "last_price": 130.505,
+      "history": [
+        "+2.57%"
+      ]
+    },
+    "HON": {
+      "last_price": 233.64,
+      "history": [
+        "+2.26%"
+      ]
+    },
+    "ADP": {
+      "last_price": 312.883,
+      "history": [
+        "-2.05%"
+      ]
+    },
+    "TIH.TO": {
+      "last_price": 198.35,
+      "history": [
+        "+2.33%"
+      ]
+    },
+    "CVS": {
+      "last_price": 80.7,
+      "history": [
+        "-2.31%"
+      ]
+    },
+    "AMZN": {
+      "last_price": 260.26,
+      "history": [
+        "+2.42%"
+      ]
+    },
+    "ABNB": {
+      "last_price": 183.74,
+      "history": [
+        "+2.56%"
+      ]
+    },
+    "MDLZ": {
+      "last_price": 66.39,
+      "history": [
+        "-2.04%"
+      ]
+    },
+    "ABBV": {
+      "last_price": 285.265,
+      "history": [
+        "-2.27%"
+      ]
+    },
+    "ISRG": {
+      "last_price": 418.92,
+      "history": [
+        "-2.62%"
+      ]
+    },
+    "CNR.TO": {
+      "last_price": 183.64,
+      "history": [
+        "+2.06%"
+      ]
+    }
+  },
   "afterhours_tickers": {},
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "SOL-USD": {
+      "last_price": 73.5,
+      "history": [
+        "+2.42%"
+      ]
+    },
+    "LINK-USD": {
+      "last_price": 9.219,
+      "history": [
+        "+2.82%",
+        "+2.21%"
+      ]
+    },
+    "ETH-USD": {
+      "last_price": 1698.77,
+      "history": [
+        "+2.21%"
+      ]
+    },
+    "BTC-USD": {
+      "last_price": 60846.72,
+      "history": [
+        "+2.79%"
+      ]
+    },
+    "XRP-USD": {
+      "last_price": 0.9533,
+      "history": [
+        "+2.13%"
+      ]
+    }
+  },
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -98708,1135 +100190,17 @@
     "link_https://www.fool.com/investing/2026/12/01/westinghouse-s-ipo-still-hasn-t-priced-here-s-what-cameco-s-49-stake-is-worth-at-usd30-billion-usd40-billion-and-usd50-billion/?.tsrc=rss",
     "title_westinghousesipostillhasntpricedhereswhatcamecos49stakeisworthat30billion40billionand50billion_2026-12-01",
     "link_https://finance.yahoo.com/markets/stocks/articles/td-cowen-named-stock-best-182941265.html?.tsrc=rss",
-    "title_tdcowennamedthisstockabestideafor2027_2026-12-01",
-    "link_https://finance.yahoo.com/energy/articles/oil-rises-third-day-gulf-021317457.html",
-    "title_oilrisesforathirddayasgulfshippingattacksincreasesupplyworries_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/cvx-stock-edges-higher-overnight-014352701.html",
-    "title_cvxstockedgeshigherovernightchevronannouncescapexfor2027boostsvenezuelaspending_2026-12-02",
-    "link_https://finance.yahoo.com/economy/policy/articles/australia-trade-balance-falls-more-011807662.html",
-    "title_australiatradebalancefallsmorethanexpectedinoct_2026-12-02",
-    "link_https://finance.yahoo.com/markets/commodities/articles/ung-trailed-natural-gas-prices-000319541.html",
-    "title_ungtrailednaturalgaspricesby154470on300000futuresrollsareabigreasonwhy_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/williams-signs-deal-hyperscaler-2-224903621.html",
-    "title_williamssignsdealwithhyperscalerfor25gigawatttexaspowerproject_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-goes-211754140.html",
-    "title_suncorenergytsxsugoesbeforethesupremecourtinclimatelawsuitfight_2026-12-02",
-    "link_https://finance.yahoo.com/markets/commodities/articles/gold-holds-modest-gains-softer-025027594.html",
-    "title_goldholdsmodestgainsassofterusjobsdatatemperfedtighteningconcerns_2026-12-02",
-    "link_https://finance.yahoo.com/news/lundin-mining-bhp-sanction-vicu-023000256.html",
-    "title_lundinminingandbhpsanctionvicuastage1constructionactivitiestorampupinthefirstquarterof2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/commodities/articles/investors-may-respond-wheaton-precious-232134639.html",
-    "title_howinvestorsmayrespondtowheatonpreciousmetalssharesandrisinggoldprices_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/george-kamel-70-old-wants-000729621.html",
-    "title_georgekameltoa70yearoldwhowantsouttimeinthemarketbeatstimingthemarket_2026-12-02",
-    "link_https://finance.yahoo.com/m/59803b87-9d2a-3493-9099-f481165953d3/the-world%E2%80%99s-greatest-stock.html",
-    "title_theworldsgreateststockpickerslastinglessondontpickstocks_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/fear-draining-stock-market-pace-192212391.html",
-    "title_fearisdrainingoutofthestockmarketatapacerarelyseenin36years_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/only-two-magnificent-seven-stocks-032002666.html",
-    "title_onlytwomagnificentsevenstocksarebeatingthesp500thisyeararetheloserssmartbuysnow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/snow-stock-pops-higher-product-031846139.html",
-    "title_snowstockpopsonhigherproductrevenueforecastexpandedazuredealwhatsthenebiusconnection_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/snowflake-snow-said-q3-earnings-011257404.html",
-    "title_whatsnowflakesnowsaidonitsq3earningscall_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-googl-looks-attractive-002157113.html",
-    "title_alphabetstockgoogllooksattractiveheadinginto2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/options/articles/earned-interest-perps-just-retail-214640168.html",
-    "title_earnedinterestareperpsjustretailgambling_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-protect-tech-crashes-183350253.html",
-    "title_canberkshirehathawayprotectyouiftechcrashesagain_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/apple-aapl-planning-ai-chatbots-002201200.html",
-    "title_whatisappleaaplplanningwithaichatbotsforhardwareshopping_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/rsp-nearly-doubled-voos-2026-234302146.html",
-    "title_rsphasnearlydoubledvoos2026gainshouldyouswitch_2026-12-02",
-    "link_https://finance.yahoo.com/markets/commodities/articles/gold-silver-prices-just-fell-192256016.html",
-    "title_goldandsilverpricesjustfellforathirdstraightmonth_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/small-cap-dividend-stocks-built-143748346.html",
-    "title_smallcapdividendstocksbuiltforachoppymarket_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/russell-2000-today-small-cap-141535367.html",
-    "title_russell2000todaywhatsmallcapinvestorsneedtoknowbeforetheopeningbell_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-gain-support-225447387.html",
-    "title_sp500nasdaqgainonsupportfromrevivalinaitradeamdnvdatslacbrsinfocus_2026-12-01",
-    "link_https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
-    "title_bitcoincouldhit48200aftertwotriggerssaysbitfinexasblackrocksetfsheds398m_2026-12-02",
-    "link_https://finance.yahoo.com/markets/crypto/articles/blackrock-sees-resilient-demand-despite-211127158.html",
-    "title_blackrockseesresilientdemanddespitebillionsexitingitsetf_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-213006841.html",
-    "title_bigshortinvestorsteveeismanshousingadvicecouldchangehowgenzbuildswealthwithsp500nasdaqetfs_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/amazon-owns-11-rivian-rivn-005624210.html",
-    "title_amazonowns11ofrivianrivnisittheriskiestbetinbezosportfolio_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-stock-portfolio-5-005520644.html",
-    "title_jeffbezosstockportfolio5beststockpicks_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html",
-    "title_sectorupdateenergystocksadvanceprebellwednesday_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/sector-energy-140707999.html",
-    "title_sectorupdateenergy_2026-12-02",
-    "link_https://finance.yahoo.com/markets/commodities/articles/own-occidental-watch-whether-oil-134013301.html",
-    "title_ownoccidentalwatchwhetheroilkeepsitsjump_2026-12-02",
-    "link_https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html",
-    "title_dowjonesfuturesfallassalesforceleadsearningsmoversnvidiashuangfacessenatehearing_2026-12-02",
-    "link_https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html",
-    "title_nvidiaceojensenhuangcommitstostoppingchipsmugglingaheadofsenatetestimony_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-gets-fair-001659176.html",
-    "title_broadcomavgostockgetsfairvaluetrimasaioptimismmeetsvaluationcaution_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-223004472.html",
-    "title_stockmarkettodaydec2marvellrisesonrecordrevenueandraisedoutlook_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/tesla-reportedly-axes-car-chip-031409793.html",
-    "title_teslareportedlyaxescarchipovermemorysnagandeyesintelbackupbofasees20spacexdealpremium_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/automakers-axing-popular-cars-suvs-024700953.html",
-    "title_automakersareaxingthesepopularcarsandsuvsfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/humana-soars-5-bofa-says-021235449.html",
-    "title_humanasoars5asbofasays2028outlookcouldriseaheadofinvestorupdate_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/patria-expands-colombia-chile-1-225442388.html",
-    "title_patriaexpandsincolombiaandchilewith1billionunitedhealthdealbloomberg_2026-12-02",
-    "link_https://finance.yahoo.com/m/c56e8047-a15c-308c-92a5-d4e7434534de/dow-rises-to-seventh-straight.html",
-    "title_dowrisestoseventhstraightgain_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/exxon-called-venezuela-uninvestable-now-001500286.html",
-    "title_exxoncalledvenezuelauninvestablenowitstouringaheavycrudeprojecttherepartlyownedbyrussia_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/funds-oil-gas-exposure-fit-211339435.html",
-    "title_whichfundswithoilandgasexposurefittheiranoilrisk_2026-12-02",
-    "link_https://finance.yahoo.com/m/acccabd2-ecf7-34f1-85fd-bb07f55f7d18/see-how-exxon-is-revamping.html",
-    "title_seehowexxonisrevampingitsbiggestrefinerytomakemorediesel_2026-12-02",
-    "link_https://finance.yahoo.com/m/22c774e8-0838-3e90-8f67-686edcd064d7/u.s.-regulators-move-to-ease.html",
-    "title_usregulatorsmovetoeaseventurecapitalinvestingforbanks_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/jepi-jepq-pay-december-first-213312145.html",
-    "title_jepiandjepqpaydecembersfirstdistributionondec3hereswhat100000collectsfromeachandwhyapayoutlandinginjanuarycanstillcountonyour2026taxes_2026-12-02",
-    "link_https://finance.yahoo.com/m/605d1054-7c0d-36f7-8520-8af8f5e4b2b0/beware-financials.-even.html",
-    "title_bewarefinancialsevengoldmanstockthebestinclassrequirescaution_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/american-express-stock-closed-10-221502571.html",
-    "title_americanexpressstockclosedat1026inmarch200910000investedthenisworthabout313000_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/visa-insider-sold-shares-worth-215510291.html",
-    "title_visainsidersoldsharesworth2517438accordingtoarecentsecfiling_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/mastercard-just-raised-dividend-15-204728220.html",
-    "title_mastercardjustraiseditsdividend15hereshowitstacksupagainstvisa_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/johnson-johnson-reports-24-month-000900466.html",
-    "title_johnsonjohnsonreports24monthdataforinlexzogemcitabineintravesicalsysteminbcgunresponsivepapillaryonlyhighrisknmibc_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/nanobiotix-says-fda-grants-fast-214208626.html",
-    "title_nanobiotixsaysfdagrantsfasttracktojjsjnj1900inlungcancer_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/jnj-1900-granted-fast-track-211500414.html",
-    "title_jnj1900grantedfasttrackdesignationinlocallyadvancedunresectablelungcancer_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-gift-yourself-185002263.html",
-    "title_3dividendstockstogiftyourselfthisholidayseasonandholdforever_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/procter-gamble-sees-share-gains-171330149.html",
-    "title_proctergambleseessharegainsbutcfowarnsagainstreadingtoomuchintoussales_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/pepto-bismol-teams-cincinnati-bengals-161500556.html",
-    "title_peptobismolteamsupwithcincinnatibengalsdexterlawrencetotacklegamedayuhohstomachmoments_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-reports-higher-november-212248403.html",
-    "title_costcowholesalereportshighernovembersales_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-corporation-reports-november-211500939.html",
-    "title_costcowholesalecorporationreportsnovembersalesresults_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/costco-sending-shareholders-13-3-210614474.html",
-    "title_costcoissendingshareholders133billionondecember4using62ofitscashpilefora30checkhereiswhat100to500sharesearn_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/ai-means-big-pharma-assets-202951955.html",
-    "title_aimeansbigpharmasassetswillbeobsoleteleopoldaschenbrennerpredictselilillysnumbersbegtodiffer_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/abbvie-plans-phase-iii-depression-161458177.html",
-    "title_abbvieplansphaseiiidepressiondrugtrialeyesobesityexpansionandskyrizigrowth_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/abbvie-vs-novo-nordisk-pharmaceutical-160801692.html",
-    "title_abbvievsnovonordiskwhichpharmaceuticalstockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/redwire-vs-rocket-lab-space-225002050.html",
-    "title_redwirevsrocketlabwhichspaceinfrastructureisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-205150887.html",
-    "title_sectorupdatehealthcarestocksgainlateafternoon_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-said-q3-earnings-011257027.html",
-    "title_whatsalesforcecrmsaidonitsq3earningscall_2026-12-02",
-    "link_https://finance.yahoo.com/m/bd9e07f4-b5b7-3e72-8917-3474a3b7c738/she-brought-meta-and-trump.html",
-    "title_shebroughtmetaandtrumptogetherjustintimeforthedemocraticonslaught_2026-12-02",
-    "link_https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html",
-    "title_mongodbdeliversabeatandraiseandthestockgetspunishedanyway_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/ge-vernova-cashes-more-just-010300934.html",
-    "title_gevernovacashesinonmorethanjusttheaiboom_2026-12-02",
-    "link_https://finance.yahoo.com/economy/articles/bank-america-delivers-stunning-verdict-221700803.html",
-    "title_bankofamericadeliversstunningverdicton2027economy_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/box-earnings-analysis-questions-answered-203818711.html",
-    "title_boxearningsanalysisquestionsansweredandnextcatalysts_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/walmart-stock-other-consumer-names-231932412.html",
-    "title_walmartstockandotherconsumernamestiedtobiggertaxcredits_2026-12-02",
-    "link_https://finance.yahoo.com/media-advertising/articles/more-cheerios-love-protein-shakes-140000221.html",
-    "title_moreofthecheeriosyoulovenewproteinshakesbringhoneynutcheeriosflavorandmoretoconvenientreadytodrinkformatforthewholefamily_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-221701839.html",
-    "title_stockmarkettodaydec2amazonunveilsnewawsaiandcloudproductsatreinvent_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/prediction-3-dividend-stocks-raise-012002361.html",
-    "title_predictionthese3dividendstockswillraisetheirpayoutsinearly2027hereswhyall3arebuysbeforetheendoftheyear_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/600-000-portfolio-kimco-realty-232024602.html",
-    "title_a600000portfolioinkimcorealtyatlanticunionbanksharesandpepsicopays25940ayearindividendshereswhathappensifonecuts_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/super-bowl-lxis-super-schools-215300554.html",
-    "title_superbowllxissuperschoolshuddlesuptotacklestudenthungerandpromotephysicalactivityacrosslacounty_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/4-companies-just-raised-dividends-201721344.html",
-    "title_4companiesjustraisedtheirdividendsandonedoubleditspayout_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/chevron-sets-2027-capex-budget-003044186.html",
-    "title_chevronsets2027capexbudgetat185billionto195billion_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/chevron-vs-exxonmobil-oil-giants-232002393.html",
-    "title_chevronvsexxonmobilwhichoilgiantsstockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/earning-500-month-3-dividend-171743146.html",
-    "title_earning500amonthfromthese3dividendgrowerstakesmoremoneythanyoumightthink_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/worried-home-depot-stock-155240163.html",
-    "title_shouldyoubeworriedabouthomedepotstock_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html",
-    "title_canhomedepotssupplychaininvestmentsimproveefficiency_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/buffetts-death-impact-coca-cola-001701287.html",
-    "title_howbuffettsdeathwillimpactcocacolakoinvestors_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorting-coca-cola-234905919.html",
-    "title_michaelburryisshortingcocacolaoneofwarrenbuffettslongestheldstocksshouldinvestorsworry_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/remembering-warren-buffett-berkshire-hathaway-213000285.html",
-    "title_rememberingwarrenbuffettandtheberkshirehathawayhebuiltisbrkbstockabuy_2026-12-02",
-    "link_https://finance.yahoo.com/markets/currencies/articles/philip-morris-stock-ibm-share-021410660.html",
-    "title_philipmorrisstockandibmsharepriceinfocusasthedollarsqueezesexporters_2026-12-02",
-    "link_https://finance.yahoo.com/m/8ecdac96-e35b-33cf-ba31-c58e4039c104/a-financials-fund-and-2-more.html",
-    "title_afinancialsfundand2morewaystoplayastrongenougheconomy_2026-12-01",
-    "link_https://finance.yahoo.com/media-advertising/articles/netflix-one-three-final-bidders-203516638.html",
-    "title_netflixisoneofthreefinalbiddersfortheworldcupfifawants2billionfor2030_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/netflix-paid-75-share-own-202812774.html",
-    "title_netflixpaidabout75ashareforitsownstocklastquartershouldyoubuyitnear60_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/former-hedge-fund-manager-shares-183008528.html",
-    "title_formerhedgefundmanagersharesthoughtson7bluechipstocksat52weeklowsincludingthreeheloves_2026-12-02",
-    "link_https://finance.yahoo.com/m/31dd48c8-1d39-3934-a90f-f478dce391d4/dow-jumps-300-points%2C-nasdaq.html",
-    "title_dowjumps300pointsnasdaqpareslossesexelixisheicothermofisherinfocus_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/thermo-fisher-scientific-tmo-rebounds-161237647.html",
-    "title_thermofisherscientifictmoreboundsasorganicrevenuegrowthimproves_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/protects-iqvia-holdings-iqv-against-160948035.html",
-    "title_hereswhatprotectsiqviaholdingsiqvagainstaireplication_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/mcdonalds-home-alone-meal-means-232305848.html",
-    "title_whatmcdonaldshomealonemealmeansforshareholders_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/meet-dividend-king-yielding-more-193001687.html",
-    "title_meetthedividendkingyieldingmorethantwiceasmuchasthesp500ithasraiseditspayoutfor50straightyears_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/gild-gets-fda-priority-review-173600565.html",
-    "title_gildgetsfdapriorityreviewforbiktarvyspediatricexpansion_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/bristol-myers-pipeline-unlock-growth-173100751.html",
-    "title_canbristolmyerspipelineunlocknewgrowthopportunities_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/summit-therapeutics-soars-13-wolfe-164920966.html",
-    "title_summittherapeuticssoars13onwolfeupgradeafterlungcancerdrugbeatskeytruda_2026-12-02",
-    "link_https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-rally-fed-081502831.html",
-    "title_europeansharesendattwoweekhighondefenceboost_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/accenture-federal-services-reflection-partner-125700599.html",
-    "title_accenturefederalservicesandreflectionpartnertoacceleratesovereignopenweightsiacrosstheusfederalgovernment_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/could-volkswagen-xtra-vow3-ai-011601668.html",
-    "title_whatcouldvolkswagenxtravow3aioverhaulandindiataxdisputemean_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/accenture-acn-ai-boom-meets-011207073.html",
-    "title_accenturesacnaiboommeetsinsiderbuyingisitsdividendoverlooked_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/qualcomm-vs-taiwan-semiconductor-manufacturing-205002426.html",
-    "title_qualcommvstaiwansemiconductormanufacturingwhichchipstockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-move-higher-155650336.html",
-    "title_whatwouldittakeforqualcommstocktomovehigher_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/arm-server-market-share-could-150427242.html",
-    "title_armsservermarketsharecouldtop60hereswhatthatmeansforinvestors_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-2-other-232145317.html",
-    "title_advancedmicrodevicesand2otherhighgrowthstockstowatch_2026-12-02",
-    "link_https://finance.yahoo.com/m/19e07286-4ebb-3a7e-b310-44c609b85752/review-%26-preview%3A-an.html",
-    "title_reviewpreviewanoldschoolwin_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-did-gtlb-sbux-dis-030109306.html",
-    "title_whydidgtlbsbuxdisstockshit52weekhighstoday_2026-12-02",
-    "link_https://finance.yahoo.com/media-advertising/articles/walt-disney-dis-integrates-hulu-221547490.html",
-    "title_waltdisneydisintegrateshuluandlivetvintodisney_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/walt-disney-insider-sold-shares-214155018.html",
-    "title_waltdisneyinsidersoldsharesworth315612accordingtoarecentsecfiling_2026-12-02",
-    "link_https://finance.yahoo.com/m/9dff5c3f-da90-3dfd-a219-0d04ca5a041c/jensen-huang-is-the-latest.html",
-    "title_jensenhuangisthelatestceoincongresshotseat_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-shell-amgen-202900013.html",
-    "title_topstockreportsforshellamgenwellsfargo_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/huntington-gains-moodys-stable-outlook-164100000.html",
-    "title_huntingtongainsmoodysstableoutlookonimprovinggrowthprospects_2026-12-02",
-    "link_https://finance.yahoo.com/economy/policy/articles/tariffs-could-reshape-embraer-stock-161704261.html",
-    "title_tariffscouldreshapeembraerstockandtheaircraftnamesinvestorsfollow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/gd-ge-better-value-stock-154002400.html",
-    "title_gdorgewhichisthebettervaluestockrightnow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/intel-sinks-5-chip-stocks-154858700.html",
-    "title_intelsinks5aschipstocksretreatonnvidiaschinaprobeheadlines_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/amat-surges-30-time-buy-144000305.html",
-    "title_amatsurges30inayeartimetobuysellorholdthestock_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/bank-montreal-tsx-bmo-shows-201310802.html",
-    "title_bankofmontrealtsxbmoshowsquantumutilityinaimodels_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-paying-enough-swings-135050185.html",
-    "title_iscaterpillarstockpayingyouenoughfortheswings_2026-12-02",
-    "link_https://finance.yahoo.com/m/f2cdcaab-084c-3cbe-8e01-b9689b8f2116/texas-is-a-capitalist.html",
-    "title_texasisacapitalistparadisewhathappensnow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/could-caterpillar-actually-climb-69-074719969.html",
-    "title_couldcaterpillaractuallyclimb69orisjpmorgantotallywrong_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/heres-why-texas-instruments-txn-215002987.html",
-    "title_hereswhytexasinstrumentstxnfellmorethanbroadermarket_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/did-texas-instruments-intel-did-173657697.html",
-    "title_whatdidtexasinstrumentsdothatinteldidnot_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/could-texas-instruments-stock-worth-140945783.html",
-    "title_whatcouldtexasinstrumentsstockbeworthinthreeyears_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/verizon-vz-extended-5g-coverage-232256420.html",
-    "title_verizonvzextended5gcoverageacrosskeynewyorkcitysubwaytunnels_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/heres-many-verizon-shares-takes-221001353.html",
-    "title_hereshowmanyverizonsharesittakestopayyourphonebill_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/850-000-portfolio-verizon-pfizer-205032833.html",
-    "title_an850000portfolioinverizonpfizerandhealthpeakpays50704ayearindividendshereswhathappensifonecuts_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/altria-one-highest-yielding-dividend-144705414.html",
-    "title_altriaisoneofthehighestyieldingdividendaristocratshereshowmuch5000hasgrownin10years_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/money-off-philip-morris-stock-142335390.html",
-    "title_canyoumakemoneyoffphilipmorrisstocknow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-conocophillips-cop-became-costly-225829226.html",
-    "title_whyconocophillipscopbecameacostlymistakeforwarrenbuffett_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/3-energy-dividend-stocks-cover-194713831.html",
-    "title_3energydividendstocksthatcovereverythingfromthewellheadtotheelectricmeter_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/earnings-beat-altering-investment-case-191508210.html",
-    "title_isearningsbeatalteringtheinvestmentcaseforconocophillipsstock_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/moderna-ceo-sees-ai-cutting-031213198.html",
-    "title_modernaceoseesaicuttingdrugdevelopmenttimebutdataholdsthekey_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html",
-    "title_wallstreetendsmixednvidiaweighsonnasdaq_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/corporate-america-hires-accenture-ai-201420531.html",
-    "title_corporateamericahiresaccentureforainowityields29at17x_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/intuits-12-cash-yield-lift-152929995.html",
-    "title_canintuits12cashyieldliftitto410_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-trading-least-231647149.html",
-    "title_3aistockstradingatleast41belowfairvalue_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/adobe-vs-arista-networks-adobe-231647583.html",
-    "title_adobevsaristanetworksadobehadhigherrevenuein8of8quarters_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/descartes-systems-dsgx-misses-q3-221502922.html",
-    "title_descartessystemsdsgxmissesq3earningsestimates_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/every-homebuyer-signs-docusign-now-201312155.html",
-    "title_everyhomebuyersignswithdocusignnowprofitissettojump222_2026-12-02",
-    "link_https://finance.yahoo.com/economy/articles/rail-traffic-signaling-economic-recovery-195858482.html",
-    "title_israiltrafficsignalinganeconomicrecovery_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/ken-fisher-7-other-big-142647671.html",
-    "title_kenfisherand7otherbigfundssoldcanadianpacifickansascitylastquarterwhile6boughtwhosright_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/union-pacific-stock-outperforming-nasdaq-140942093.html",
-    "title_isunionpacificstockoutperformingthenasdaq_2026-12-01",
-    "link_https://finance.yahoo.com/small-business/articles/servicenow-ceo-bought-deli-16-155342769.html",
-    "title_servicenowceoboughtadeliat16andsayshelearnedtheoneruleaboutwinningthatstillcomesinhandyrunninghis94billiontechgiant_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/servicenow-inc-now-attracting-investor-130003264.html",
-    "title_servicenowincnowisattractinginvestorattentionhereiswhatyoushouldknow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/600-000-portfolio-amdocs-comcast-212028908.html",
-    "title_a600000portfolioinamdocscomcastandtrowepricepays30745ayearindividendshereswhathappensifonecuts_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/comcast-completes-network-expansion-colusa-170000457.html",
-    "title_comcastcompletesnetworkexpansionincolusacountyconnectingpreviouslyunservedandunderservedhomesandbusinesses_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/want-super-safe-dividend-income-155747427.html",
-    "title_wantsupersafedividendincomethese4communicationservicesstockshavecashflowtospare_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/rtx-rtx-advances-while-market-215002878.html",
-    "title_rtxrtxadvanceswhilemarketdeclinessomeinformationforinvestors_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/did-contract-wins-just-shift-151243532.html",
-    "title_didcontractwinsjustshiftrtxsrtxinvestmentnarrative_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-priced-against-peers-145034756.html",
-    "title_isgeaerospacepricedrightagainstitspeers_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/veevas-q3-earnings-crm-strength-163100285.html",
-    "title_veevasq3earningscancrmstrengthoffsetrdgrowthchallenges_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/heres-why-hold-avantor-stock-162700356.html",
-    "title_hereswhyyoushouldholdavantorstockinyourportfoliofornow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/heres-why-add-caredx-stock-142000393.html",
-    "title_hereswhyyoushouldaddcaredxstocktoyourportfoliorightnow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/spcx-stock-slips-overnight-t-014737824.html",
-    "title_spcxstockslipsovernightattasksifgrainwasspacexsstalkinghorsein8bairwavesbid_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/72-old-1-000-000-215026647.html",
-    "title_a72yearoldwith1000000inoneokportlandgeneralelectricandattcollects3956amonthindividendshowsafeiseachcheck_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/want-6-700-passive-income-184711434.html",
-    "title_want6700inpassiveincomeinvest50000ineachofthese4dividendstocks_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/etf-league-tables-direxion-sees-232635356.html",
-    "title_etfleaguetablesdirexionsees1boutflows_2026-12-02",
-    "link_https://finance.yahoo.com/economy/policy/articles/blackrock-wtw-near-deal-launch-225831281.html",
-    "title_blackrockandwtwneardealtolaunchukpensionsuperfundbloombergreports_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/blackrock-stock-outperforming-nasdaq-145136872.html",
-    "title_isblackrockstockoutperformingthenasdaq_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/honeywell-hon-stock-looks-above-021523428.html",
-    "title_honeywellhonstocklooksabovefairvalueoncashflow_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/honeywell-hon-names-udit-batra-001948728.html",
-    "title_honeywellhonnamesuditbatratoboardaslifesciencesfocusdeepens_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/honeywell-stock-worth-more-competitors-150325580.html",
-    "title_ishoneywellstockworthmorethanitscompetitors_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/p-lifts-marriott-vacations-credit-231241952.html",
-    "title_spliftsmarriottvacationscreditratingtobbwithastableoutlook_2026-12-02",
-    "link_https://finance.yahoo.com/economy/policy/articles/p-keeps-negative-outlook-nonprofit-225400887.html",
-    "title_spkeepsnegativeoutlookfornonprofitcollegesin2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/morningstar-vs-p-global-financial-170502051.html",
-    "title_morningstarvsspglobalwhichfinancialintelligencestockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-rises-market-214501047.html",
-    "title_nexteraenergyneerisesasmarkettakesadipkeyfacts_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/3-utility-dividend-stocks-hold-194201968.html",
-    "title_3utilitydividendstockstoholdthroughmarketvolatility_2026-12-02",
-    "link_https://finance.yahoo.com/economy/policy/articles/congress-just-passed-major-permitting-180213769.html",
-    "title_congressjustpassedamajorpermittingoverhaulthesestockscouldwin_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/goldman-sachs-raises-6-2b-214850526.html",
-    "title_goldmansachsraises62bgrowthfundasaicompetitionheatsup_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/evan-greenberg-chubb-chairman-chief-211500046.html",
-    "title_evangreenbergchubbchairmanandchiefexecutiveofficertoparticipateinafiresidechatwithjohnwaldronpresidentandchiefoperatingofficerofgoldmansachsatthegoldmansachsusfinancialservicesconferenceondecember82026_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210801847.html",
-    "title_sectorupdatefinancialstocksadvancelateafternoon_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/progressive-corp-insider-sold-shares-165221265.html",
-    "title_progressivecorpinsidersoldsharesworth645589accordingtoarecentsecfiling_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/progressive-stock-underperforming-nasdaq-164334592.html",
-    "title_isprogressivestockunderperformingthenasdaq_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/progressive-corporation-pgr-attracting-investor-130002082.html",
-    "title_theprogressivecorporationpgrisattractinginvestorattentionhereiswhatyoushouldknow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/datadog-vs-palantir-technologies-tech-202002736.html",
-    "title_datadogvspalantirtechnologieswhichtechstockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-wins-fresh-200957690.html",
-    "title_palantirtechnologiespltrwinsfreshanalystbackingisthestockfullyvalued_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html",
-    "title_aipartnershipalteringtheinvestmentcaseforpalantirstockpltr_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/gives-more-biotech-growth-vertex-200058510.html",
-    "title_whichgivesyoumorebiotechgrowthvertexorregeneron_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/pfizer-vs-vertex-pharmaceuticals-pharmaceutical-163502578.html",
-    "title_pfizervsvertexpharmaceuticalswhichpharmaceuticalstockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/vertex-vrtx-down-2-1-153017211.html",
-    "title_vertexvrtxdown21sincelastearningsreportcanitrebound_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/mondelez-international-mdlz-heads-morgan-021141183.html",
-    "title_mondelezinternationalmdlzheadstomorganstanleyconferenceisthestockstillcheap_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/investors-reacting-mondelez-international-mdlz-231938059.html",
-    "title_howinvestorsarereactingtomondelezinternationalmdlzcocoacostrelief_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/ted-todd-top-5-pure-160222516.html",
-    "title_beforetedandtoddtop5purewarrenbuffettstocksfromthepre2011eraandthe3heneversold_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/stryker-syk-entering-tougher-phase-021622527.html",
-    "title_isstrykersykenteringatougherphaseforitsorthopedicbusiness_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/stryker-syk-stock-could-26-191646544.html",
-    "title_strykersykstockcouldbe26undervaluedoncashflow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/market-slowdown-really-why-stryker-174314182.html",
-    "title_isamarketslowdownreallywhystrykerstockisdown_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/deere-company-announces-quarterly-dividend-173800293.html",
-    "title_deerecompanyannouncesquarterlydividend_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/deere-company-stock-outperforming-p-105015120.html",
-    "title_isdeerecompanystockoutperformingthesp500_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/american-express-axp-stock-may-232254685.html",
-    "title_americanexpressaxpstockmaybe25belowfairvalueonnewcardlaunch_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-ai-stock-defied-195002460.html",
-    "title_thisartificialintelligenceaistockhasdefiedtheselloffanddoubledin2026hereswhyitcansoarhigherin2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/one-settle-buying-panw-stock-174932093.html",
-    "title_theonequestiontosettlebeforebuyingpanwstock_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/crowdstrike-soars-10-week-palo-170628080.html",
-    "title_crowdstrikesoars10inaweekpaloaltoup12askurtzcallsaiagentsthenewapexpredator_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/boston-scientific-receives-fda-approval-231100511.html",
-    "title_bostonscientificreceivesfdaapprovalfortheseismiq4cecoronaryintravascularlithotripsycatheter_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-pay-attention-boston-scientific-165456309.html",
-    "title_whyyouneedtopayattentiontobostonscientificstock_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/boston-scientific-stock-underperforming-p-121143666.html",
-    "title_isbostonscientificstockunderperformingthesp500_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/3-large-cap-value-stocks-211510928.html",
-    "title_3largecapvaluestocksthatlookbetterasratesstayhigher_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/6-big-funds-bought-elevance-145341964.html",
-    "title_6bigfundsboughtelevancehealthlastquarterwhile15soldwhosright_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/record-backlog-require-action-eaton-191516325.html",
-    "title_shouldrecordbacklogrequireactionfromeatonstockinvestors_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/sent-eaton-stock-higher-181033807.html",
-    "title_whatsenteatonstockhigher_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/just-happened-eaton-etn-shares-180948599.html",
-    "title_whatjusthappenedwitheatonetnshares_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/fedex-fdx-orders-boeing-freighters-002221132.html",
-    "title_fedexfdxordersnewboeingfreightersisthestockstillcheap_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/does-boeing-freighter-order-change-232325884.html",
-    "title_doesboeingfreighterorderchangethebullcaseforfedexfdx_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/lam-research-stock-outperforming-dow-164602346.html",
-    "title_islamresearchstockoutperformingthedow_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/semiconductor-specific-process-local-scrubber-140300085.html",
-    "title_semiconductorspecificprocesslocalscrubbermarketglobalforecast20262032wetdryandhybridabatementassessedacrosscvdetchandcmpprofilingebaraentegrislamresearchotherkeyplayers_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/real-ai-bottleneck-isn-t-134534956.html",
-    "title_therealaibottleneckisntnewfabsitsasmlslotspricedinto2030_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/starbucks-sees-room-5-000-021258016.html",
-    "title_starbucksseesroomfor5000moreusstoresas2billionsavingsplanadvances_2026-12-02",
-    "link_https://finance.yahoo.com/m/c0e1147f-2089-3d57-81cd-4e16f15d0b15/smaller-stores-and-afternoon.html",
-    "title_smallerstoresandafternoonteahowstarbucksplanstokeepitsstockrallygoing_2026-12-02",
-    "link_https://finance.yahoo.com/media-advertising/articles/agoda-reveals-top-5-winter-020000764.html",
-    "title_agodarevealstop5winteronsendestinationsinjapanamonginternationaltravelers_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/booking-holdings-bkng-stock-looks-221546686.html",
-    "title_bookingholdingsbkngstocklooksbelowfairvalueoncashflow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/booking-holdings-bkng-launches-partner-201142561.html",
-    "title_bookingholdingsbknglaunchespartnerdivisionisitstill53belowfairvalue_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/micron-over-140-why-still-234401231.html",
-    "title_micronisupover140thisyearhereswhyitsstillundervalued_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/micron-mu-falls-more-steeply-214501082.html",
-    "title_micronmufallsmoresteeplythanbroadermarketwhatinvestorsneedtoknow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/micron-730-buy-now-wait-211701598.html",
-    "title_micronat730buynoworwait_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/neurealities-appoints-derrick-connell-chairman-222600065.html",
-    "title_neurealitiesappointsderrickconnellchairmanofitsstrategicadvisoryboardaddsomarishrakdrrichardsisaacsanddrainsleymaclean_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/medtronic-mdt-signaling-hypertension-heart-181544706.html",
-    "title_whatismedtronicmdtsignalingwithitsnewhypertensionandheartfailurebets_2026-12-02",
-    "link_https://finance.yahoo.com/news/berlin-heals-raises-38m-medtronic-175238593.html",
-    "title_berlinhealsraises38minmedtronicledfinancinground_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/5-warren-buffett-dividend-stocks-161709148.html",
-    "title_5warrenbuffettdividendstocksthatearnfarmorethantheypayout_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/markel-launches-ai-agent-enhance-153200345.html",
-    "title_markellaunchesaiagenttoenhancemarinewarriskunderwriting_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/analog-devices-insider-sold-shares-214345024.html",
-    "title_analogdevicesinsidersoldsharesworth537930accordingtoarecentsecfiling_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-one-thing-170606949.html",
-    "title_analogdevicesstockhasonethinglefttoprove_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/mattered-most-analog-devices-latest-160939030.html",
-    "title_whatmatteredmostinanalogdeviceslatestquarter_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/cigna-stock-underperforming-p-500-084242988.html",
-    "title_iscignastockunderperformingthesp500_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/gilead-sciences-sees-growth-despite-231252263.html",
-    "title_gileadsciencesseesgrowthdespite15billionmedicarepricinghit_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/amgen-stocks-rise-3-64-174858554.html",
-    "title_amgenstocksrise364afterwellsfargoupgradeand550target_2026-12-02",
-    "link_https://finance.yahoo.com/markets/options/articles/prediction-markets-become-interactive-brokers-164000063.html",
-    "title_canpredictionmarketsbecomeinteractivebrokersnextgrowthengine_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/mst-financial-acquisition-strengthen-snexs-145600980.html",
-    "title_willmstfinancialacquisitionstrengthensnexsaustralianbusiness_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/kla-corporation-stock-klac-outperforming-152650565.html",
-    "title_klacorporationstockisklacoutperformingthetechnologysector_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predicting-kla-151033162.html",
-    "title_arewallstreetanalystspredictingklastockwillclimborsink_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/first-solar-inc-fslr-attracting-130004774.html",
-    "title_firstsolarincfslrisattractinginvestorattentionhereiswhatyoushouldknow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/healthcare-financial-stocks-climbed-nvidia-210304026.html",
-    "title_healthcareandfinancialstocksclimbedbutnvidiadraggedtechmarketsweremixed_2026-12-02",
-    "link_https://finance.yahoo.com/m/3df3d8b1-6b8c-3934-b53c-7297b4b13a79/treasury-yields-remain.html",
-    "title_treasuryyieldsremainelevatedaslabordatacomesin_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/holiday-scams-surging-30-norton-201305937.html",
-    "title_holidayscamsaresurgingandthis30nortonstockyields17_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/okta-146-rally-keep-going-183336807.html",
-    "title_oktaisup146thisyearcantherallykeepgoing_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/rubrik-drops-nearly-20-month-174529492.html",
-    "title_rubrikdropsnearly20inamonthoneprosays40gainscomingasmultiplepostearningsreadjustmentsarrive_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-regeneron-pharmaceuticals-price-165414212.html",
-    "title_jefferiesadjustsregeneronpharmaceuticalspricetargetto1152from1065_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/regeneron-pharmaceuticals-stock-performance-compared-143358464.html",
-    "title_howisregeneronpharmaceuticalsstockperformancecomparedtootherbiotechnologystocks_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/mdb-q3-earnings-beat-estimates-162900592.html",
-    "title_mdbq3earningsbeatestimatesonatlaseastrengthoutlookraised_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/invest-1-000-synopsys-could-160416793.html",
-    "title_ifyouinvest1000insynopsyshereswhatitcouldbeworthby2030_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/palantir-technologies-vs-synopsys-technology-190902643.html",
-    "title_palantirtechnologiesvssynopsyswhichtechnologystockisabetterbuyfor2027_2026-12-01",
-    "link_https://finance.yahoo.com/news/volatility-drops-small-caps-chipmakers-203700091.html",
-    "title_volatilitydropsassmallcapsandchipmakersleadmidweekadvance_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/mh-60r-contract-strengthen-lockheed-143000556.html",
-    "title_canthemh60rcontractstrengthenlockheedmartinsgrowth_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/did-hold-cadence-stock-174108001.html",
-    "title_whatdidittaketoholdcadencestock_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/t-mobile-stock-now-different-171758974.html",
-    "title_istmobilestocknowadifferentbet_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/driving-cardinal-health-stock-183144648.html",
-    "title_whatisdrivingcardinalhealthstock_2026-12-02",
-    "link_https://finance.yahoo.com/media-advertising/articles/cvs-pharmacy-r-names-grand-153000343.html",
-    "title_cvspharmacyrnamesgrandprizewinnersoffirsthometeamheroesyouthsoccercontest_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/consumer-staples-stocks-lagging-lamb-134003361.html",
-    "title_areconsumerstaplesstockslagginglambwestonlwthisyear_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/most-watched-stock-altria-group-130003112.html",
-    "title_ismostwatchedstockaltriagroupincmoworthbettingonnow_2026-12-02",
-    "link_https://finance.yahoo.com/m/da4c5584-cacf-3929-8398-33972e3728db/tim-cook%2C-jamie-dimon%2C-bill.html",
-    "title_timcookjamiedimonbillgatesandmorepaytributetowarrenbuffett_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/airbnb-ceo-cashing-44-million-160723655.html",
-    "title_airbnbsceoiscashingout44millionshouldairbnbstockinvestorsworry_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/4-boring-dividend-stocks-quietly-204616588.html",
-    "title_4boringdividendstocksthatquietlypayshareholdersevery90days_2026-12-02",
-    "link_https://finance.yahoo.com/economy/policy/articles/jpmorgan-sees-3-rate-hikes-161625898.html",
-    "title_jpmorgansees3ratehikesstartingindecember4dividendstockswiththepricingpowertohandleit_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/trash-day-never-gets-cancelled-145423587.html",
-    "title_trashdaynevergetscancelled90000acrossthese3wastehaulerspaysmorethan1000ayear_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/broader-client-adoption-require-action-021337569.html",
-    "title_shouldbroaderclientadoptionrequireactionfromicestockinvestors_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/intercontinental-exchange-ice-plans-15-211821352.html",
-    "title_intercontinentalexchangeiceplans15windfuturescontractsfordecember2026_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/prediction-markets-unlock-long-term-163900867.html",
-    "title_canpredictionmarketsunlocklongtermgrowthforiceshares_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/makes-mercadolibre-meli-latin-american-211306094.html",
-    "title_whatmakesmercadolibremelialatinamericanwealthcreatingstock_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/coupang-cpng-vs-amzn-meli-093840472.html",
-    "title_coupangcpngvsamznandmeliisthemarketundervaluingascaledecommerceplatformafteritsdatabreach_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/paypal-sees-2027-resembling-2026-201219472.html",
-    "title_paypalsees2027resembling2026asitinvestsincheckoutandcutscosts_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/roundtable-100-analysts-rank-duolingo-190815547.html",
-    "title_roundtable100analystsrankduolingoabovepaypal_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/marvell-erases-6-premarket-drop-024057191.html",
-    "title_marvellerasesa6premarketdropasitsrecordquarteroutweighsdoubtsaboutthelumentumdealsmath_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/lumentum-ends-higher-marvell-premarket-024024388.html",
-    "title_lumentumendshigherwithmarvellafterapremarketslidemarvellsceoisincreasinglyoptimisticthedealclosesby2027_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/marvell-technology-defends-lumentum-deal-011257423.html",
-    "title_marvelltechnologydefendslumentumdealsees60billionaiconnectivityopportunity_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/ai-accelerator-launch-change-nxp-231348865.html",
-    "title_willaiacceleratorlaunchchangenxpsemiconductorsnxpinarrative_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/bernstein-names-top-chip-stocks-204918254.html",
-    "title_bernsteinnamesitstopchipstocksafter37semiconductorselloff_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/canadian-pacific-eps-estimates-southbound-163600147.html",
-    "title_canadianpacificepsestimatessouthboundshouldyouavoidthestock_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-signals-fresh-look-081148007.html",
-    "title_berkshirehathawaysignalsafreshlookatusrailstocks_2026-12-02",
-    "link_https://finance.yahoo.com/real-estate/articles/marriott-international-mar-enters-india-201027288.html",
-    "title_marriottinternationalmarentersindiaoutdoorstayswithanewcollection_2026-12-02",
-    "link_https://finance.yahoo.com/m/b2464290-c5d0-3971-9d40-d4a1ea5a2f62/regal-entertainment-inks-new.html",
-    "title_regalentertainmentinksnewsupplypactwithcokeinanotherblowtopepsi_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/marriott-mar-2-7-since-153014444.html",
-    "title_marriottmarup27sincelastearningsreportcanitcontinue_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-idexx-idxx-5-6-153012496.html",
-    "title_whyisidexxidxxup56sincelastearningsreport_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/sequel-dexcom-announce-partnership-integrate-130000855.html",
-    "title_sequelanddexcomannouncepartnershiptointegratedexcomg7cgmsystemsandthetwiistaidsystem_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/dexcom-dxcm-stock-still-looks-071425616.html",
-    "title_dexcomdxcmstockstilllooksundervaluedonits39fiveyeardecline_2026-12-02",
-    "link_https://finance.yahoo.com/economy/policy/articles/cintas-comments-regulatory-actions-block-011100504.html",
-    "title_cintascommentsonregulatoryactionstoblockproposedacquisitionofunifirst_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/cintas-apos-5-5-billion-001952627.html",
-    "title_cintas55billionunifirstdealchallengedbyftcstates_2026-12-02",
-    "link_https://finance.yahoo.com/news/competition-bureau-seeks-block-cintas-213100230.html",
-    "title_competitionbureauseekstoblockcintasproposedacquisitionofunifirst_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/paccar-pcar-sees-more-significant-220002991.html",
-    "title_paccarpcarseesamoresignificantdipthanbroadermarketsomefactstoknow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/roche-swx-rop-stock-may-191946928.html",
-    "title_rocheswxropstockmaystilllookreasonableasfdabreastcancerapprovallands_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/does-roche-holding-swx-rop-111431982.html",
-    "title_whatdoesrocheholdingswxropfdalesionpanelauthorizationmean_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-151512299.html",
-    "title_3defensestocksretailinvestorsarecheckingafternvidianationalsecurityquestions_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/texas-instruments-raised-dividend-23-124757560.html",
-    "title_texasinstrumentshasraiseditsdividendfor23straightyearsthroughchipboomsandbusts_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/microchip-spinning-off-ai-data-085746981.html",
-    "title_microchipisspinningoffitsaidatacenterbusinesshereswhatitmeansforthedividend_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/monster-beverage-international-growth-capital-192100281.html",
-    "title_monsterbeveragesinternationalgrowthandcapitalefficiencyjustifypremiumvaluationsaysjefferies_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/celsius-vs-monster-beverage-energy-135546124.html",
-    "title_celsiusvsmonsterbeveragewhichenergydrinkstockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-fortinet-ftnt-back-focus-201039362.html",
-    "title_whyfortinetftntisbackinfocus_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/ai-security-launch-require-action-181210835.html",
-    "title_shouldaisecuritylaunchrequireactionfromfortinetftntinvestors_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-check-point-chkp-16-153007723.html",
-    "title_whyischeckpointchkpup161sincelastearningsreport_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/strategy-behind-coca-cola-planned-133354603.html",
-    "title_thestrategybehindcocacolasplanned8revenuedropin2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/did-board-appointments-just-shift-021450930.html",
-    "title_didboardappointmentsjustshiftkeurigdrpepperkdpstockinvestmentnarrative_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/keurig-dr-pepper-kdp-could-011147131.html",
-    "title_keurigdrpepperkdpcouldbe11undervaluedfollowingboardchangesforplannedsplit_2026-12-01",
-    "link_https://finance.yahoo.com/m/f5552a0b-1535-3392-a8b9-7b26a4fd540f/even-warren-buffett-missed%3A-a.html",
-    "title_evenwarrenbuffettmissedalookatberkshiresbestandworstbets_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/coca-cola-just-lost-oracle-202828853.html",
-    "title_cocacolajustlostitsoracleofomahaheresthestakegregabelnowcontrols_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/finding-value-investing-lessons-warren-202153609.html",
-    "title_findingvalueinvestinglessonsfromwarrenbuffettaccordingtocios_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/labcorp-stock-gains-39-9-141500263.html",
-    "title_labcorpstockgains399overthepastyearwhatsdrivingtherise_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/time-add-bio-rad-stock-135800089.html",
-    "title_isthistherighttimetoaddbioradstocktoyourportfolio_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/lululemon-stock-lulu-priced-failure-213800601.html",
-    "title_lululemonstockluluispricedforfailureaheadofq3earnings_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/did-founder-backlash-just-shift-161632429.html",
-    "title_didfounderbacklashjustshiftlululemonstocksinvestmentnarrative_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/dear-lululemon-stock-fans-mark-154714237.html",
-    "title_dearlululemonstockfansmarkyourcalendarsfordecember8_2026-12-02",
-    "link_https://finance.yahoo.com/economy/policy/articles/job-market-heating-again-fed-184218605.html",
-    "title_thejobmarketisheatingupagainandthefedissettohikenextweek_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-stock-still-011424805.html",
-    "title_chartercommunicationschtrstockstilllooksundervaluedafterfranchiseimpairment_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/overpaying-charter-stock-versus-rivals-155035703.html",
-    "title_areyouoverpayingforcharterstockversusitsrivals_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-closes-cox-152619350.html",
-    "title_chartercommunicationschtrclosescoxandlibertybroadbandacquisitionamidsubscribercompetition_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/5-industrial-services-stocks-watch-145300962.html",
-    "title_5industrialservicesstockstowatchdespiteindustryheadwinds_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/bloom-energy-2027-bull-case-174510833.html",
-    "title_bloomenergys2027bullcasea43gwspacexcatalystcouldturntodays220priceinto350_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-nrg-energy-stock-going-171344763.html",
-    "title_whyisnrgenergystockgoingup_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/almost-4-390-billion-kwh-144400515.html",
-    "title_almost4390billionkwhgridbuildersgearupinanestimatedrecordyear_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/ge-healthcare-announces-cash-dividend-211600853.html",
-    "title_gehealthcareannouncescashdividendforfourthquarterof2026_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/ge-healthcare-gehc-stock-could-192056140.html",
-    "title_gehealthcaregehcstockcouldbeundervaluedafternewpetctdebut_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/gehc-syk-better-value-stock-154002682.html",
-    "title_gehcorsykwhichisthebettervaluestockrightnow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/copart-cprt-appoints-sumedh-deo-021707648.html",
-    "title_copartcprtappointssumedhdeotoleadfpaandcorporatedevelopment_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/copart-cprt-could-40-undervalued-011513281.html",
-    "title_copartcprtcouldbe40undervaluedfollowingitsearningsmiss_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/copart-cprt-stock-looks-reasonable-221144058.html",
-    "title_copartcprtstocklooksreasonableonmixedquarterlyresults_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/mongodb-sinks-15-slowing-customer-143851995.html",
-    "title_mongodbsinks15onslowingcustomeraddsdespitebeatandraisecitiflagsunexpectedsoftness_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/risky-datadog-stock-now-141840038.html",
-    "title_howriskyisdatadogstocknow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/atlassian-skydance-coinbase-fell-20-220702240.html",
-    "title_atlassianskydanceandcoinbaseeachfellabout20innovemberonly1isastockidbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/atlassian-insider-bought-shares-worth-213001917.html",
-    "title_atlassianinsiderboughtsharesworth1933167accordingtoarecentsecfiling_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/atlassian-insider-bought-shares-worth-211046558.html",
-    "title_atlassianinsiderboughtsharesworth1952926accordingtoarecentsecfiling_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-usa-rare-earth-stock-222712619.html",
-    "title_whyusarareearthstockrocketed117highertoday_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-usar-stock-191952374.html",
-    "title_usarareearthusarstockmaybeundervaluedasfundingsharpensfocus_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-    "title_oilandnaturalgasnseiongcstockfairvalueedgesloweronmixedanalystviews_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/young-international-sy-said-q3-161457717.html",
-    "title_whatsoyounginternationalsysaidonitsq3earningscall_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-semiconductor-corp-down-0-153015454.html",
-    "title_whyisonsemiconductorcorpondown03sincelastearningsreport_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-recursion-pharmaceuticals-rxrx-down-153016919.html",
-    "title_whyisrecursionpharmaceuticalsrxrxdown95sincelastearningsreport_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/could-seen-moderna-stocks-run-161143880.html",
-    "title_couldyouhaveseenmodernastocksruncoming_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/t-rowe-price-explores-investors-143000095.html",
-    "title_trowepriceexploreswhatinvestorscanlearnfrommodernaceoslongtermbetonmrnaandthenextfrontierincancertreatment_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/cognizant-completes-acquisition-insurance-technology-114833285.html",
-    "title_cognizantcompletesacquisitionofinsurancetechnologyproviderillumifin_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/cognizant-acquires-illumifin-extending-ai-110000577.html",
-    "title_cognizantacquiresillumifinextendingitsaibuilderstrategyintoagenticoperationsforlongtermcareandinsuranceadministration_2026-12-02",
-    "link_https://finance.yahoo.com/markets/options/articles/andd-leads-week-leverage-shares-130000907.html",
-    "title_anddleadsallweekleveragesharesbythemesanthropicantetfstrade472millionintheirfirstweek_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/venture-globals-ai-data-center-140500500.html",
-    "title_canventureglobalsaidatacenterstrategyopennewgrowthavenues_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-wednesday-184323695.html",
-    "title_sectorupdatehealthcarestocksgainwednesdayafternoon_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/sector-healthcare-181405265.html",
-    "title_sectorupdatehealthcare_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/accelq-joins-workday-innovation-partner-140000187.html",
-    "title_accelqjoinstheworkdayinnovationpartnerprogram_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/salesforce-way-too-low-says-113823096.html",
-    "title_salesforceiswaytoolowsaysjimcrameritsdecember2guidancehastoproveit_2026-12-02",
-    "link_https://finance.yahoo.com/real-estate/articles/apartments-com-releases-multifamily-rent-210500760.html",
-    "title_apartmentscomreleasesmultifamilyrentgrowthreportfornovember2026_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/whats-happening-dollar-tree-stock-161759358.html",
-    "title_whatshappeningwithdollartreestockafteritsquarter_2026-12-02",
-    "link_https://finance.yahoo.com/economy/policy/articles/dollar-tree-feels-weight-tighter-154804647.html",
-    "title_dollartreefeelsweightoftightertruckingmarketfuelcosts_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/christmas-fast-approaching-oppenheimer-bullish-200637114.html",
-    "title_withchristmasfastapproachingoppenheimerisbullishondollartreestock_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/iren-stock-falls-pre-market-213629533.html",
-    "title_irenstockfallsinpremarketastopanalystcutspricetargetby22hereswhy_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/nebius-just-gained-18-week-201025960.html",
-    "title_nebiusjustgained18inaweekcannbisstockmakeaforeverflooroutof100_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/nbis-crwv-iren-neocloud-winner-183735555.html",
-    "title_nbiscrwvorirentheneocloudwinnermaynotbetheonewallstreetexpects_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/trade-desk-stock-double-165704439.html",
-    "title_cantradedeskstockdoublefromhere_2026-12-02",
-    "link_https://finance.yahoo.com/media-advertising/articles/ttd-launches-open-measurement-transform-134100680.html",
-    "title_ttdlaunchesopenmeasurementcanittransformdigitaladvertising_2026-12-02",
-    "link_https://finance.yahoo.com/media-advertising/articles/trade-desk-ttd-telling-investors-021258680.html",
-    "title_whatistradedeskttdtellinginvestorswithaidataandleadershipchanges_2026-12-01",
-    "link_https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-ai-212052960.html",
-    "title_supermicrocomputersmcionaiserverrampuphasinvestorsaskingifitisundervalued_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-super-micro-more-202303599.html",
-    "title_forgetnvidiasupermicrohasmoretoloseafterlawmakerscrywillfulblindness_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/supermicro-just-reported-19-9-170302527.html",
-    "title_supermicrojustreported199billioninquarterlysalesitsgrowthstoryisfarfromover_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/just-happened-constellation-energy-stock-182524439.html",
-    "title_whatjusthappenedtoconstellationenergystock_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/corning-appoints-daniel-eggers-board-170000122.html",
-    "title_corningappointsdanieleggerstoitsboardofdirectors_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/roblox-just-gained-35-month-142115527.html",
-    "title_robloxjustgained35inamonthwhilethenasdaqfelltakeprofitsorbuymore_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/roblox-rblx-stock-looks-undervalued-141217658.html",
-    "title_robloxrblxstocklooksundervaluedonits50fiveyeardecline_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/roblox-43-3-months-now-113621654.html",
-    "title_robloxisup43in3monthsandnowtradesabovewallstreets51averagetargettimetotakeprofits_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/doordash-vs-gamestop-consumer-stock-222002875.html",
-    "title_doordashvsgamestopwhichconsumerstockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/asml-vs-intel-semiconductor-stock-212002181.html",
-    "title_asmlvsintelwhichsemiconductorstockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/market-chatter-tesla-spacex-joint-204242146.html",
-    "title_updatemarketchatterteslaspacexjointventureterafabfacesdelaystokickstartchipmanufacturing_2026-12-02",
-    "link_https://finance.yahoo.com/markets/crypto/articles/bullish-signs-deal-subvisual-team-122853983.html",
-    "title_bullishsignsdealforsubvisualteamtojoincompany_2026-12-02",
-    "link_https://finance.yahoo.com/markets/crypto/articles/3-crypto-stocks-retail-investors-001810142.html",
-    "title_3cryptostocksretailinvestorsarewatchingasstablecoinsandtokenizationgomainstream_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/sk-hynix-staff-earned-170-204006849.html",
-    "title_skhynixstaffearnedabout170000eachinq3bonusespaidwithtreasuryshareswhataboutitsbuyback_2026-12-02",
-    "link_https://finance.yahoo.com/m/21e89ed4-ba39-3962-a5d6-5552b783c559/micron%E2%80%99s-bumper-memory-demand.html",
-    "title_micronsbumpermemorydemandliftsthestockhowlongtheceoseestheboomlasting_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/micron-stock-just-had-worst-172226930.html",
-    "title_micronstockjusthaditsworstnovembersince2008timetobuythedip_2026-12-02",
-    "link_https://finance.yahoo.com/markets/crypto/articles/metaplanet-expands-u-nasdaq-listed-201400078.html",
-    "title_metaplanetexpandsintouswithnasdaqlistedbitcointreasurysuperplanet_2026-12-02",
-    "link_https://finance.yahoo.com/markets/crypto/articles/solana-hosts-251-tokenized-stocks-200000547.html",
-    "title_solanahosts251tokenizedstocksworthatleast100000each_2026-12-02",
-    "link_https://finance.yahoo.com/markets/crypto/articles/wall-street-rethinking-crypto-strategy-183132475.html",
-    "title_wallstreetisrethinkingitscryptostrategyheadinginto2027_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/cerebras-stock-soars-nvidia-turns-173300323.html",
-    "title_cerebrasstocksoarsasnvidiaturnsrivalintoaipartner_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/cerebras-stock-jumps-17-nvidia-154821245.html",
-    "title_cerebrasstockjumps17onannvidiadealbutitsstillfarbelowits185ipoprice_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/cerebras-racks-own-high-speed-154550881.html",
-    "title_cerebrasracksownhighspeedinferencewhileamdscales855bindatacentersales_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/sandisk-ceo-says-data-centers-021140350.html",
-    "title_sandiskceosaysdatacentersdrivenandgrowthdismissesspotpriceconcerns_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/jay-woods-eyes-25-bounce-020000723.html",
-    "title_jaywoodseyes25bounceinsandiskstockafternearly70drop_2026-12-02",
-    "link_https://finance.yahoo.com/m/c7f11444-dd8a-3953-90b5-4c69dd0eea2d/nvidia%2C-marvell%2C-astera-labs%2C.html",
-    "title_nvidiamarvellasteralabsberkshiremongodbandmorestocksthatexplaintodaysmarket_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/spacex-building-something-truly-extraordinary-204451655.html",
-    "title_spacexisbuildingsomethingtrulyextraordinaryinlouisianathatsanotherlongdatedbillforspacex_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-just-rallied-28-200405291.html",
-    "title_astspacemobilejustrallied28inaweekcanastsstockmakeaforeverflooroutof30_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-soared-more-021701180.html",
-    "title_bloomenergystockhassoaredmorethan30in2dayshereswhatithinkofitnow_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/elon-musk-makes-staggering-prediction-021700328.html",
-    "title_elonmuskmakesstaggeringpredictionaiinvestorsshouldhear_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-getting-011146755.html",
-    "title_isasmlholdingnasdaqgsasmlgettingtoorichoncashflow_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/02/ai-encryption-rumor-and-long-term-bitcoin-risk/?.tsrc=rss",
-    "title_theaiencryptionrumorfadedfastthelongtermbitcoinriskdidnt_2026-12-02",
-    "link_https://beincrypto.com/oil-prices-december-2026-gold-bitcoin/?.tsrc=rss",
-    "title_willoilpriceskeeprisingindecember2026_2026-12-02",
-    "link_https://247wallst.com/investing/cryptocurrency/2026/12/02/how-high-could-bitcoin-go-in-its-next-bull-market-according-to-chatgpt/?.tsrc=rss",
-    "title_howhighcouldbitcoingoinitsnextbullmarketaccordingtochatgpt_2026-12-02",
-    "link_https://www.trefis.com/stock/spy/articles/630623/own-spy-with-a-big-gain-don-t-switch-to-voo/2026-12-02?.tsrc=rss",
-    "title_whysellingspyforvoorarelypaysoff_2026-12-02",
-    "link_https://247wallst.com/investing/2026/12/02/wall-street-is-sleeping-on-these-3-high-yield-reits-and-they-pay-you-every-90-days/?.tsrc=rss",
-    "title_wallstreetissleepingonthese3highyieldreitsandtheypayyouevery90days_2026-12-02",
-    "link_https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/?.tsrc=rss",
-    "title_elonmuskisputtingspacexsharesintokidstrumpaccountsandparentsarerushingtoclaimthemhereswhatatrumpaccountcouldbeworthwhentodaysnewbornturns65_2026-12-02",
-    "link_https://www.thestreet.com/crypto/markets/70-of-ramps-stablecoin-volume-now-happens-outside-banking-hours?.tsrc=rss",
-    "title_70oframpsstablecoinvolumenowhappensoutsidebankinghours_2026-12-02",
-    "link_https://www.fool.com/coverage/stock-market-today/2026/12/02/crypto-market-today-dec-2-bitcoin-ethereum-and-solana-face-renewed-pressure-is-another-crypto-sell-off-coming/?.tsrc=rss",
-    "title_cryptomarkettodaydec2bitcoinethereumandsolanafacerenewedpressureisanothercryptoselloffcoming_2026-12-02",
-    "link_https://www.thestreet.com/crypto/markets/anchorage-digital-executive-says-tokenized-deposits-and-stablecoins-will-work-together-?.tsrc=rss",
-    "title_anchoragedigitalexecutivesaystokenizeddepositsandstablecoinswillworktogether_2026-12-02",
-    "link_https://247wallst.com/investing/cryptocurrency/2026/12/02/could-xrp-reach-5-by-2031/?.tsrc=rss",
-    "title_couldxrpreach5by2031_2026-12-02",
-    "link_https://beincrypto.com/gamesquare-sells-97-percent-ethereum-holdings/?.tsrc=rss",
-    "title_ethereumtreasuryfirmsells97ofitsholdingafterjust18months_2026-12-02",
-    "link_https://247wallst.com/investing/cryptocurrency/2026/12/02/how-much-xrp-could-fund-1000-in-monthly-retirement-income/?.tsrc=rss",
-    "title_howmuchxrpcouldfund1000inmonthlyretirementincome_2026-12-02",
-    "link_https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-exchange-inflows-192003810.html?.tsrc=rss",
-    "title_xrppricepredictionexchangeinflowsanticipatebigdropaheadforxrp_2026-12-02",
-    "link_https://finance.yahoo.com/video/horizon-gold-eyes-2027-gum-025032453.html?.tsrc=rss",
-    "title_horizongoldeyes2027gumcreekresourcegrowth_2026-12-02",
-    "link_https://www.proactiveinvestors.com/companies/news/1102861/nova-minerals-retains-thinkequity-buy-rating-with-131-upside-1102861.html?.tsrc=rss",
-    "title_novamineralsretainsthinkequitybuyratingwith131upside_2026-12-02",
-    "link_https://www.barchart.com/story/news/9107331/cool-us-temps-and-expectations-for-a-storage-decline-lift-nat-gas-prices?.tsrc=rss",
-    "title_coolustempsandexpectationsforastoragedeclineliftnatgasprices_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/canadian-pipeline-export-lng-beaufort-190000074.html?.tsrc=rss",
-    "title_newcanadianpipelinewouldexportlngfromthebeaufortsea_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/02/gold-or-silver-which-precious-metal-is-the-better-buy-in-2027/?.tsrc=rss",
-    "title_goldorsilverwhichpreciousmetalisthebetterbuyin2027_2026-12-02",
-    "link_https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200013975.html?.tsrc=rss",
-    "title_bcgoldsilver_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-rise-us-181112048.html?.tsrc=rss",
-    "title_exchangetradedfundsriseusequitiesmixedaftermidday_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
-    "title_exchangetradedfundsequityfuturesmixedprebellwednesdayasinvestorsreassessaistocks_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-etf-iwm-102002937.html?.tsrc=rss",
-    "title_shouldisharesrussell2000etfiwmbeonyourinvestingradar_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/2027-oil-glut-exists-paper-010000105.html?.tsrc=rss",
-    "title_the2027oilglutexistsonpapernotinthetanks_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/02/here-s-how-many-shares-of-voo-you-d-need-to-match-the-average-social-security-check/?.tsrc=rss",
-    "title_hereshowmanysharesofvooyoudneedtomatchtheaveragesocialsecuritycheck_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/02/should-you-invest-10000-in-the-vanguard-sp-500-etf-voo-in-december/?.tsrc=rss",
-    "title_shouldyouinvest10000inthevanguardsp500etfvooindecember_2026-12-02",
-    "link_https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
-    "title_jensenhuangreturnstooffenseaheadofhissenatetestimony_2026-12-02",
-    "link_https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html?.tsrc=rss",
-    "title_snowflakestocksoarsonsolidq3revenueexpandedmicrosoftdeal_2026-12-02",
-    "link_https://finance.yahoo.com/m/eb0f7552-f421-3145-8ad4-cceb4adc4fa9/snowflake-stock-surges-after.html?.tsrc=rss",
-    "title_snowflakestocksurgesafterrevenuebeatandfreshmicrosoftbet_2026-12-02",
-    "link_https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-slip-nasdaq-futures-gain-amid-focus-on-huang-s-congress-testimony-and-fed-policy-decision-bb-crm-snow-mdb-garner-attention/cN55BDNR9qe?.tsrc=rss",
-    "title_dowsp500futuresslipnasdaqfuturesgainamidfocusonhuangscongresstestimonyandfedpolicydecisionbbcrmsnowmdbgarnerattention_2026-12-02",
-    "link_https://financialpost.com/news/news-of-the-day-telus-selling-health-unit-tds-new-ai-chief-seaspan-buys-ontario-shipyards-ceo-succession-planning-scotiabank-beats-expectations-and-more/?.tsrc=rss",
-    "title_newsofthedaytelussellshealthunittdsnewaichiefseaspanbuysontarioshipyardsceosuccessionplanningscotiabankbeatsexpectationsandmore_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/anthropic-historic-growth-bullish-ipo-210700687.html?.tsrc=rss",
-    "title_anthropichistoricgrowthabullishiposetup_2026-12-02",
-    "link_https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html?.tsrc=rss",
-    "title_berkshirecoulddrop99andstillbeatthespbuffettslesson_2026-12-02",
-    "link_https://finance.yahoo.com/video/enterprises-latest-ai-models-215000461.html?.tsrc=rss",
-    "title_doenterprisesneedtohavethelatestaimodels_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/02/this-chart-highlights-the-biggest-debate-about-hyperscalers-right-now/?.tsrc=rss",
-    "title_thischarthighlightsthebiggestdebateabouthyperscalersrightnow_2026-12-02",
-    "link_https://stocktwits.com/news-articles/markets/equity/meta-eyes-massive-google-tpu-capacity-through-crux-ai-and-google-cloud-report/cN5TubMR9qb?.tsrc=rss",
-    "title_metaeyesmassivegoogletpucapacitythroughcruxaiandgooglecloudreport_2026-12-02",
-    "link_https://www.benzinga.com/markets/prediction-markets/26/12/63788806/jamie-dimon-warren-buffett-investing?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-    "title_jamiedimonrevealswhatmostinvestorsgetwrongaboutwarrenbuffett_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/exxonmobils-growth-strategy-boost-cash-140800905.html?.tsrc=rss",
-    "title_willexxonmobilsgrowthstrategyboostcashflowsthrough2030_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/visa-ai-powered-fraud-defenses-194800066.html?.tsrc=rss",
-    "title_visasaipoweredfrauddefenseshelpprotectholidayshoppersasfraudattemptssurgeduringblackfridayandcybermonday_2026-12-02",
-    "link_https://finance.yahoo.com/economy/articles/early-payments-data-shows-black-152800874.html?.tsrc=rss",
-    "title_earlypaymentsdatashowsblackfridayretailsalesup58fromlastyear_2026-12-02",
-    "link_https://finance.yahoo.com/video/a-look-back-on-warren-buffetts-history-of-tech-investing-221143828.html?.tsrc=rss",
-    "title_alookbackonwarrenbuffettshistoryoftechinvesting_2026-12-02",
-    "link_https://247wallst.com/investing/2026/12/02/warren-buffett-warned-in-1996-that-he-wouldnt-buy-berkshire-at-that-price-a-70-year-old-who-bought-20-class-b-shares-anyway-just-watched-the-stocks-first-day-without-him-and-her-1000-shares-are/?.tsrc=rss",
-    "title_warrenbuffettwarnedin1996thathewouldntbuyberkshireatthatpricea70yearoldwhobought20classbsharesanywayjustwatchedthestocksfirstdaywithouthimandher1000sharesareworth576000_2026-12-02",
-    "link_https://myfirstmillion.videonest.co/videos/2531141/the-partnership-that-shaped-warren-buffett-s-think-gcP6d27h-6?.tsrc=rss",
-    "title_thepartnershipthatshapedwarrenbuffettsthinking_2026-12-02",
-    "link_https://finance.yahoo.com/economy/articles/black-friday-sales-growth-mainly-172703617.html?.tsrc=rss",
-    "title_blackfridaysalesgrowthmainlydrivenbyinflationwedbushsays_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/mastercard-approves-15-dividend-hike-151014172.html?.tsrc=rss",
-    "title_mastercardapproves15dividendhikeauthorizesbillionsinbuyback_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-rises-market-214502267.html?.tsrc=rss",
-    "title_unitedhealthgroupunhrisesasmarkettakesadipkeyfacts_2026-12-02",
-    "link_https://finance.yahoo.com/m/c479df99-4e86-3fe1-9d8d-8b2a44ceb356/unitedhealth-gets-booted-off.html?.tsrc=rss",
-    "title_unitedhealthgetsbootedoffgoldmanconvictionlist5stocksitadded_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/procter-gamble-doubters-missed-141126022.html?.tsrc=rss",
-    "title_whatproctergambledoubtersmissed_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-cost-priced-perfection-180941438.html?.tsrc=rss",
-    "title_iscostcowholesalecostpricedforperfectionafterearningsgrowth_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/01/if-you-d-invested-usd5-000-in-schd-10-years-ago-here-s-what-you-d-have-in-passive-income/?.tsrc=rss",
-    "title_ifyoudinvested5000inschd10yearsagohereswhatyoudhaveinpassiveincome_2026-12-01",
-    "link_https://247wallst.com/investing/2026/12/02/jj-now-expects-its-earnings-to-fall-this-year-after-the-ollin-deal/?.tsrc=rss",
-    "title_jjnowexpectsitsearningstofallthisyearaftertheollindeal_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/merck-completes-us-11-3-160000519.html?.tsrc=rss",
-    "title_merckcompletesus113billionacquisitionofbiotechne_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/molecular-weight-markers-global-strategic-144600475.html?.tsrc=rss",
-    "title_molecularweightmarkersglobalstrategicbusinessreport2026capitalizeon126cagrtous22billionby2032asthermofisherscientificbioradmerckagilentandqiagendisruptthemarket_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/global-market-cancer-gene-therapy-144500262.html?.tsrc=rss",
-    "title_theglobalmarketforcancergenetherapy20262032capitalizeon208cagrwithgileadsciencesnovartismerckadaptimmuneandglaxosmithkline_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/abbvie-analyst-weighs-depression-therapy-151205029.html?.tsrc=rss",
-    "title_abbvieanalystweighsdepressiontherapydataagainstfuturevraylarcliff_2026-12-02",
-    "link_https://www.proactiveinvestors.com/companies/news/1102848/box-s-growth-acceleration-strengthens-ai-investment-case-says-bofa-1102848.html?.tsrc=rss",
-    "title_boxsgrowthaccelerationstrengthensaiinvestmentcasesaysbofa_2026-12-02",
-    "link_https://www.thestreet.com/investing/stocks/bank-of-america-cuts-broadcom-price-target-ahead-of-earnings?.tsrc=rss",
-    "title_bankofamericaresetsbroadcompricetargetaheadofearnings_2026-12-02",
-    "link_https://finance.yahoo.com/video/salesforce-announces-openai-partnership-stock-sinks-on-guidance-215159247.html?.tsrc=rss",
-    "title_salesforceannouncesopenaipartnershipstocksinksonguidance_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/chevron-announces-2027-capex-budget-230000187.html?.tsrc=rss",
-    "title_chevronannounces2027capexbudgetof185to195billion_2026-12-02",
-    "link_https://www.marketbeat.com/instant-alerts/event-walmart-sees-marketplace-as-biggest-growth-opportunity-with-stores-speeding-delivery-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-    "title_walmartseesmarketplaceasbiggestgrowthopportunitywithstoresspeedingdelivery_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-why-buffett-moved-183626816.html?.tsrc=rss",
-    "title_walmartwmtwhybuffettmovedonfromtheretailgiant_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/article/coca-cola-partners-with-movie-giant-regal-cinemas-a-second-jab-at-pepsico-203901977.html?.tsrc=rss",
-    "title_cocacolapartnerswithmoviegiantregalcinemasasecondjabatpepsico_2026-12-02",
-    "link_https://www.fool.com/coverage/better-buy/2026/12/02/walt-disney-vs-netflix-netflix-is-growing-faster-but-disney-is-cheaper-which-stock-wins-in-2027/?.tsrc=rss",
-    "title_waltdisneyvsnetflixnetflixisgrowingfasterbutdisneyischeaperwhichstockwinsin2027_2026-12-02",
-    "link_https://www.trefis.com/stock/adbe/articles/630563/what-are-adobe-stock-bears-missing/2026-12-02?.tsrc=rss",
-    "title_whatareadobestockbearsmissing_2026-12-02",
-    "link_https://www.trefis.com/stock/adbe/articles/630383/adobe-holders-have-mostly-lost-on-report-days/2026-12-02?.tsrc=rss",
-    "title_adobeholdershavemostlylostonreportdays_2026-12-02",
-    "link_https://www.barchart.com/story/news/9106402/disney-stock-just-hit-a-4-year-high-but-i-like-this-stock-better-instead?.tsrc=rss",
-    "title_disneystockjusthita4yearhighbutilikethisstockbetterinstead_2026-12-02",
-    "link_https://www.fool.com/coverage/better-buy/2026/12/02/chipotle-mexican-grill-vs-mcdonald-s-which-stock-is-a-better-buy/?.tsrc=rss",
-    "title_chipotlemexicangrillvsmcdonaldswhichstockisabetterbuy_2026-12-02",
-    "link_https://www.marketbeat.com/instant-alerts/event-qualcomm-holds-2027-forecast-as-data-center-demand-outpaces-supply-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-    "title_qualcommholds2027forecastasdatacenterdemandoutpacessupply_2026-12-01",
-    "link_https://247wallst.com/investing/2026/12/02/cisco-is-up-34-this-year-while-ibm-is-down-14-heres-how-their-dividends-compare/?.tsrc=rss",
-    "title_ciscoisup34thisyearwhileibmisdown14hereshowtheirdividendscompare_2026-12-02",
-    "link_https://nypost.com/2026/12/02/us-news/tech-layoffs-hit-bay-area-as-cisco-linkedin-slash-252-jobs/?.tsrc=rss",
-    "title_bayareatechgiantsannouncejobcutsassiliconvalleylayoffsdeepen_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/oracle-fails-suit-alleging-misled-193214805.html?.tsrc=rss",
-    "title_oraclefailstogetsuitallegingitmisledbondholderstossed_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/history-says-steer-clear-oracle-184146364.html?.tsrc=rss",
-    "title_historysayssteerclearoforaclestockindecember_2026-12-02",
-    "link_https://finance.yahoo.com/video/sheila-bair-reflects-buffetts-support-223048480.html?.tsrc=rss",
-    "title_sheilabairreflectsonbuffettssupportduringthefinancialcrisis_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/wells-fargo-company-wfc-trending-130004914.html?.tsrc=rss",
-    "title_wellsfargocompanywfcisatrendingstockfactstoknowbeforebettingonit_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/wells-fargo-present-goldman-sachs-130000579.html?.tsrc=rss",
-    "title_wellsfargotopresentatthegoldmansachsfinancialservicesconference_2026-12-02",
-    "link_https://unchainedcrypto.com/austin-campbell-says-ibm-may-have-had-it-right-with-hyperledger-as-dtcc-spreads-across-chains/?.tsrc=rss",
-    "title_austincampbellsaysibmmayhavehaditrightwithhyperledgerasdtccspreadsacrosschains_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/intuit-cto-alex-balazs-present-210100570.html?.tsrc=rss",
-    "title_intuitctoalexbalazstopresentatthebarclays24thannualglobaltechnologyconference_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/intuit-cfo-sandeep-aujla-present-210000926.html?.tsrc=rss",
-    "title_intuitcfosandeepaujlatopresentatthenasdaq55thinvestorconference_2026-12-01",
-    "link_https://finance.yahoo.com/technology/ai/articles/caterpillar-2-gigawatt-data-center-002650386.html?.tsrc=rss",
-    "title_caterpillars2gigawattdatacenterorderbringsa2027executiontest_2026-12-01",
-    "link_https://finance.yahoo.com/technology/articles/chris-smith-join-shenandoah-telecommunications-211500515.html?.tsrc=rss",
-    "title_chrissmithtojoinshenandoahtelecommunicationscompanyasexecutivevicepresidentandchiefoperatingofficer_2026-12-01",
-    "link_https://www.verdict.co.uk/servicenow-expands-aws-partnership/?.tsrc=rss",
-    "title_servicenowexpandsawspartnershipforaiagentgovernance_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/asml-asml-vs-amat-lrcx-093507725.html?.tsrc=rss",
-    "title_asmlasmlvsamatandlrcxcantheeuvmonopolykeepcompoundingthroughtheaichipboom_2026-12-02",
-    "link_https://www.tikr.com/blog/freedom-broker-cut-its-applied-materials-target-to-490-after-a-beat-it-still-sees-47-upside?ref=yahoofinance&tlnk=yf-261201-4qw89m64&.tsrc=rss",
-    "title_freedombrokercutitsappliedmaterialstargetto490afterabeatitstillsees47upside_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/3-sales-growth-stocks-buy-114700699.html?.tsrc=rss",
-    "title_3salesgrowthstockstobuyamidinflationandratehikefears_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/intuitive-surgical-isrg-stock-may-051453645.html?.tsrc=rss",
-    "title_intuitivesurgicalisrgstockmaybe11undervaluedfollowingaisurgerygrowthnews_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/01/2-beaten-down-stocks-to-buy-in-december-and-hold-for-10-years/?.tsrc=rss",
-    "title_2beatendownstockstobuyindecemberandholdfor10years_2026-12-01",
-    "link_https://finance.yahoo.com/m/d60d1365-6942-3885-8472-0cfbc0e7ae13/amgen%E2%80%99s-stock-rally-doesn%E2%80%99t.html?.tsrc=rss",
-    "title_amgensstockrallydoesnthingeonaweightlossdrug_2026-12-02",
-    "link_https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html?.tsrc=rss",
-    "title_warrenbuffettdiesat96whatthegreatestinvestortaughtus_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/worth-investing-rtx-rtx-based-133002013.html?.tsrc=rss",
-    "title_isitworthinvestinginrtxrtxbasedonwallstreetsbullishviews_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/booking-holdings-bkng-stock-sees-180934266.html?.tsrc=rss",
-    "title_bookingholdingsbkngstockseesfairvaluecutafteranalyststrimtargetsfollowingguidance_2026-12-02",
-    "link_https://www.barchart.com/story/news/9095948/how-is-mondelezs-stock-performance-compared-to-other-consumer-staples-stocks?.tsrc=rss",
-    "title_howismondelezsstockperformancecomparedtootherconsumerstaplesstocks_2026-12-02",
-    "link_https://www.barchart.com/story/news/9092873/do-wall-street-analysts-like-elevance-health-stock?.tsrc=rss",
-    "title_dowallstreetanalystslikeelevancehealthstock_2026-12-02",
-    "link_https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss",
-    "title_whatwarrenbuffettknewthatjensenhuangstilldoesnt_2026-12-02",
-    "link_https://www.marketbeat.com/instant-alerts/event-lam-research-sees-advanced-packaging-growth-above-70-as-chipmakers-push-for-speed-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-    "title_lamresearchseesadvancedpackaginggrowthabove70aschipmakerspushforspeed_2026-12-02",
-    "link_https://finance.yahoo.com/economy/article/private-employers-added-76000-jobs-last-month-as-market-remains-stable-135329482.html?.tsrc=rss",
-    "title_privateemployersadded76000jobslastmonthasmarketremainsstable_2026-12-02",
-    "link_https://247wallst.com/investing/2026/12/02/adp-has-raised-its-dividend-927-in-20-years-heres-what-1000-invested-then-would-be-worth-today/?.tsrc=rss",
-    "title_adphasraiseditsdividend927in20yearshereswhat1000investedthenwouldbeworthtoday_2026-12-02",
-    "link_https://finance.yahoo.com/news/boeing-ba-becomes-archer-largest-221137014.html?.tsrc=rss",
-    "title_boeingbabecomesarcherslargestshareholderafterunittransfer_2026-12-02",
-    "link_https://finance.yahoo.com/m/d4fa3587-05ee-3a1e-bba8-e8f968ba787d/air-taxi-maker-completes-deal.html?.tsrc=rss",
-    "title_airtaximakercompletesdealforboeingsdronevtolsubsidiaries_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/unmanned-combat-systems-market-global-140400559.html?.tsrc=rss",
-    "title_unmannedcombatsystemsmarketglobalforecast20262032growthfrom1588billion2026to3318billionby2032profilinggeneralatomicslockheedmartinnorthropgrummanbaykarotherkeyplayers_2026-12-02",
-    "link_https://www.barchart.com/story/news/9098801/is-chubb-limited-stock-outperforming-the-nasdaq?.tsrc=rss",
-    "title_ischubblimitedstockoutperformingthenasdaq_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/01/regeneron-reported-record-sales-for-dupixent-eylea-hd-and-libtayo-buy-sell-or-hold/?.tsrc=rss",
-    "title_regeneronreportedrecordsalesfordupixenteyleahdandlibtayobuysellorhold_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/chip-index-closes-9-883-140000516.html?.tsrc=rss",
-    "title_chipindexclosesat988319afteramonthofrecordquarters_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/gilead-sciences-gild-wins-priority-162205203.html?.tsrc=rss",
-    "title_gileadsciencesgildwinspriorityreviewforhivtreatmentininfantsandchildren_2026-12-02",
-    "link_https://www.barchart.com/story/news/9103093/medtronic-stock-is-mdt-underperforming-the-healthcare-sector?.tsrc=rss",
-    "title_medtronicstockismdtunderperformingthehealthcaresector_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/cvs-health-cvs-split-plan-190815831.html?.tsrc=rss",
-    "title_cvshealthcvssplitplanputsitsundervaluednarrativebackinfocus_2026-12-01",
-    "link_https://www.tikr.com/blog/10-big-funds-bought-charles-schwab-last-quarter-while-11-sold-whos-right?ref=yahoofinance&tlnk=yf-261202-fvhwcxq6&.tsrc=rss",
-    "title_10bigfundsboughtcharlesschwablastquarterwhile11soldwhosright_2026-12-02",
-    "link_https://finance.yahoo.com/technology/articles/crowdstrike-named-leader-inaugural-2026-171900116.html?.tsrc=rss",
-    "title_crowdstrikenamedaleaderintheinaugural2026gartnermagicquadrantforintegratedsecurityoperationscentersystemsisocandaleaderinthe2026gartnermagicquadrantforsiem_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/altria-group-mo-behind-latest-051844252.html?.tsrc=rss",
-    "title_altriagroupmowhatisbehindthelatestattention_2026-12-02",
-    "link_https://finance.yahoo.com/media-advertising/articles/t-mobile-investing-more-1-140800562.html?.tsrc=rss",
-    "title_tmobileinvestingmorethan1milliontobringthejoyofconnectiontocommunitiesnationwidethisholidayseason_2026-12-02",
-    "link_https://stocktwits.com/news-articles/markets/equity/nok-stock-nokia-nvidia-ai-ran-physical-ai-t-mobile-serve-robotics-trials/cN5T3V8R9Yl?.tsrc=rss",
-    "title_nokstockkicksoffdecemberwithapopnokianvidiapushairanforwardwithrealworldphysicalaitrials_2026-12-01",
-    "link_https://stocktwits.com/news-articles/markets/equity/brian-chesky-reveals-how-berkshire-shareholders-sparked-warren-buffett-s-interest-in-airbnb/cN5Ti5ZR9p7?.tsrc=rss",
-    "title_briancheskyrevealshowberkshireshareholderssparkedwarrenbuffettsinterestinairbnb_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/cadence-participate-upcoming-investor-conferences-211500594.html?.tsrc=rss",
-    "title_cadencetoparticipateinupcominginvestorconferences_2026-12-01",
-    "link_https://www.hotelmanagement-network.com/news/peachtree-group-opens-two-extended-stay-hotels-in-alabama/?.tsrc=rss",
-    "title_peachtreegroupopenstwoextendedstayhotelsinalabama_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/ftc-prepares-lawsuit-block-cintas-194325982.html?.tsrc=rss",
-    "title_ftcprepareslawsuittoblockcintasunifirst55bmergerreport_2026-12-02",
-    "link_https://www.marketbeat.com/articles/microchip-technology-is-carving-out-its-data-center-business-to-unlock-ai-value/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-    "title_microchiptechnologyiscarvingoutitsdatacenterbusinesstounlockaivalue_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/dexcom-dxcm-shares-moved-driving-061051036.html?.tsrc=rss",
-    "title_dexcomdxcmsharesmovedsowhatisdrivingattentionnow_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-surges-20-140100201.html?.tsrc=rss",
-    "title_paloaltonetworkssurges20in3monthsholdorfoldthestock_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/keurig-dr-pepper-kdp-stock-001451383.html?.tsrc=rss",
-    "title_keurigdrpepperkdpstockmaybefullypriceddespiteits26run_2026-12-01",
-    "link_https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
-    "title_isjensenhuangnvidiasbiggestrisk_2026-12-01",
-    "link_https://www.trefis.com/stock/lulu/articles/630456/should-you-buy-lululemon-stock-for-its-cash/2026-12-02?.tsrc=rss",
-    "title_shouldyoubuylululemonstockforitscash_2026-12-02",
-    "link_https://www.tikr.com/blog/warren-buffett-dies-at-96-greg-abel-is-already-preparing-to-exit-kraft-heinz?ref=yahoofinance&tlnk=yf-261202-h94frmvr&.tsrc=rss",
-    "title_warrenbuffettdiesat96gregabelisalreadypreparingtoexitkraftheinz_2026-12-02",
-    "link_https://www.tikr.com/blog/better-high-yield-dividend-stock-comcast-vs-kraft-heinz?ref=yahoofinancedividend&tlnk=yf-261201-2f3jgwxq&.tsrc=rss",
-    "title_betterhighyielddividendstockcomcastvskraftheinz_2026-12-01",
-    "link_https://www.trefis.com/stock/idxx/articles/630420/own-idexx-mind-your-stake-size-not-the-fed/2026-12-02?.tsrc=rss",
-    "title_ownidexxmindyourstakesizenotthefed_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/aep-applauds-passage-bipartisan-american-000500258.html?.tsrc=rss",
-    "title_aepapplaudspassageofthebipartisanamericanaffordabilityandjobsact_2026-12-01",
-    "link_https://www.tikr.com/blog/zscaler-stock-downgrade-citizens-jmp-crowdstrike-deal?ref=yahoofinance&tlnk=yf-261202-9fm72m44&.tsrc=rss",
-    "title_citizensjmpjustdowngradedzscaleranditsnotaboutits20revenuegrowth_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/crowdstrike-q3-earnings-call-details-140000001.html?.tsrc=rss",
-    "title_crowdstrikeq3earningscalldetails439billionzscalerdeal_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/illumina-secures-expanded-fda-approval-141500557.html?.tsrc=rss",
-    "title_illuminasecuresexpandedfdaapprovalfortrusightoncologycomprehensiveasacompaniondiagnosticforelilillysretevmo_2026-12-02",
-    "link_https://www.trefis.com/stock/ilmn/articles/630132/is-illumina-still-the-best-way-to-own-biology-tools/2026-12-01?.tsrc=rss",
-    "title_isilluminastillthebestwaytoownbiologytools_2026-12-01",
-    "link_https://www.trefis.com/stock/ceg/articles/630411/is-constellation-energy-stock-now-an-nvidia-bet/2026-12-02?.tsrc=rss",
-    "title_isconstellationenergystocknowannvidiabet_2026-12-02",
-    "link_https://finance.yahoo.com/media-advertising/articles/gift-big-lil-keep-iconic-170000517.html?.tsrc=rss",
-    "title_correctiontequiladonjulio_2026-12-02",
-    "link_https://www.marketingdive.com/news/don-julio-doordash-tap-lil-jon-and-big-sean-to-assist-last-minute-gift-giv/876115/?.tsrc=rss",
-    "title_donjuliodoordashtapliljonandbigseantoassistlastminutegiftgivers_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html?.tsrc=rss",
-    "title_onsemiconductoronstocklooksrichbasedoncashflow_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/why-did-semiconductor-shares-climb-031408775.html?.tsrc=rss",
-    "title_whydidonsemiconductoronsharesclimbtoday_2026-12-01",
-    "link_https://www.trefis.com/stock/mstr/articles/630647/if-you-ran-strategy-what-would-you-do/2026-12-02?.tsrc=rss",
-    "title_ifyouranstrategywhatwouldyoudo_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/full-production-vera-rubin-platform-141554103.html?.tsrc=rss",
-    "title_fullproductionofverarubinplatformstrengthensnvidiacorporationnvda_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/5-tech-stocks-were-novembers-131336096.html?.tsrc=rss",
-    "title_these5techstockswerenovembersbiggestlosers_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-extends-strong-071437282.html?.tsrc=rss",
-    "title_armholdingsarmextendsstronggrowthistheupsidealreadypricedin_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-takes-stake-061230252.html?.tsrc=rss",
-    "title_armholdingsarmtakesastakeinaicpustartup_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html?.tsrc=rss",
-    "title_irenstockgetsatoughrealitycheckfromwallstreet_2026-12-02",
-    "link_https://www.tikr.com/blog/cipher-digital-soars-24-in-a-week-iren-up-22-as-texas-reopens-permits-and-ai-data-center-stocks-rebound?ref=yahoofinance&tlnk=yf-261202-wvrh893q&.tsrc=rss",
-    "title_cipherdigitalsoars27inaweekirenup25astexasreopenspermitsandaidatacenterstocksrebound_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/something-fall-back-says-top-000812117.html?.tsrc=rss",
-    "title_somethingtofallbackonsaystopinvestoraboutsandiskstock_2026-12-02",
-    "link_https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html?.tsrc=rss",
-    "title_tesladiscusseshavingintelmakeitsaichipsifspacexventurefallsbehindreportsays_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/openai-reverses-cursor-cutoff-deal-021036278.html?.tsrc=rss",
-    "title_openaireversescursorcutoffafternewdealwithspacex_2026-12-02",
-    "link_https://www.barchart.com/story/news/9102823/cerebras-stock-sizzles-on-an-agentic-ai-partnership-with-nvidia-load-up-on-cbrs-now?.tsrc=rss",
-    "title_cerebrasstocksizzlesonanagenticaipartnershipwithnvidialoaduponcbrsnow_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/02/down-66-is-rocket-lab-stock-a-buy-for-2027/?.tsrc=rss",
-    "title_down66isrocketlabstockabuyfor2027_2026-12-02",
-    "link_https://247wallst.com/investing/2026/12/02/this-companys-backlog-could-tell-investors-something-important-about-its-future/?.tsrc=rss",
-    "title_thiscompanysbacklogcouldtellinvestorssomethingimportantaboutitsfuture_2026-12-02",
-    "link_http://www.intellinews.com/banks-told-to-bankroll-seoul-s-desperate-stock-market-rescue-489778/?.tsrc=rss",
-    "title_bankstoldtobankrollseoulsdesperatestockmarketrescue_2026-12-02",
-    "link_https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh?.tsrc=rss",
-    "title_musndkskhystartdecemberhotmicroninksdealspast2031saysevenminimumpricescanbeatpastmarginhighs_2026-12-01",
-    "link_https://finance.yahoo.com/technology/ai/articles/nebius-expands-partner-ecosystem-enterprise-133500970.html?.tsrc=rss",
-    "title_nebiusexpandspartnerecosystemcanenterprisedemandfuelgrowth_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/nebius-targets-13-billion-2027-001849992.html?.tsrc=rss",
-    "title_nebiustargetsupto13billionin2027salescancapacitycatchup_2026-12-01",
-    "link_https://finance.yahoo.com/economy/articles/canadas-economy-grew-0-5-152700759.html?.tsrc=rss",
-    "title_canadaseconomygrew05inq3asbankresultsweekgetsunderway_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/td-bank-group-appoints-jason-151500034.html?.tsrc=rss",
-    "title_tdbankgroupappointsjasoncowleschiefaiofficer_2026-12-02",
-    "link_https://www.fool.com/investing/2026/12/01/2-bank-stocks-to-buy-for-dividend-growth-in-2027/?.tsrc=rss",
-    "title_2bankstockstobuyfordividendgrowthin2027_2026-12-01",
-    "link_https://www.proactiveinvestors.com/companies/news/1102835/scotiabank-beats-credit-loss-expectations-as-quarterly-profit-rises-but-international-growth-disappoints-1102835.html?.tsrc=rss",
-    "title_scotiabankbeatscreditlossexpectationsasquarterlyprofitrisesbutinternationalgrowthdisappoints_2026-12-02",
-    "link_https://financialpost.com/finance/banking/scotiabank-beats-analysts-expectations-higher-profits-canadian-banking-wealth-management/?.tsrc=rss",
-    "title_scotiabankbeatsanalystsq4expectationsduetohigherprofitsincanadianbankingwealthmanagement_2026-12-02",
-    "link_https://www.fool.com/earnings/call-transcripts/2026/12/02/scotiabank-bns-q4-2026-earnings-call-transcript/?.tsrc=rss",
-    "title_scotiabankbnsq42026earningscalltranscript_2026-12-02",
-    "link_https://www.proactiveinvestors.com/companies/news/1102837/bank-of-montreal-reports-higher-fourth-quarter-earnings-as-loan-growth-accelerates-1102837.html?.tsrc=rss",
-    "title_bankofmontrealreportshigherfourthquarterearningsasloangrowthaccelerates_2026-12-02",
-    "link_https://financialpost.com/finance/banking/bmo-higher-canadian-us-profits-top-analysts-expectations-fourth-quarter/?.tsrc=rss",
-    "title_bmohikesdividendasitbeatsanalystsfourthquarterearningsexpectations_2026-12-02",
-    "link_https://financialpost.com/investing/nvidia-scandal-shows-investors-cant-ignore-ceo-succession-planning/?.tsrc=rss",
-    "title_nvidiascandalshowsinvestorscantaffordtoignoreceosuccessionplanningsaysbmo_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/metro-tsx-mru-stock-gets-021252967.html?.tsrc=rss",
-    "title_metrotsxmrustockgetsfairvaluebumpasanalystssplitonupside_2026-12-02",
-    "link_https://finance.yahoo.com/healthcare/articles/pediatric-care-travels-manulife-becomes-130000683.html?.tsrc=rss",
-    "title_pediatriccarethattravelswithyoumanulifebecomesfirstinsurerincanadatobringkixcaretotravelinsurance_2026-12-02",
-    "link_https://finance.yahoo.com/video/rbc-feels-good-ai-outlook-232532147.html?.tsrc=rss",
-    "title_rbcfeelsgoodaboutaioutlooklascellessays_2026-12-02",
-    "link_https://finance.yahoo.com/news/13-99-million-barrels-day-134600008.html?.tsrc=rss",
-    "title_at1399millionbarrelsadayuscrudeoutputedgedupinseptember_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/halliburton-aramco-unveil-breakthrough-drilling-121800193.html?.tsrc=rss",
-    "title_halliburtonandaramcounveilbreakthroughdrillingtechnology_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/suncor-plans-c-12-billion-013931921.html?.tsrc=rss",
-    "title_suncorplansc12billionbuybackasrefiningheadsforrecordyear_2026-12-02",
-    "link_https://finance.yahoo.com/energy/articles/suncor-energy-announces-2027-guidance-220000636.html?.tsrc=rss",
-    "title_suncorenergyannounces2027guidanceincluding12billionofsharerepurchases_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-value-investing-legacy-121000571.html?.tsrc=rss",
-    "title_warrenbuffettsvalueinvestinglegacy4undervaluedstockstobuy_2026-12-02",
-    "link_https://247wallst.com/personal-finance/2026/12/02/can-you-retire-on-500000-at-6-5-it-pays-2708-a-month-heres-what-that-covers-and-what-it-doesnt/?.tsrc=rss",
-    "title_canyouretireon500000at65itpays2708amonthhereswhatthatcoversandwhatitdoesnt_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/newmont-maintain-earnings-momentum-amid-123800860.html?.tsrc=rss",
-    "title_cannewmontmaintainearningsmomentumamidproductionheadwinds_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/3-canadian-value-stocks-december-201045380.html?.tsrc=rss",
-    "title_3canadianvaluestocksfordecember2026_2026-12-01",
-    "link_https://www.fool.com/earnings/takeaways/2026/12/01/agnico-eagle-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-    "title_agnicoeagle3keytakeawaysforlongterminvestors_2026-12-01",
-    "link_https://finance.yahoo.com/energy/articles/tourmaline-declares-quarterly-dividend-213000521.html?.tsrc=rss",
-    "title_tourmalinedeclaresquarterlydividend_2026-12-01",
-    "link_https://finance.yahoo.com/markets/stocks/articles/centauri-minerals-appoints-doug-ramshaw-110000708.html?.tsrc=rss",
-    "title_centaurimineralsappointsdougramshawtoboardofdirectors_2026-12-02",
-    "link_https://finance.yahoo.com/markets/commodities/articles/evolve-royalties-announces-closing-acquisitions-221700357.html?.tsrc=rss",
-    "title_evolveroyaltiesannouncesclosingofacquisitionsoffiveroyaltyinterestsinqubecandnewbrunswick_2026-12-01",
-    "link_https://www.mining-technology.com/news/generation-mining-911m-marathon-project-ontario/?.tsrc=rss",
-    "title_generationminingsecures911mformarathonprojectinontario_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/cyber-monday-shoppers-flocked-shopify-201257250.html?.tsrc=rss",
-    "title_cybermondayshoppersflockedtoshopifyintoan83xearningstrap_2026-12-02",
-    "link_https://www.proactiveinvestors.com/companies/news/1102841/shopify-s-black-friday-strength-points-to-strong-fourth-quarter-says-bofa-1102841.html?.tsrc=rss",
-    "title_shopifysblackfridaystrengthpointstostrongfourthquartersaysbofa_2026-12-02",
-    "link_https://www.fool.com/coverage/better-buy/2026/12/02/etsy-vs-shopify-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-    "title_etsyvsshopifywhichstockisabetterbuyfor2027_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/cgi-named-leader-2026-idc-113000604.html?.tsrc=rss",
-    "title_cginamedaleaderinthe2026idcmarketscapeforworldwidecloudprofessionalservicesintheaiera_2026-12-02",
-    "link_https://www.wastedive.com/news/waste-connections-acquires-south-dakota-mrf-millennium-recycling/876102/?.tsrc=rss",
-    "title_wasteconnectionsacquiressouthdakotamrfoperator_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/canadian-pacific-kansas-city-tsx-232005355.html?.tsrc=rss",
-    "title_iscanadianpacifickansascitytsxcpfullypricedfollowingitsgrainnetworkawards_2026-12-02",
-    "link_https://finance.yahoo.com/technology/ai/articles/ats-kcf-technologies-partner-help-190000520.html?.tsrc=rss",
-    "title_atsandkcftechnologiespartnertohelpmanufacturerspreventequipmentfailuresandimprovereliability_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/stantec-just-one-3-canadian-211525918.html?.tsrc=rss",
-    "title_stantecisjustoneofthese3canadiancashflowstocks_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/stantec-host-2026-investor-day-205400284.html?.tsrc=rss",
-    "title_stantectohostits2026investordayondecember82026_2026-12-01",
-    "link_https://finance.yahoo.com/news/bell-nokia-bring-ai-powered-130000670.html?.tsrc=rss",
-    "title_bellandnokiabringaipowerednetworktechnologytobellscommercial5gnetwork_2026-12-02",
-    "link_https://finance.yahoo.com/markets/stocks/articles/fortis-tsx-fts-stock-looks-002159776.html?.tsrc=rss",
-    "title_fortistsxftsstocklooksaboutrightasorganicgrowthfocusbuilds_2026-12-02",
-    "link_https://financialpost.com/news/telus-sell-birch-hill-725-million/?.tsrc=rss",
-    "title_telusagreestosellpartofhealthunittobirchhillfor725million_2026-12-02"
+    "title_tdcowennamedthisstockabestideafor2027_2026-12-01"
   ],
   "stats_today": {
-    "news_dispatches": 13,
-    "price_fires": 0,
+    "news_dispatches": 898,
+    "price_fires": 357,
     "earnings_cards": 310,
-    "options_radars": 0,
-    "options_setups": 0
+    "options_radars": 10,
+    "options_setups": 1000
   },
   "stats_lifetime": {
-    "news_dispatches": 44107,
+    "news_dispatches": 44094,
     "price_fires": 14188,
     "earnings_cards": 1310,
     "options_radars": 1277,
