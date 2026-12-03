@@ -1,1636 +1,311 @@
 {
-  "stock_session_date": "2026-12-01",
-  "crypto_session_date": "2026-12-01",
+  "stock_session_date": "2026-12-03",
+  "crypto_session_date": "2026-12-03",
   "premarket_tickers": {
-    "SI=F": {
-      "last_price": 44.005,
+    "GC=F": {
+      "last_price": 3774.8,
       "history": [
-        "+2.85%",
-        "+3.92%",
-        "+2.53%"
+        "+2.59%"
+      ]
+    },
+    "SI=F": {
+      "last_price": 46.365,
+      "history": [
+        "+4.81%"
       ]
     },
     "CL=F": {
-      "last_price": 84.61,
+      "last_price": 85.7,
       "history": [
-        "+1.46%",
-        "+2.68%"
-      ]
-    },
-    "BZ=F": {
-      "last_price": 90.57,
-      "history": [
-        "-6.68%",
-        "-5.32%"
-      ]
-    },
-    "NG=F": {
-      "last_price": 3.511,
-      "history": [
-        "+1.92%",
-        "+3.78%"
-      ]
-    },
-    "SLV": {
-      "last_price": 39.4215,
-      "history": [
-        "+1.47%",
-        "+2.91%",
-        "+1.60%"
-      ]
-    },
-    "USO": {
-      "last_price": 141.71,
-      "history": [
-        "+1.47%",
-        "+3.08%"
-      ]
-    },
-    "BNO": {
-      "last_price": 61.04,
-      "history": [
-        "+1.73%",
-        "+0.40%",
-        "+1.65%",
-        "+2.74%"
-      ]
-    },
-    "IBIT": {
-      "last_price": 34.45,
-      "history": [
-        "+4.65%"
-      ]
-    },
-    "ETHA": {
-      "last_price": 38.66,
-      "history": [
-        "+3.91%",
-        "+5.03%"
-      ]
-    },
-    "AVGO": {
-      "last_price": 332.0,
-      "history": [
-        "+1.33%",
-        "+2.37%"
-      ]
-    },
-    "AMD": {
-      "last_price": 441.5,
-      "history": [
-        "+1.00%",
-        "+2.15%",
-        "+3.21%"
-      ]
-    },
-    "PANW": {
-      "last_price": 390.65,
-      "history": [
-        "-2.91%",
-        "-1.89%",
-        "-3.29%"
-      ]
-    },
-    "LRCX": {
-      "last_price": 203.37,
-      "history": [
-        "+1.12%",
-        "+2.64%",
-        "+3.82%",
-        "+2.67%"
-      ]
-    },
-    "CRWD": {
-      "last_price": 229.0,
-      "history": [
-        "-3.14%",
-        "-1.48%",
-        "-2.65%"
-      ]
-    },
-    "MRVL": {
-      "last_price": 149.9698,
-      "history": [
-        "+1.12%",
-        "+2.53%",
-        "+3.64%",
-        "+4.84%",
-        "+3.48%"
-      ]
-    },
-    "SMCI": {
-      "last_price": 24.57,
-      "history": [
-        "+1.26%",
-        "+3.32%"
-      ]
-    },
-    "ARM": {
-      "last_price": 176.91,
-      "history": [
-        "+1.21%",
-        "+3.26%"
-      ]
-    },
-    "MSTR": {
-      "last_price": 85.65,
-      "history": [
-        "+7.54%",
-        "+8.70%",
-        "+9.83%",
-        "+7.67%"
-      ]
-    },
-    "IREN": {
-      "last_price": 15.5,
-      "history": [
-        "+1.28%",
-        "+2.62%",
-        "+4.90%",
-        "+5.98%",
-        "+4.10%"
-      ]
-    },
-    "BLSH": {
-      "last_price": 20.06,
-      "history": [
-        "+2.13%",
-        "+4.00%",
-        "+5.87%",
-        "+7.41%",
-        "+6.13%",
-        "+4.91%",
-        "+6.99%"
-      ]
-    },
-    "SKHY": {
-      "last_price": 130.84,
-      "history": [
-        "+1.99%",
-        "+4.21%",
-        "+2.65%"
-      ]
-    },
-    "XOM": {
-      "last_price": 163.47,
-      "history": [
-        "+1.22%"
-      ]
-    },
-    "ORCL": {
-      "last_price": 113.14,
-      "history": [
-        "+1.19%",
-        "+2.44%"
-      ]
-    },
-    "AMAT": {
-      "last_price": 338.8,
-      "history": [
-        "+1.00%",
-        "+2.22%",
-        "+3.65%",
-        "+2.16%"
-      ]
-    },
-    "GS": {
-      "last_price": 839.85,
-      "history": [
-        "+1.12%"
-      ]
-    },
-    "PLTR": {
-      "last_price": 171.02,
-      "history": [
-        "+1.56%"
-      ]
-    },
-    "MU": {
-      "last_price": 698.662,
-      "history": [
-        "+1.60%",
-        "+2.82%",
-        "+1.19%"
-      ]
-    },
-    "ZS": {
-      "last_price": 253.1007,
-      "history": [
-        "-2.72%",
-        "-1.73%",
-        "-2.83%"
-      ]
-    },
-    "RKLB": {
-      "last_price": 55.2693,
-      "history": [
-        "+1.47%",
-        "+2.89%",
-        "+1.84%"
-      ]
-    },
-    "NBIS": {
-      "last_price": 98.44,
-      "history": [
-        "+1.54%",
-        "+4.66%",
-        "+3.26%"
-      ]
-    },
-    "NVDA": {
-      "last_price": 157.5,
-      "history": [
-        "+1.80%",
-        "+3.11%",
-        "+4.69%",
-        "+3.24%"
-      ]
-    },
-    "AMZN": {
-      "last_price": 256.6,
-      "history": [
-        "+1.05%",
-        "-0.83%"
-      ]
-    },
-    "ETN": {
-      "last_price": 339.0,
-      "history": [
-        "+1.31%",
-        "+2.58%"
-      ]
-    },
-    "ON": {
-      "last_price": 69.75,
-      "history": [
-        "+2.21%",
-        "+3.38%",
-        "+2.14%"
-      ]
-    },
-    "CBRS": {
-      "last_price": 118.16,
-      "history": [
-        "+3.56%",
-        "+8.92%",
-        "+17.01%",
-        "+20.54%",
-        "+18.88%",
-        "+20.23%",
-        "+18.68%"
-      ]
-    },
-    "KO": {
-      "last_price": 94.97,
-      "history": [
-        "-1.01%"
-      ]
-    },
-    "CAT": {
-      "last_price": 585.6,
-      "history": [
-        "+1.18%",
-        "+2.33%"
-      ]
-    },
-    "KLAC": {
-      "last_price": 150.18,
-      "history": [
-        "+1.25%",
-        "+2.88%"
-      ]
-    },
-    "NXPI": {
-      "last_price": 264.9897,
-      "history": [
-        "+1.26%",
-        "+2.81%"
-      ]
-    },
-    "ANSS": {
-      "last_price": 12.26,
-      "history": [
-        "+1.89%",
-        "+0.66%",
-        "-0.57%",
-        "+0.66%"
-      ]
-    },
-    "INTC": {
-      "last_price": 60.69,
-      "history": [
-        "+1.20%",
-        "+2.52%"
-      ]
-    },
-    "WMT": {
-      "last_price": 128.65,
-      "history": [
-        "-1.06%"
-      ]
-    },
-    "TMO": {
-      "last_price": 687.0,
-      "history": [
-        "+1.01%",
-        "-0.13%"
-      ]
-    },
-    "TXN": {
-      "last_price": 288.45,
-      "history": [
-        "+1.41%"
-      ]
-    },
-    "SYK": {
-      "last_price": 323.01,
-      "history": [
-        "-1.16%"
-      ]
-    },
-    "CEG": {
-      "last_price": 242.42,
-      "history": [
-        "+1.13%"
-      ]
-    },
-    "SNDK": {
-      "last_price": 90.47,
-      "history": [
-        "+2.17%",
-        "+0.71%"
-      ]
-    },
-    "ASML": {
-      "last_price": 1335.49,
-      "history": [
-        "+1.47%"
-      ]
-    },
-    "QQQ": {
-      "last_price": 664.84,
-      "history": [
-        "+1.02%"
-      ]
-    },
-    "GLD": {
-      "last_price": 335.61,
-      "history": [
-        "+1.04%"
-      ]
-    },
-    "META": {
-      "last_price": 640.4,
-      "history": [
-        "+1.09%"
-      ]
-    },
-    "CRM": {
-      "last_price": 193.0,
-      "history": [
-        "-1.32%",
-        "-0.29%"
-      ]
-    },
-    "MCD": {
-      "last_price": 275.5,
-      "history": [
-        "-1.05%"
-      ]
-    },
-    "CPRT": {
-      "last_price": 30.61,
-      "history": [
-        "-9.20%",
-        "-2.97%",
-        "-4.19%"
-      ]
-    },
-    "NQ=F": {
-      "last_price": 27392.5,
-      "history": [
-        "+1.08%"
-      ]
-    },
-    "QCOM": {
-      "last_price": 173.02,
-      "history": [
-        "+1.34%"
-      ]
-    },
-    "ADI": {
-      "last_price": 358.0,
-      "history": [
-        "+2.03%"
-      ]
-    },
-    "WFC": {
-      "last_price": 79.97,
-      "history": [
-        "-1.08%",
-        "-2.31%"
-      ]
-    },
-    "CVX": {
-      "last_price": 214.19,
-      "history": [
-        "+1.04%"
-      ]
-    },
-    "CSCO": {
-      "last_price": 99.26,
-      "history": [
-        "+1.15%"
-      ]
-    },
-    "CMCSA": {
-      "last_price": 25.31,
-      "history": [
-        "-1.13%"
-      ]
-    },
-    "SNPS": {
-      "last_price": 431.97,
-      "history": [
-        "+1.07%"
-      ]
-    },
-    "FTNT": {
-      "last_price": 142.41,
-      "history": [
-        "-1.39%"
-      ]
-    },
-    "SPCX": {
-      "last_price": 140.0,
-      "history": [
-        "+1.51%"
-      ]
-    },
-    "COP": {
-      "last_price": 139.98,
-      "history": [
-        "+1.08%"
-      ]
-    },
-    "GS": {
-      "last_price": 826.25,
-      "history": [
-        "-1.41%",
-        "-2.44%"
-      ]
-    },
-    "MDT": {
-      "last_price": 94.74,
-      "history": [
-        "+1.15%",
-        "+0.00%"
-      ]
-    },
-    "DXCM": {
-      "last_price": 81.0,
-      "history": [
-        "-1.83%"
-      ]
-    },
-    "DHR": {
-      "last_price": 226.5,
-      "history": [
-        "-1.08%"
-      ]
-    },
-    "EXC": {
-      "last_price": 45.44,
-      "history": [
-        "-1.07%"
-      ]
-    },
-    "BKR": {
-      "last_price": 48.6,
-      "history": [
-        "+1.48%"
-      ]
-    },
-    "MRNA": {
-      "last_price": 241.01,
-      "history": [
-        "-1.14%"
-      ]
-    }
-  },
-  "regular_tickers": {
-    "SI=F": {
-      "last_price": 43.835,
-      "history": [
-        "+2.14%"
-      ]
-    },
-    "CL=F": {
-      "last_price": 85.57,
-      "history": [
-        "+3.85%"
+        "-1.48%"
       ]
     },
     "BZ=F": {
       "last_price": 91.34,
       "history": [
-        "-4.52%"
-      ]
-    },
-    "NG=F": {
-      "last_price": 3.544,
-      "history": [
-        "+4.76%"
-      ]
-    },
-    "USO": {
-      "last_price": 142.585,
-      "history": [
-        "+3.49%"
-      ]
-    },
-    "BNO": {
-      "last_price": 61.55,
-      "history": [
-        "+4.45%"
-      ]
-    },
-    "MSFT": {
-      "last_price": 481.88,
-      "history": [
-        "-2.23%"
-      ]
-    },
-    "AAPL": {
-      "last_price": 350.18,
-      "history": [
-        "-2.33%"
-      ]
-    },
-    "NVDA": {
-      "last_price": 158.635,
-      "history": [
-        "+5.41%"
-      ]
-    },
-    "GOOGL": {
-      "last_price": 296.35,
-      "history": [
-        "+7.78%"
-      ]
-    },
-    "GOOG": {
-      "last_price": 293.25,
-      "history": [
-        "+7.64%"
-      ]
-    },
-    "AVGO": {
-      "last_price": 341.4,
-      "history": [
-        "+6.97%",
-        "+9.30%"
-      ]
-    },
-    "TSLA": {
-      "last_price": 424.16,
-      "history": [
-        "+3.41%",
-        "+6.04%"
-      ]
-    },
-    "XOM": {
-      "last_price": 165.15,
-      "history": [
-        "+3.10%"
-      ]
-    },
-    "HD": {
-      "last_price": 354.13,
-      "history": [
-        "-2.21%"
-      ]
-    },
-    "CRM": {
-      "last_price": 193.03,
-      "history": [
-        "-2.61%"
-      ]
-    },
-    "CVX": {
-      "last_price": 217.005,
-      "history": [
-        "+2.14%"
-      ]
-    },
-    "WMT": {
-      "last_price": 129.07,
-      "history": [
-        "-3.05%"
-      ]
-    },
-    "AMD": {
-      "last_price": 458.272,
-      "history": [
-        "+4.01%",
-        "+7.95%"
-      ]
-    },
-    "KO": {
-      "last_price": 95.34,
-      "history": [
-        "-2.11%"
-      ]
-    },
-    "ACN": {
-      "last_price": 230.865,
-      "history": [
-        "-2.33%",
-        "-4.54%"
-      ]
-    },
-    "ADBE": {
-      "last_price": 224.97,
-      "history": [
-        "-4.18%"
-      ]
-    },
-    "MCD": {
-      "last_price": 275.02,
-      "history": [
-        "-2.69%"
-      ]
-    },
-    "CSCO": {
-      "last_price": 101.68,
-      "history": [
-        "+2.57%",
-        "+4.78%"
-      ]
-    },
-    "QCOM": {
-      "last_price": 167.91,
-      "history": [
-        "-4.32%",
-        "-6.34%"
-      ]
-    },
-    "ORCL": {
-      "last_price": 109.24,
-      "history": [
-        "+4.65%",
-        "+1.97%"
-      ]
-    },
-    "GE": {
-      "last_price": 332.055,
-      "history": [
-        "+2.51%"
-      ]
-    },
-    "CAT": {
-      "last_price": 585.658,
-      "history": [
-        "+4.26%"
-      ]
-    },
-    "TXN": {
-      "last_price": 292.355,
-      "history": [
-        "+3.73%"
-      ]
-    },
-    "AMAT": {
-      "last_price": 334.73,
-      "history": [
-        "+3.94%"
-      ]
-    },
-    "NOW": {
-      "last_price": 88.61,
-      "history": [
-        "-2.37%",
-        "-4.52%"
-      ]
-    },
-    "CMCSA": {
-      "last_price": 25.455,
-      "history": [
-        "-2.40%"
-      ]
-    },
-    "PM": {
-      "last_price": 180.01,
-      "history": [
-        "-2.19%",
-        "-4.15%"
-      ]
-    },
-    "COP": {
-      "last_price": 141.645,
-      "history": [
-        "+3.54%"
-      ]
-    },
-    "GS": {
-      "last_price": 840.792,
-      "history": [
-        "+3.43%"
-      ]
-    },
-    "SYK": {
-      "last_price": 317.75,
-      "history": [
-        "-2.99%",
-        "-4.94%"
-      ]
-    },
-    "TJX": {
-      "last_price": 137.74,
-      "history": [
         "-4.19%"
       ]
     },
-    "PGR": {
-      "last_price": 231.685,
-      "history": [
-        "-3.12%"
-      ]
-    },
-    "VRTX": {
-      "last_price": 518.0,
-      "history": [
-        "-3.10%"
-      ]
-    },
-    "PANW": {
-      "last_price": 400.19,
-      "history": [
-        "+6.39%",
-        "+9.11%"
-      ]
-    },
-    "LRCX": {
-      "last_price": 204.19,
-      "history": [
-        "+3.85%",
-        "+5.97%"
-      ]
-    },
-    "ETN": {
-      "last_price": 346.76,
-      "history": [
-        "+4.11%",
-        "+6.39%"
-      ]
-    },
-    "MU": {
-      "last_price": 718.36,
-      "history": [
-        "+8.29%",
-        "+11.04%"
-      ]
-    },
-    "ADI": {
-      "last_price": 365.66,
-      "history": [
-        "+3.53%",
-        "+5.68%"
-      ]
-    },
-    "KLAC": {
-      "last_price": 151.02,
-      "history": [
-        "+4.70%",
-        "+7.21%"
-      ]
-    },
-    "CRWD": {
-      "last_price": 234.355,
-      "history": [
-        "+7.90%"
-      ]
-    },
-    "ICE": {
-      "last_price": 174.93,
-      "history": [
-        "-1.03%",
-        "-2.74%"
-      ]
-    },
-    "NXPI": {
-      "last_price": 268.5,
-      "history": [
-        "+3.41%",
-        "+6.05%"
-      ]
-    },
-    "MRVL": {
-      "last_price": 151.96,
-      "history": [
-        "+5.92%",
-        "+8.13%"
-      ]
-    },
-    "MCHP": {
-      "last_price": 63.33,
-      "history": [
-        "+2.82%",
-        "+4.90%"
-      ]
-    },
-    "FTNT": {
-      "last_price": 146.085,
-      "history": [
-        "+2.63%",
-        "+4.74%"
-      ]
-    },
-    "KDP": {
-      "last_price": 34.39,
-      "history": [
-        "-2.99%"
-      ]
-    },
-    "LULU": {
-      "last_price": 103.67,
-      "history": [
-        "-6.12%",
-        "-4.02%"
-      ]
-    },
-    "KHC": {
-      "last_price": 24.775,
-      "history": [
-        "-4.42%",
-        "-6.47%"
-      ]
-    },
-    "PAYX": {
-      "last_price": 114.88,
-      "history": [
-        "-2.75%"
-      ]
-    },
-    "ROST": {
-      "last_price": 215.36,
-      "history": [
-        "-3.95%"
-      ]
-    },
-    "CHTR": {
-      "last_price": 149.14,
-      "history": [
-        "-3.07%"
-      ]
-    },
-    "CPRT": {
-      "last_price": 31.255,
-      "history": [
-        "-7.98%",
-        "-5.86%"
-      ]
-    },
-    "BKR": {
-      "last_price": 48.79,
-      "history": [
-        "+2.78%"
-      ]
-    },
-    "DDOG": {
-      "last_price": 182.72,
-      "history": [
-        "+4.35%",
-        "+6.80%",
-        "+10.24%"
-      ]
-    },
-    "ZS": {
-      "last_price": 258.75,
-      "history": [
-        "+8.04%"
-      ]
-    },
-    "ANSS": {
-      "last_price": 11.375,
-      "history": [
-        "-13.88%",
-        "-15.87%",
-        "-18.74%",
-        "-20.45%"
-      ]
-    },
-    "CSGP": {
-      "last_price": 32.11,
-      "history": [
-        "-5.74%",
-        "-8.05%"
-      ]
-    },
-    "ON": {
-      "last_price": 71.34,
-      "history": [
-        "+4.91%",
-        "+7.70%"
-      ]
-    },
-    "MRNA": {
-      "last_price": 242.44,
-      "history": [
-        "+5.38%",
-        "+8.90%",
-        "+6.04%"
-      ]
-    },
-    "ILMN": {
-      "last_price": 214.69,
-      "history": [
-        "+4.35%"
-      ]
-    },
-    "WDAY": {
-      "last_price": 171.48,
-      "history": [
-        "-3.59%",
-        "-5.74%"
-      ]
-    },
-    "SMCI": {
-      "last_price": 25.323,
-      "history": [
-        "+4.00%",
-        "+6.58%"
-      ]
-    },
-    "ARM": {
-      "last_price": 180.93,
-      "history": [
-        "+3.01%",
-        "+5.47%"
-      ]
-    },
-    "MSTR": {
-      "last_price": 85.425,
-      "history": [
-        "+4.66%"
-      ]
-    },
-    "IREN": {
-      "last_price": 16.405,
-      "history": [
-        "+15.39%",
-        "+20.54%"
-      ]
-    },
-    "BLSH": {
-      "last_price": 19.845,
-      "history": [
-        "-2.72%",
-        "-0.38%"
-      ]
-    },
-    "SNDK": {
-      "last_price": 91.01,
-      "history": [
-        "+4.42%",
-        "+6.62%"
-      ]
-    },
-    "INTC": {
-      "last_price": 61.935,
-      "history": [
-        "+4.93%",
-        "+7.90%"
-      ]
-    },
-    "CBRS": {
-      "last_price": 118.38,
-      "history": [
-        "+24.61%",
-        "+33.30%",
-        "+25.62%"
-      ]
-    },
-    "SKHY": {
-      "last_price": 132.0,
-      "history": [
-        "+10.46%"
-      ]
-    },
-    "SPCX": {
-      "last_price": 138.97,
-      "history": [
-        "+4.03%"
-      ]
-    },
-    "RKLB": {
-      "last_price": 57.03,
-      "history": [
-        "+9.15%",
-        "+12.09%"
-      ]
-    },
-    "NBIS": {
-      "last_price": 105.21,
-      "history": [
-        "+11.41%",
-        "+17.61%"
-      ]
-    },
-    "POW.TO": {
-      "last_price": 95.65,
-      "history": [
-        "+2.05%"
-      ]
-    },
-    "ENB.TO": {
-      "last_price": 68.45,
-      "history": [
-        "+2.29%"
-      ]
-    },
-    "CNQ.TO": {
-      "last_price": 69.0,
-      "history": [
-        "+3.95%"
-      ]
-    },
-    "SU.TO": {
-      "last_price": 96.74,
-      "history": [
-        "+3.41%"
-      ]
-    },
-    "TRP.TO": {
-      "last_price": 93.13,
-      "history": [
-        "+3.66%"
-      ]
-    },
-    "CVE.TO": {
-      "last_price": 41.08,
-      "history": [
-        "+4.53%"
-      ]
-    },
-    "IMO.TO": {
-      "last_price": 176.11,
-      "history": [
-        "+5.64%",
-        "+3.41%"
-      ]
-    },
-    "TOU.TO": {
-      "last_price": 65.89,
-      "history": [
-        "+2.60%"
-      ]
-    },
-    "PPL.TO": {
-      "last_price": 72.34,
-      "history": [
-        "+3.11%"
-      ]
-    },
-    "KEY.TO": {
-      "last_price": 55.19,
-      "history": [
-        "+3.70%"
-      ]
-    },
-    "TECK-B.TO": {
-      "last_price": 80.41,
-      "history": [
-        "+2.25%",
-        "+4.54%"
-      ]
-    },
-    "K.TO": {
-      "last_price": 27.73,
-      "history": [
-        "-2.32%"
-      ]
-    },
-    "CCO.TO": {
-      "last_price": 94.7,
-      "history": [
-        "+3.85%"
-      ]
-    },
-    "LUN.TO": {
-      "last_price": 25.6,
-      "history": [
-        "+2.42%",
-        "+5.13%"
-      ]
-    },
-    "SHOP.TO": {
-      "last_price": 199.54,
-      "history": [
-        "-4.11%",
-        "-1.66%"
-      ]
-    },
-    "CSU.TO": {
-      "last_price": 3157.0,
-      "history": [
-        "+2.62%",
-        "+0.26%",
-        "+2.83%"
-      ]
-    },
-    "TRI.TO": {
-      "last_price": 149.88,
-      "history": [
-        "-5.59%"
-      ]
-    },
-    "LSPD.TO": {
-      "last_price": 14.0,
-      "history": [
-        "-2.85%"
-      ]
-    },
-    "STN.TO": {
-      "last_price": 124.17,
-      "history": [
-        "-2.38%",
-        "-0.31%"
-      ]
-    },
-    "MG.TO": {
-      "last_price": 90.96,
-      "history": [
-        "+2.33%"
-      ]
-    },
-    "MRU.TO": {
-      "last_price": 95.065,
-      "history": [
-        "-2.38%"
-      ]
-    },
-    "BIP-UN.TO": {
-      "last_price": 61.66,
-      "history": [
-        "-4.71%"
-      ]
-    },
-    "BEP-UN.TO": {
-      "last_price": 47.85,
-      "history": [
-        "+5.21%",
-        "+7.50%"
-      ]
-    },
-    "QQQ": {
-      "last_price": 664.511,
-      "history": [
-        "+2.08%"
-      ]
-    },
-    "META": {
-      "last_price": 646.6,
-      "history": [
-        "+2.80%"
-      ]
-    },
-    "COST": {
-      "last_price": 1075.14,
-      "history": [
-        "-2.07%"
-      ]
-    },
-    "MRK": {
-      "last_price": 144.727,
-      "history": [
-        "+2.41%"
-      ]
-    },
-    "PEP": {
-      "last_price": 141.7,
-      "history": [
-        "-2.01%"
-      ]
-    },
-    "VZ": {
-      "last_price": 46.44,
-      "history": [
-        "-2.31%"
-      ]
-    },
-    "T": {
-      "last_price": 22.675,
-      "history": [
-        "-2.31%"
-      ]
-    },
-    "ELV": {
-      "last_price": 375.328,
-      "history": [
-        "-2.57%",
-        "-4.55%"
-      ]
-    },
-    "PLTR": {
-      "last_price": 177.77,
-      "history": [
-        "+3.25%"
-      ]
-    },
-    "BA": {
-      "last_price": 170.668,
-      "history": [
-        "+2.05%"
-      ]
-    },
-    "SNPS": {
-      "last_price": 430.625,
-      "history": [
-        "+2.51%"
-      ]
-    },
-    "CDNS": {
-      "last_price": 310.97,
-      "history": [
-        "+2.32%"
-      ]
-    },
-    "TMUS": {
-      "last_price": 166.54,
-      "history": [
-        "-2.14%"
-      ]
-    },
-    "PCAR": {
-      "last_price": 107.6,
-      "history": [
-        "-2.16%"
-      ]
-    },
-    "DLTR": {
-      "last_price": 144.44,
-      "history": [
-        "-2.75%"
-      ]
-    },
-    "CEG": {
-      "last_price": 251.43,
-      "history": [
-        "+3.29%",
-        "+5.60%"
-      ]
-    },
-    "TTD": {
-      "last_price": 14.73,
-      "history": [
-        "+2.01%"
-      ]
-    },
-    "FM.TO": {
-      "last_price": 28.23,
-      "history": [
-        "+3.75%"
-      ]
-    },
-    "WCN.TO": {
-      "last_price": 259.97,
-      "history": [
-        "-2.22%"
-      ]
-    },
-    "ATD.TO": {
-      "last_price": 83.4,
-      "history": [
-        "-2.43%"
-      ]
-    },
-    "BCE.TO": {
-      "last_price": 30.37,
-      "history": [
-        "-2.54%"
-      ]
-    },
-    "RCI-B.TO": {
-      "last_price": 49.62,
-      "history": [
-        "-2.53%"
-      ]
-    },
-    "LIN": {
-      "last_price": 521.11,
-      "history": [
-        "-2.16%"
-      ]
-    },
-    "MDT": {
-      "last_price": 93.41,
-      "history": [
-        "-2.10%"
-      ]
-    },
-    "EXC": {
-      "last_price": 45.645,
-      "history": [
-        "-2.18%"
-      ]
-    },
-    "BIIB": {
-      "last_price": 257.615,
-      "history": [
-        "-2.49%"
-      ]
-    },
-    "OTEX.TO": {
-      "last_price": 33.53,
-      "history": [
-        "-2.07%"
-      ]
-    },
-    "L.TO": {
-      "last_price": 70.15,
-      "history": [
-        "-2.22%"
-      ]
-    },
-    "IBIT": {
-      "last_price": 34.55,
-      "history": [
-        "+2.04%"
-      ]
-    },
-    "JNJ": {
-      "last_price": 269.475,
-      "history": [
-        "-2.19%"
-      ]
-    },
-    "ODFL": {
-      "last_price": 180.99,
-      "history": [
-        "+2.83%"
-      ]
-    },
-    "TFII.TO": {
-      "last_price": 136.24,
-      "history": [
-        "+2.56%"
-      ]
-    },
-    "DOL.TO": {
-      "last_price": 218.61,
-      "history": [
-        "-2.05%"
-      ]
-    },
-    "T.TO": {
-      "last_price": 14.92,
-      "history": [
-        "-2.36%"
-      ]
-    },
-    "DIS": {
-      "last_price": 130.505,
-      "history": [
-        "+2.57%"
-      ]
-    },
-    "HON": {
-      "last_price": 233.64,
-      "history": [
-        "+2.26%"
-      ]
-    },
-    "ADP": {
-      "last_price": 312.883,
-      "history": [
-        "-2.05%"
-      ]
-    },
-    "TIH.TO": {
-      "last_price": 198.35,
-      "history": [
-        "+2.33%"
-      ]
-    },
-    "CVS": {
-      "last_price": 80.7,
-      "history": [
-        "-2.31%"
-      ]
-    },
-    "BIIB": {
-      "last_price": 269.72,
-      "history": [
-        "-4.88%",
-        "+3.87%"
-      ]
-    },
-    "TEAM": {
-      "last_price": 140.5596,
-      "history": [
-        "-1.58%",
-        "-2.91%"
-      ]
-    },
-    "MDLZ": {
-      "last_price": 66.39,
-      "history": [
-        "-2.04%"
-      ]
-    },
-    "ABBV": {
-      "last_price": 285.265,
-      "history": [
-        "-2.27%"
-      ]
-    },
-    "ISRG": {
-      "last_price": 418.92,
-      "history": [
-        "-2.62%"
-      ]
-    },
-    "CNR.TO": {
-      "last_price": 183.64,
-      "history": [
-        "-2.52%"
-      ]
-    },
-    "MRNA": {
-      "last_price": 249.5,
-      "history": [
-        "-1.25%"
-      ]
-    },
-    "WDAY": {
-      "last_price": 171.1,
-      "history": [
-        "-2.87%"
-      ]
-    },
-    "DASH": {
-      "last_price": 173.56,
-      "history": [
-        "-1.21%"
-      ]
-    },
-    "RBLX": {
-      "last_price": 57.0,
-      "history": [
-        "-1.67%"
-      ]
-    },
-    "MSTR": {
-      "last_price": 69.65,
-      "history": [
-        "-17.05%"
-      ]
-    },
-    "IREN": {
-      "last_price": 15.55,
-      "history": [
-        "-3.13%",
-        "-4.37%"
-      ]
-    },
-    "BLSH": {
-      "last_price": 17.73,
-      "history": [
-        "-8.96%",
-        "-10.90%"
-      ]
-    },
-    "INTC": {
-      "last_price": 59.76,
-      "history": [
-        "-1.22%"
-      ]
-    },
-    "CBRS": {
-      "last_price": 120.42,
-      "history": [
-        "-1.53%"
-      ]
-    },
-    "SKHY": {
-      "last_price": 134.5,
-      "history": [
-        "+2.37%"
-      ]
-    },
-    "SPCX": {
-      "last_price": 137.77,
-      "history": [
-        "-1.50%"
-      ]
-    },
-    "RKLB": {
-      "last_price": 57.543,
-      "history": [
-        "-1.74%"
-      ]
-    },
-    "NBIS": {
-      "last_price": 100.38,
-      "history": [
-        "-1.90%"
-      ]
-    },
-    "NQ=F": {
-      "last_price": 27055.0,
-      "history": [
-        "-1.31%"
-      ]
-    },
-    "ES=F": {
-      "last_price": 7323.5,
-      "history": [
-        "-1.23%"
-      ]
-    },
-    "YM=F": {
-      "last_price": 50701.0,
-      "history": [
-        "-1.23%"
-      ]
-    },
-    "SPY": {
-      "last_price": 730.1261,
-      "history": [
-        "-1.18%"
-      ]
-    },
-    "DIA": {
-      "last_price": 506.67,
-      "history": [
-        "-1.16%"
-      ]
-    },
-    "VOO": {
-      "last_price": 670.9201,
-      "history": [
-        "-1.21%"
-      ]
-    },
-    "VTI": {
-      "last_price": 360.2554,
-      "history": [
-        "-1.17%"
-      ]
-    },
-    "V": {
-      "last_price": 424.45,
+    "NG=F": {
+      "last_price": 3.481,
       "history": [
         "-2.00%"
       ]
     },
-    "MA": {
-      "last_price": 659.77,
+    "NQ=F": {
+      "last_price": 27070.0,
       "history": [
-        "-1.85%"
+        "-1.26%"
       ]
     },
-    "COST": {
-      "last_price": 1079.0,
+    "ES=F": {
+      "last_price": 7327.25,
       "history": [
-        "-1.04%"
+        "-1.18%"
+      ]
+    },
+    "YM=F": {
+      "last_price": 50780.0,
+      "history": [
+        "-1.07%"
+      ]
+    },
+    "SPY": {
+      "last_price": 729.45,
+      "history": [
+        "-1.27%"
+      ]
+    },
+    "QQQ": {
+      "last_price": 656.92,
+      "history": [
+        "-1.40%"
+      ]
+    },
+    "DIA": {
+      "last_price": 506.7703,
+      "history": [
+        "-1.14%"
+      ]
+    },
+    "VOO": {
+      "last_price": 670.5732,
+      "history": [
+        "-1.27%"
+      ]
+    },
+    "VTI": {
+      "last_price": 360.41,
+      "history": [
+        "-1.12%"
+      ]
+    },
+    "GLD": {
+      "last_price": 343.41,
+      "history": [
+        "+2.39%"
+      ]
+    },
+    "SLV": {
+      "last_price": 41.71,
+      "history": [
+        "+3.63%"
+      ]
+    },
+    "USO": {
+      "last_price": 142.2,
+      "history": [
+        "-2.24%"
+      ]
+    },
+    "BNO": {
+      "last_price": 61.44,
+      "history": [
+        "-1.92%"
+      ]
+    },
+    "IBIT": {
+      "last_price": 29.0,
+      "history": [
+        "-14.00%"
+      ]
+    },
+    "ETHA": {
+      "last_price": 34.0401,
+      "history": [
+        "-9.92%"
+      ]
+    },
+    "MSFT": {
+      "last_price": 465.7,
+      "history": [
+        "-2.27%"
+      ]
+    },
+    "NVDA": {
+      "last_price": 145.3212,
+      "history": [
+        "-4.22%"
+      ]
+    },
+    "AMZN": {
+      "last_price": 256.5663,
+      "history": [
+        "-2.25%"
+      ]
+    },
+    "GOOGL": {
+      "last_price": 285.9,
+      "history": [
+        "-1.96%"
+      ]
+    },
+    "GOOG": {
+      "last_price": 282.55,
+      "history": [
+        "-2.06%"
+      ]
+    },
+    "META": {
+      "last_price": 630.43,
+      "history": [
+        "-2.46%"
+      ]
+    },
+    "AVGO": {
+      "last_price": 333.36,
+      "history": [
+        "-2.06%"
+      ]
+    },
+    "TSLA": {
+      "last_price": 416.8249,
+      "history": [
+        "-1.83%"
+      ]
+    },
+    "JPM": {
+      "last_price": 316.9155,
+      "history": [
+        "-2.52%"
+      ]
+    },
+    "V": {
+      "last_price": 424.8,
+      "history": [
+        "-1.92%"
+      ]
+    },
+    "XOM": {
+      "last_price": 161.0,
+      "history": [
+        "-1.26%"
+      ]
+    },
+    "MA": {
+      "last_price": 661.09,
+      "history": [
+        "-1.65%"
+      ]
+    },
+    "HD": {
+      "last_price": 351.96,
+      "history": [
+        "-1.23%"
+      ]
+    },
+    "NFLX": {
+      "last_price": 59.14,
+      "history": [
+        "-1.76%"
+      ]
+    },
+    "BAC": {
+      "last_price": 47.01,
+      "history": [
+        "-3.07%"
+      ]
+    },
+    "CRM": {
+      "last_price": 175.0,
+      "history": [
+        "-9.03%"
       ]
     },
     "WMT": {
-      "last_price": 124.9544,
+      "last_price": 125.1,
       "history": [
-        "-1.33%"
+        "-1.22%"
       ]
     },
     "AMD": {
-      "last_price": 451.1,
+      "last_price": 449.78,
       "history": [
-        "-1.45%"
+        "-1.74%"
+      ]
+    },
+    "LIN": {
+      "last_price": 517.28,
+      "history": [
+        "-1.12%"
+      ]
+    },
+    "ADBE": {
+      "last_price": 217.32,
+      "history": [
+        "-2.46%"
       ]
     },
     "DIS": {
-      "last_price": 129.76,
+      "last_price": 129.94,
       "history": [
-        "-1.21%"
+        "-1.07%"
+      ]
+    },
+    "CSCO": {
+      "last_price": 104.81,
+      "history": [
+        "+3.32%"
+      ]
+    },
+    "QCOM": {
+      "last_price": 163.11,
+      "history": [
+        "-2.09%"
+      ]
+    },
+    "ORCL": {
+      "last_price": 104.6238,
+      "history": [
+        "-2.39%"
       ]
     },
     "GE": {
-      "last_price": 334.51,
+      "last_price": 334.46,
       "history": [
-        "-1.08%"
+        "-1.09%"
+      ]
+    },
+    "WFC": {
+      "last_price": 80.01,
+      "history": [
+        "-2.26%"
+      ]
+    },
+    "INTU": {
+      "last_price": 270.0,
+      "history": [
+        "-2.36%"
+      ]
+    },
+    "IBM": {
+      "last_price": 268.44,
+      "history": [
+        "+6.25%"
+      ]
+    },
+    "TXN": {
+      "last_price": 281.55,
+      "history": [
+        "-1.16%"
       ]
     },
     "AMAT": {
-      "last_price": 327.4265,
+      "last_price": 326.0,
       "history": [
-        "-1.15%"
+        "-1.58%"
+      ]
+    },
+    "NOW": {
+      "last_price": 87.36,
+      "history": [
+        "-2.98%"
       ]
     },
     "CMCSA": {
-      "last_price": 24.97,
+      "last_price": 25.0,
       "history": [
-        "-1.27%"
+        "-1.15%"
       ]
     },
     "ISRG": {
@@ -1645,10 +320,34 @@
         "-1.62%"
       ]
     },
-    "BSX": {
-      "last_price": 43.5,
+    "GS": {
+      "last_price": 827.0,
       "history": [
-        "-1.34%"
+        "-2.36%"
+      ]
+    },
+    "SPGI": {
+      "last_price": 457.23,
+      "history": [
+        "-2.30%"
+      ]
+    },
+    "BLK": {
+      "last_price": 1143.0,
+      "history": [
+        "-2.11%"
+      ]
+    },
+    "PLTR": {
+      "last_price": 179.75,
+      "history": [
+        "-2.22%"
+      ]
+    },
+    "BSX": {
+      "last_price": 43.4,
+      "history": [
+        "-1.56%"
       ]
     },
     "VRTX": {
@@ -1658,21 +357,39 @@
       ]
     },
     "SBUX": {
-      "last_price": 108.6635,
+      "last_price": 108.8,
       "history": [
-        "-1.22%"
+        "-1.10%"
+      ]
+    },
+    "AXP": {
+      "last_price": 314.43,
+      "history": [
+        "-1.87%"
+      ]
+    },
+    "PANW": {
+      "last_price": 447.5,
+      "history": [
+        "+10.61%"
+      ]
+    },
+    "LRCX": {
+      "last_price": 195.4475,
+      "history": [
+        "-1.84%"
       ]
     },
     "ADP": {
-      "last_price": 310.31,
+      "last_price": 312.0,
       "history": [
-        "-2.16%"
+        "-1.63%"
       ]
     },
     "GILD": {
-      "last_price": 171.5,
+      "last_price": 172.05,
       "history": [
-        "-1.56%"
+        "-1.24%"
       ]
     },
     "ADI": {
@@ -1688,15 +405,57 @@
       ]
     },
     "KLAC": {
-      "last_price": 145.15,
+      "last_price": 144.2,
       "history": [
-        "-1.23%"
+        "-1.88%"
       ]
     },
-    "MAR": {
-      "last_price": 421.2786,
+    "SNPS": {
+      "last_price": 422.13,
       "history": [
-        "-1.38%"
+        "-1.22%"
+      ]
+    },
+    "CDNS": {
+      "last_price": 301.55,
+      "history": [
+        "-1.81%"
+      ]
+    },
+    "CRWD": {
+      "last_price": 258.3184,
+      "history": [
+        "+7.97%"
+      ]
+    },
+    "ICE": {
+      "last_price": 174.93,
+      "history": [
+        "-2.74%"
+      ]
+    },
+    "ABNB": {
+      "last_price": 182.08,
+      "history": [
+        "-1.22%"
+      ]
+    },
+    "TMUS": {
+      "last_price": 170.06,
+      "history": [
+        "-2.05%"
+      ]
+    },
+    "MELI": {
+      "last_price": 1495.0,
+      "history": [
+        "-1.91%"
+      ]
+    },
+    "PYPL": {
+      "last_price": 57.69,
+      "history": [
+        "-2.20%"
       ]
     },
     "CTAS": {
@@ -1706,15 +465,27 @@
       ]
     },
     "NXPI": {
-      "last_price": 260.73,
+      "last_price": 258.55,
       "history": [
-        "-1.05%"
+        "-1.88%"
       ]
     },
     "MRVL": {
-      "last_price": 151.2775,
+      "last_price": 150.22,
       "history": [
-        "-1.72%"
+        "-2.40%"
+      ]
+    },
+    "MCHP": {
+      "last_price": 61.02,
+      "history": [
+        "-1.31%"
+      ]
+    },
+    "FTNT": {
+      "last_price": 158.35,
+      "history": [
+        "+7.11%"
       ]
     },
     "DXCM": {
@@ -1723,10 +494,76 @@
         "+1.12%"
       ]
     },
-    "BKR": {
-      "last_price": 48.29,
+    "LULU": {
+      "last_price": 102.52,
       "history": [
-        "-1.85%"
+        "-1.34%"
+      ]
+    },
+    "ROST": {
+      "last_price": 205.01,
+      "history": [
+        "-1.26%"
+      ]
+    },
+    "BIIB": {
+      "last_price": 270.1,
+      "history": [
+        "+4.02%"
+      ]
+    },
+    "CPRT": {
+      "last_price": 29.3,
+      "history": [
+        "-1.21%"
+      ]
+    },
+    "TEAM": {
+      "last_price": 140.5596,
+      "history": [
+        "-2.91%"
+      ]
+    },
+    "BKR": {
+      "last_price": 48.65,
+      "history": [
+        "-1.12%"
+      ]
+    },
+    "DDOG": {
+      "last_price": 191.0,
+      "history": [
+        "+1.60%"
+      ]
+    },
+    "ZS": {
+      "last_price": 287.5,
+      "history": [
+        "+8.52%"
+      ]
+    },
+    "ANSS": {
+      "last_price": 11.23,
+      "history": [
+        "-1.58%"
+      ]
+    },
+    "ON": {
+      "last_price": 67.5,
+      "history": [
+        "-3.24%"
+      ]
+    },
+    "MRNA": {
+      "last_price": 248.376,
+      "history": [
+        "-1.70%"
+      ]
+    },
+    "WDAY": {
+      "last_price": 170.2,
+      "history": [
+        "-3.38%"
       ]
     },
     "CEG": {
@@ -1736,55 +573,121 @@
       ]
     },
     "SMCI": {
-      "last_price": 25.2618,
+      "last_price": 25.2376,
       "history": [
-        "-1.24%"
+        "-1.34%"
+      ]
+    },
+    "DASH": {
+      "last_price": 170.8436,
+      "history": [
+        "-2.76%"
       ]
     },
     "ARM": {
-      "last_price": 171.02,
+      "last_price": 170.78,
       "history": [
-        "-1.61%"
+        "-1.75%"
       ]
     },
     "TTD": {
-      "last_price": 14.31,
+      "last_price": 14.3,
       "history": [
-        "-1.85%"
+        "-1.92%"
+      ]
+    },
+    "RBLX": {
+      "last_price": 56.3634,
+      "history": [
+        "-2.77%"
+      ]
+    },
+    "MSTR": {
+      "last_price": 68.66,
+      "history": [
+        "-18.23%"
+      ]
+    },
+    "IREN": {
+      "last_price": 15.52,
+      "history": [
+        "-4.55%"
+      ]
+    },
+    "BLSH": {
+      "last_price": 18.05,
+      "history": [
+        "-9.30%"
+      ]
+    },
+    "INTC": {
+      "last_price": 59.1532,
+      "history": [
+        "-2.23%"
+      ]
+    },
+    "CBRS": {
+      "last_price": 119.0959,
+      "history": [
+        "-2.61%"
+      ]
+    },
+    "SKHY": {
+      "last_price": 133.17,
+      "history": [
+        "+1.36%"
+      ]
+    },
+    "SPCX": {
+      "last_price": 137.04,
+      "history": [
+        "-2.02%"
+      ]
+    },
+    "RKLB": {
+      "last_price": 57.2883,
+      "history": [
+        "-2.17%"
+      ]
+    },
+    "NBIS": {
+      "last_price": 99.12,
+      "history": [
+        "-3.13%"
       ]
     }
   },
+  "regular_tickers": {},
   "afterhours_tickers": {},
   "crypto_tickers": {
-    "SOL-USD": {
-      "last_price": 73.5,
+    "BTC-USD": {
+      "last_price": 51268.83,
       "history": [
-        "+2.42%"
-      ]
-    },
-    "LINK-USD": {
-      "last_price": 9.219,
-      "history": [
-        "+2.82%",
-        "+2.21%"
+        "-14.48%"
       ]
     },
     "ETH-USD": {
-      "last_price": 1698.77,
+      "last_price": 1505.5,
       "history": [
-        "+2.21%"
-      ]
-    },
-    "BTC-USD": {
-      "last_price": 60846.72,
-      "history": [
-        "+2.79%"
+        "-10.50%"
       ]
     },
     "XRP-USD": {
-      "last_price": 0.9533,
+      "last_price": 0.8569,
       "history": [
-        "+2.13%"
+        "-8.80%"
+      ]
+    },
+    "SOL-USD": {
+      "last_price": 63.08,
+      "history": [
+        "-12.78%"
+      ]
+    },
+    "LINK-USD": {
+      "last_price": 8.309,
+      "history": [
+        "-7.24%"
       ]
     }
   },
@@ -102235,18 +101138,110 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/toronto-dominion-bank-tsx-td-121332283.html?.tsrc=rss",
     "title_torontodominionbanktsxtdstocklookstotradeatadiscount_2026-12-03",
     "link_https://finance.yahoo.com/markets/stocks/articles/td-bank-reports-higher-q4-120618984.html?.tsrc=rss",
-    "title_updatetdbankreportshigherq4adjustedearningsrevenue_2026-12-03"
+    "title_updatetdbankreportshigherq4adjustedearningsrevenue_2026-12-03",
+    "link_https://finance.yahoo.com/markets/currencies/articles/us-dollar-rises-early-thursday-122826363.html",
+    "title_usdollarrisesearlythursdaybeforejoblessclaimsspglobalservicesdata_2026-12-03",
+    "link_https://finance.yahoo.com/markets/commodities/articles/core-critical-metals-compiles-full-123000385.html",
+    "title_corecriticalmetalscompilesfullreylakedrillingrecordincluding187metresof025copperporphyryopenatdepthandtothenorth_2026-12-03",
+    "link_https://finance.yahoo.com/markets/commodities/articles/iconic-minerals-reports-initial-leachability-123000935.html",
+    "title_iconicmineralsreportsinitialleachabilitytestingresultsfromthe2026drillingprogramatnewpassgoldpropertynevada_2026-12-03",
+    "link_https://finance.yahoo.com/markets/commodities/articles/kapa-gold-announces-option-agreement-123000789.html",
+    "title_kapagoldannouncesoptionagreementonthetelbearcoppersilvergoldprojectnortherncalifornia_2026-12-03",
+    "link_https://finance.yahoo.com/energy/articles/u-refineries-ran-97-8-124500564.html",
+    "title_usrefineriesranat978ofcapacityinthelastweekofnovember_2026-12-03",
+    "link_https://finance.yahoo.com/markets/commodities/articles/benton-commences-drilling-dominion-project-123000382.html",
+    "title_bentoncommencesdrillingatthedominionprojectwiththefirstsuccessfulintersectionattherickirbgolddiscoveryzone_2026-12-03",
+    "link_https://finance.yahoo.com/markets/commodities/articles/revival-gold-announces-mercur-drill-123000691.html",
+    "title_revivalgoldannouncesmercurdrillresultsandearlystartto2027explorationprogram_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/could-investing-10-000-sofi-124201601.html",
+    "title_couldinvesting10000insofimakeyouamillionaire_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/whats-biggest-threat-alphabet-stock-120712134.html",
+    "title_whatsthebiggestthreattoalphabetstock_2026-12-03",
+    "link_https://finance.yahoo.com/small-business/articles/everli-visa-announce-exclusive-partnership-123000622.html",
+    "title_everliandvisaannounceexclusivepartnershiptopowereveryorderasvisashowcaseseverliasitsmodelformarketplacepayments_2026-12-03",
+    "link_https://finance.yahoo.com/media-advertising/articles/meta-faces-eu-scrutiny-over-123206775.html",
+    "title_updatemetafaceseuscrutinyoverfailuretoaddressscamadvertisements_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/fast-growing-hims-hers-stock-120712836.html",
+    "title_isfastgrowinghimshersstockabuynow_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/tesla-european-recovery-gains-momentum-124047341.html",
+    "title_teslaseuropeanrecoverygainsmomentumasgermansalesmorethantripleinnovemberalleyesondecember15eumeeting_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/mastercard-telling-stock-ran-122505065.html",
+    "title_whatwasmastercardtellingyoubeforeitsstockran_2026-12-03",
+    "link_https://finance.yahoo.com/technology/articles/armenias-chip-sector-strong-design-123622199.html",
+    "title_armeniaschipsectorisstrongindesignbutthinonhomegrownproductsindustrybodysays_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/chip-chip-hooray-3-reasons-122702489.html",
+    "title_chipchiphooray3reasonstobuyamdindecember_2026-12-03",
+    "link_https://finance.yahoo.com/healthcare/articles/novocure-completes-phase-3-trial-123158652.html",
+    "title_novocurecompletesphase3trialenrollmentforkeytrudacombinationtherapy_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/merck-stock-investors-worry-biggest-121935607.html",
+    "title_shouldmerckstockinvestorsworryaboutitsbiggestdrug_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-adjusts-salesforce-price-123349211.html",
+    "title_deutschebankadjustssalesforcepricetargetto265from275maintainsbuyrating_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/pick-ge-stock-over-competitors-121518726.html",
+    "title_shouldyoupickgestockoveritscompetitors_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/applied-materials-stock-halved-while-120504754.html",
+    "title_yourappliedmaterialsstockhalvedwhilesaleshitrecords_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/cisco-stock-owners-worry-quiet-122711213.html",
+    "title_shouldciscostockownersworryaboutthisquietshift_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/mu-stock-upgraded-goldman-sachs-122210348.html",
+    "title_mustockupgradedbygoldmansachsafterpullbackanalystseestightdramsupplysupporting2027outlook_2026-12-03",
+    "link_https://finance.yahoo.com/technology/ai/articles/goldman-sachs-gs-closes-6-121815816.html",
+    "title_goldmansachsgscloses62billionaifundwithglobalgrowthequityreach_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/booking-stock-hit-210-120504564.html",
+    "title_canbookingstockhit210_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/single-most-important-metric-boston-122917707.html",
+    "title_thesinglemostimportantmetricforbostonscientificstock_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/own-capital-one-bad-loan-121518360.html",
+    "title_owncapitaloneitsbadloansetasidesareshrinking_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/buy-sell-hold-nvidia-stock-122917189.html",
+    "title_buysellorholdnvidiastockat152_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/microns-jump-change-view-stock-122256573.html",
+    "title_shouldmicronsjumpchangeyourviewofthestock_2026-12-03",
+    "link_https://finance.yahoo.com/technology/ai/articles/almost-half-cyberattacks-crowdstrike-tracks-123132839.html",
+    "title_almosthalfofthecyberattackscrowdstriketracksarenowaiassistedsaysitsceo_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/regeneron-stock-become-different-bet-123124743.html",
+    "title_hasregeneronstockbecomeadifferentbet_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/much-upside-left-cintas-stock-121935726.html",
+    "title_howmuchupsideisleftincintasstock_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/top-3-growth-stocks-watch-121402968.html",
+    "title_top3growthstockstowatchindecember2026_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/old-dominion-freight-line-revenue-123537434.html",
+    "title_olddominionfreightlinerevenueperdayinnovemberrises206_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/charter-stock-stronger-looks-121725895.html",
+    "title_ischarterstockstrongerthanitlooks_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/biogen-stock-whipsaws-mixed-phase-123847213.html",
+    "title_biogenstockwhipsawsaftermixedphase3lupusresults_2026-12-03",
+    "link_https://finance.yahoo.com/healthcare/articles/biogen-says-litifilimab-meets-phase-123715426.html",
+    "title_biogensayslitifilimabmeetsphase3endpointincutaneouslupusstudymissesgoalinsystemiclupus_2026-12-03",
+    "link_https://finance.yahoo.com/healthcare/articles/alnylam-appoints-alisha-alaimo-chief-123000459.html",
+    "title_alnylamappointsalishaalaimoaschiefcommercializationofficer_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-downgrades-semiconductor-sell-123541628.html",
+    "title_goldmansachsdowngradesonsemiconductortosellfromneutral_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/comfort-systems-usa-stock-really-122711192.html",
+    "title_iscomfortsystemsusastockreallyexpensive_2026-12-03",
+    "link_https://finance.yahoo.com/markets/commodities/articles/brixton-intersects-6-5-m-123000856.html?.tsrc=rss",
+    "title_brixtonintersects65mof781gtsilverincluding06mof3770gtsilverinhole501langisprojectandcontinuesdrillingthenewshallowshaft4discovery_2026-12-03",
+    "link_https://finance.yahoo.com/markets/commodities/articles/aya-gold-silver-reports-high-120000607.html?.tsrc=rss",
+    "title_ayagoldsilverreportshighgradesilverexplorationresultsatzgoundercompletesexplorationdrifttothewest_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/stocks-down-pre-bell-traders-123446719.html?.tsrc=rss",
+    "title_stocksdownprebellastradersawaitnvidiaceossenatetestimony_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/td-misses-estimates-wealth-other-115622267.html?.tsrc=rss",
+    "title_tdmissesestimatesaswealthotherbusinesslinesfallshort_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/rbc-earnings-miss-capital-markets-112412175.html?.tsrc=rss",
+    "title_rbcearningsmissascapitalmarketsfallshortafterstrongrun_2026-12-03",
+    "link_https://finance.yahoo.com/markets/stocks/articles/bmo-expands-alternative-investment-platform-123000095.html?.tsrc=rss",
+    "title_bmoexpandsalternativeinvestmentplatformwithglobalroyaltiesstrategyforcanadianinvestors_2026-12-03"
   ],
   "stats_today": {
-    "news_dispatches": 114,
-    "price_fires": 122,
+    "news_dispatches": 43,
+    "price_fires": 114,
     "earnings_cards": 310,
-    "options_radars": 10,
-    "options_setups": 1000
+    "options_radars": 0,
+    "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 44360,
-    "price_fires": 14502,
+    "news_dispatches": 44403,
+    "price_fires": 14616,
     "earnings_cards": 1310,
     "options_radars": 1277,
     "options_setups": 28700
