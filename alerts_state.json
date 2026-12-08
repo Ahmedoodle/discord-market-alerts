@@ -1621,17 +1621,19 @@
       ]
     },
     "SMCI": {
-      "last_price": 22.5,
+      "last_price": 22.74,
       "history": [
-        "-2.51%"
+        "-2.51%",
+        "-1.47%"
       ]
     },
     "NBIS": {
-      "last_price": 92.96,
+      "last_price": 94.0,
       "history": [
         "+1.48%",
         "+0.40%",
-        "-0.80%"
+        "-0.80%",
+        "+0.31%"
       ]
     },
     "CB": {
@@ -1642,21 +1644,24 @@
       ]
     },
     "AMD": {
-      "last_price": 424.01,
+      "last_price": 428.76,
       "history": [
-        "-1.09%"
+        "-1.09%",
+        "+0.02%"
       ]
     },
     "MU": {
-      "last_price": 667.4001,
+      "last_price": 680.5725,
       "history": [
-        "-1.58%"
+        "-1.58%",
+        "+0.36%"
       ]
     },
     "MRVL": {
-      "last_price": 145.0676,
+      "last_price": 147.35,
       "history": [
-        "-1.12%"
+        "-1.12%",
+        "+0.44%"
       ]
     },
     "MSTR": {
@@ -1666,15 +1671,35 @@
       ]
     },
     "SNDK": {
-      "last_price": 89.2525,
+      "last_price": 90.7301,
       "history": [
-        "-1.74%"
+        "-1.74%",
+        "-0.11%"
       ]
     },
     "CBRS": {
-      "last_price": 97.0,
+      "last_price": 98.3,
       "history": [
-        "-1.30%"
+        "-1.30%",
+        "+0.02%"
+      ]
+    },
+    "IBIT": {
+      "last_price": 26.6889,
+      "history": [
+        "-1.01%"
+      ]
+    },
+    "ETHA": {
+      "last_price": 32.56,
+      "history": [
+        "-1.15%"
+      ]
+    },
+    "SKHY": {
+      "last_price": 127.0478,
+      "history": [
+        "+1.91%"
       ]
     }
   },
@@ -105337,18 +105362,54 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/corteva-ctva-stock-fair-value-231601759.html?.tsrc=rss",
     "title_cortevactvastockfairvaluemovesloweraftersplitanalystrevisions_2026-12-07",
     "link_https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-names-231502301.html?.tsrc=rss",
-    "title_suncorenergytsxsunamesanewcfoasundervaluednarrativeholds_2026-12-07"
+    "title_suncorenergytsxsunamesanewcfoasundervaluednarrativeholds_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/bad-news-nvidia-neoclouds-now-233525609.html",
+    "title_badnewsfornvidianeocloudsarenowexpectedtospend515billionlessthrough2030_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/audio-inspection-launch-could-sharpen-001338211.html",
+    "title_audioinspectionlaunchcouldsharpenthecaseforzscalerzsstock_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/elon-musk-sends-strong-signal-000000452.html",
+    "title_elonmusksendsstrongsignaltoteslaandspacexstockinvestors_2026-12-07",
+    "link_https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html",
+    "title_amazonfavoredtobuilduksbiggestdatacenterinteessideitv_2026-12-07",
+    "link_https://finance.yahoo.com/healthcare/articles/eli-lilly-unveils-30-billion-001211225.html",
+    "title_elilillyunveils30billionbuybackasnewobesitydrugoutshinestirzepatide_2026-12-07",
+    "link_https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-unveils-001748568.html",
+    "title_hewlettpackardenterprisehpeunveilssovereigncloudpushandnewaiinfrastructuretieup_2026-12-07",
+    "link_https://finance.yahoo.com/small-business/articles/money-expert-warns-costco-shoppers-001700644.html",
+    "title_moneyexpertwarnscostcoshoppersaboutabigticketpurchase_2026-12-07",
+    "link_https://finance.yahoo.com/media-advertising/articles/ad-growth-plans-could-game-001442934.html",
+    "title_adgrowthplanscouldbeagamechangerfornetflixstocknflx_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-heads-earnings-fair-001438866.html",
+    "title_adobeadbeheadsintoearningsonafairvaluedebate_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-sees-modest-001359935.html",
+    "title_servicenownowstockseesmodestfairvaluecutaftermixedanalystrevisions_2026-12-07",
+    "link_https://finance.yahoo.com/media-advertising/articles/srini-gopalan-updates-shareholders-ubs-000400871.html",
+    "title_srinigopalanupdatesshareholdersattheubsglobalmediaandcommunicationsconferenceondec7_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-bhf-stock-looks-001740086.html",
+    "title_brighthousefinancialbhfstocklooksdiscountedaftera45slide_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/not-raining-truly-deep-value-000930349.html",
+    "title_notrainingtrulydeepvalueburryflagsextremevaluationsafterrecalculating64stocks_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-buy-earnings-225000309.html",
+    "title_2aistockstobuyafterearningsmrvlntap_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/microchip-technology-incorporated-stock-underperforming-175920703.html",
+    "title_ismicrochiptechnologyincorporatedstockunderperformingthenasdaq_2026-12-07",
+    "link_https://finance.yahoo.com/technology/ai/articles/shouldn-t-allowed-talk-public-213822664.html",
+    "title_shouldntbeallowedtotalkinpubliccerebrasceowontturnonjensenhuangunlikeaidoomersturningtownsagainstdatacenters_2026-12-07",
+    "link_https://cdn.jwplayer.com/previews/6I7iB9Kw?.tsrc=rss",
+    "title_georgeseaysfavoritenaturalgasstockisanteroresources_2026-12-07",
+    "link_https://finance.yahoo.com/markets/stocks/articles/3-great-canadian-low-risk-001550980.html?.tsrc=rss",
+    "title_3greatcanadianlowriskstockstoownindecember2026_2026-12-07"
   ],
   "stats_today": {
-    "news_dispatches": 1046,
-    "price_fires": 427,
+    "news_dispatches": 1059,
+    "price_fires": 437,
     "earnings_cards": 310,
     "options_radars": 13,
     "options_setups": 1300
   },
   "stats_lifetime": {
-    "news_dispatches": 45544,
-    "price_fires": 14657,
+    "news_dispatches": 45557,
+    "price_fires": 14667,
     "earnings_cards": 1310,
     "options_radars": 1290,
     "options_setups": 30000
