@@ -723,9 +723,10 @@
       ]
     },
     "MRNA": {
-      "last_price": 263.708,
+      "last_price": 256.56,
       "history": [
-        "+2.06%"
+        "+2.06%",
+        "-0.71%"
       ]
     },
     "DASH": {
@@ -769,10 +770,11 @@
       ]
     },
     "BLSH": {
-      "last_price": 22.16,
+      "last_price": 21.62,
       "history": [
         "+8.01%",
-        "+10.91%"
+        "+10.91%",
+        "+8.21%"
       ]
     },
     "ASML": {
@@ -886,9 +888,10 @@
       ]
     },
     "ACN": {
-      "last_price": 254.315,
+      "last_price": 248.39,
       "history": [
-        "+2.57%"
+        "+2.57%",
+        "+0.18%"
       ]
     },
     "QCOM": {
@@ -1101,16 +1104,35 @@
       "history": [
         "+2.01%"
       ]
+    },
+    "GOOGL": {
+      "last_price": 281.591,
+      "history": [
+        "-2.14%"
+      ]
+    },
+    "TMO": {
+      "last_price": 695.13,
+      "history": [
+        "-2.00%"
+      ]
+    },
+    "BA": {
+      "last_price": 161.67,
+      "history": [
+        "-2.01%"
+      ]
     }
   },
   "afterhours_tickers": {},
   "crypto_tickers": {
     "LINK-USD": {
-      "last_price": 7.656,
+      "last_price": 7.49,
       "history": [
         "-2.45%",
         "-0.21%",
-        "+4.76%"
+        "+4.76%",
+        "+2.87%"
       ]
     },
     "ETH-USD": {
@@ -1138,10 +1160,11 @@
       ]
     },
     "XRP-USD": {
-      "last_price": 0.8308,
+      "last_price": 0.8095,
       "history": [
         "+2.36%",
-        "+5.93%"
+        "+5.93%",
+        "+3.34%"
       ]
     }
   },
@@ -109914,21 +109937,111 @@
     "link_https://finance.yahoo.com/technology/ai/articles/meta-openai-buying-way-software-151506507.html?.tsrc=rss",
     "title_metaandopenaiarebuyingtheirwayintothesoftwaredevelopmentbusinesswhatdotheyseecoming_2026-12-09",
     "link_https://finance.yahoo.com/markets/stocks/articles/turtle-creek-trimmed-tfi-international-160605225.html?.tsrc=rss",
-    "title_turtlecreektrimmedtfiinternationaltfiifollowingsharepricerecoverytointrinsicvalue_2026-12-09"
+    "title_turtlecreektrimmedtfiinternationaltfiifollowingsharepricerecoverytointrinsicvalue_2026-12-09",
+    "link_https://finance.yahoo.com/markets/commodities/articles/goldmining-says-yaramalito-project-drilling-165625137.html",
+    "title_goldminingsaysyaramalitoprojectdrillingintersectsmineralizationwithin20metersofsurface_2026-12-09",
+    "link_https://finance.yahoo.com/news/carries-risk-europe-ccs-value-164409505.html",
+    "title_whocarriestheriskineuropesccsvaluechaindecarbon2027_2026-12-09",
+    "link_https://finance.yahoo.com/energy/articles/transportadora-gas-3-key-takeaways-163502704.html",
+    "title_transportadoradegas3keytakeawaysforlongterminvestors_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-positioned-benefit-162227675.html",
+    "title_intercontinentalexchangeicepositionedtobenefitfromincreasedmarketvolatility_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/server-utilization-demand-strong-earnings-161949540.html",
+    "title_serverutilizationdemandandstrongearningsstrengthennutanixntnx_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/stock-could-much-bigger-business-163350238.html",
+    "title_thisstockcouldbeamuchbiggerbusinessby2030_2026-12-09",
+    "link_https://finance.yahoo.com/m/79c852c7-05ce-3f77-948b-56db08fce258/google-quantum-computing-push.html",
+    "title_googlequantumcomputingpushadvanceswithmitdealwhyitmatters_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nvidia-millionaire-maker-stock-43-163502208.html",
+    "title_isnvidiaamillionairemakerstockafterits43pullback_2026-12-09",
+    "link_https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html",
+    "title_googlesays13quantumcomputerscouldbreakabitcoinkeyin21secondsthetrickiswhenthosemachineswillexist_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slides-again-spacex-163425015.html",
+    "title_teslastockslidesagainthespacexmergerdreamisdead_2026-12-09",
+    "link_https://finance.yahoo.com/technology/ai/articles/meta-draws-uk-antitrust-scrutiny-165043002.html",
+    "title_metadrawsukantitrustscrutinyaftercurbingrivalaitoolsonwhatsapp_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-keeps-sliding-why-162145910.html",
+    "title_goldmansachskeepsslidingwhywellsfargostillsees23upside_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/citigroup-flags-weak-q4-ib-155400203.html",
+    "title_citigroupflagsweakq4ibrevenueswillfeeincometakeahit_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/dan-ives-nvidia-two-three-155154827.html",
+    "title_danivesnvidiaistwotothreeyearsaheadofanyotherchipthestocksaysotherwise_2026-12-09",
+    "link_https://finance.yahoo.com/healthcare/articles/johnson-johnson-apos-growth-outlook-164843935.html",
+    "title_johnsonjohnsonsgrowthoutlookprovidesupsideasmedtechrecoveryremainsuncertainrbcsays_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/amd-forecasts-decline-across-every-164304922.html",
+    "title_amdforecastsadeclineacrosseveryskuincrucialmarketinotherwordsmicronspricinghasarealcost_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/jsaiy-wmt-better-value-stock-154004346.html",
+    "title_jsaiyorwmtwhichisthebettervaluestockrightnow_2026-12-09",
+    "link_https://finance.yahoo.com/energy/articles/nextera-dominion-reach-agreement-south-145714563.html",
+    "title_nexteradominionreachagreementwithsouthcarolinastakeholderson668bmerger_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/gs-eyes-150b-alternatives-fundraising-152900926.html",
+    "title_gseyes150balternativesfundraisingfor2026willfeeincomerise_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/landstar-hikes-dividend-buyback-limit-154100357.html",
+    "title_landstarhikesdividendandbuybacklimitrevisescapitalpolicy_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/kubty-better-value-stock-now-154004408.html",
+    "title_kubtyordewhichisthebettervaluestockrightnow_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-hain-celestial-hain-down-153008550.html",
+    "title_whyishaincelestialhaindown458sincelastearningsreport_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/sandisk-3-rbc-says-memory-164051039.html",
+    "title_sandiskup3asrbcsaysmemoryoversupplyriskislimited_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/micron-shares-jump-10-chips-164000159.html",
+    "title_micronsharesjump10aschipsactbanonsharebuybacksexpires_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-outperforming-dow-102335516.html",
+    "title_isanalogdevicesstockoutperformingthedow_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/lucid-group-lcid-down-38-153010525.html",
+    "title_lucidgrouplciddown385sincelastearningsreportcanitrebound_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/astera-labs-rises-4-canaccord-162107677.html",
+    "title_asteralabsrises4ascanaccordstartsitatbuysaysfearisapoorappraiser_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/credo-sinks-22-week-ai-155205383.html",
+    "title_credosinks22inaweekasaichipsslideandmarvellclaimsindustryslongestcopperreachtimetobuy_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-did-datadog-stock-jump-162414939.html",
+    "title_whydiddatadogstockjump_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-inc-usar-153015579.html",
+    "title_usarareearthincusardown195sincelastearningsreportcanitrebound_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-down-153006449.html",
+    "title_constellationenergycorporationcegdown103sincelastearningsreportcanitrebound_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-trade-desk-ttd-down-153014773.html",
+    "title_whyisthetradedeskttddown05sincelastearningsreport_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-rocket-lab-corporation-rklb-153013603.html",
+    "title_whyisrocketlabcorporationrklbdown89sincelastearningsreport_2026-12-09",
+    "link_https://finance.yahoo.com/technology/articles/asml-says-us-chip-curbs-163555065.html",
+    "title_asmlsaysuschipcurbscouldbackfirebyhelpingchina_2026-12-09",
+    "link_https://finance.yahoo.com/technology/articles/sk-hynix-investor-call-indicates-163045824.html",
+    "title_skhynixinvestorcallindicateschinesenandweaknesscontainedtospotmarketsrbcsays_2026-12-09",
+    "link_https://www.fool.com/investing/2026/12/09/is-xrp-a-buy-right-now-at-a-price-below-usd1/?.tsrc=rss",
+    "title_isxrpabuyrightnowatapricebelow1_2026-12-09",
+    "link_https://finance.yahoo.com/video/washington-opens-the-door-to-crypto-in-retirement-plans-and-brokerages-164221074.html?.tsrc=rss",
+    "title_washingtonopensthedoortocryptoinretirementplansandbrokerages_2026-12-09",
+    "link_https://www.cryptoprowl.com/releases/bitcoin-reclaims-50000-ahead-of-fed-decision-8305?.tsrc=rss",
+    "title_bitcoinreclaims50000aheadoffeddecision_2026-12-09",
+    "link_https://finance.yahoo.com/energy/articles/u-oil-inventories-climb-again-154400100.html?.tsrc=rss",
+    "title_usoilinventoriesclimbagain_2026-12-09",
+    "link_https://www.tikr.com/blog/80-percent-of-it-is-tech-the-sp-500s-2027-earnings-hinge-on-nvidia-and-micron?ref=yahoofinance&tlnk=yf-261209-rx8xvqp4&.tsrc=rss",
+    "title_80percentofitistechthesp500s2027earningshingeonnvidiaandmicron_2026-12-09",
+    "link_https://www.fool.com/investing/2026/12/09/president-trump-demand-federal-reserve-wall-street-expects-opposite/?.tsrc=rss",
+    "title_presidenttrumpmadeabigdemandofthefederalreservewallstreetexpectstheexactopposite_2026-12-09",
+    "link_https://finance.yahoo.com/video/chewy-guidance-lululemon-lower-reset-161721851.html?.tsrc=rss",
+    "title_chewyuponguidancelululemonloweronresetyearwarningstockmovers_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-fervo-frvo-0-4-153007920.html?.tsrc=rss",
+    "title_whyisfervofrvoup04sincelastearningsreport_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-barrick-mining-b-down-153005739.html?.tsrc=rss",
+    "title_whyisbarrickminingbdown93sincelastearningsreport_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/spt-shop-better-value-stock-154005806.html?.tsrc=rss",
+    "title_sptorshopwhichisthebettervaluestockrightnow_2026-12-09"
   ],
   "stats_today": {
-    "news_dispatches": 694,
-    "price_fires": 250,
+    "news_dispatches": 720,
+    "price_fires": 258,
     "earnings_cards": 310,
-    "options_radars": 5,
-    "options_setups": 500
+    "options_radars": 6,
+    "options_setups": 600
   },
   "stats_lifetime": {
-    "news_dispatches": 47552,
-    "price_fires": 15299,
+    "news_dispatches": 47578,
+    "price_fires": 15307,
     "earnings_cards": 1310,
-    "options_radars": 1309,
-    "options_setups": 31900
+    "options_radars": 1310,
+    "options_setups": 32000
   },
   "persistent_analytics": {
     "lifetime_total_messages": 2090,
