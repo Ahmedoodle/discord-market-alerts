@@ -1,7 +1,86 @@
 {
   "stock_session_date": "2026-12-09",
   "crypto_session_date": "2026-12-09",
-  "premarket_tickers": {},
+  "premarket_tickers": {
+    "IBIT": {
+      "last_price": 27.36,
+      "history": [
+        "+1.90%"
+      ]
+    },
+    "TSLA": {
+      "last_price": 358.4824,
+      "history": [
+        "-1.70%"
+      ]
+    },
+    "PANW": {
+      "last_price": 464.9,
+      "history": [
+        "-1.32%"
+      ]
+    },
+    "MU": {
+      "last_price": 652.7,
+      "history": [
+        "-1.87%"
+      ]
+    },
+    "MRVL": {
+      "last_price": 143.01,
+      "history": [
+        "-2.58%"
+      ]
+    },
+    "MSTR": {
+      "last_price": 65.4,
+      "history": [
+        "+1.55%"
+      ]
+    },
+    "IREN": {
+      "last_price": 13.04,
+      "history": [
+        "-2.32%"
+      ]
+    },
+    "SNDK": {
+      "last_price": 86.17,
+      "history": [
+        "-3.83%"
+      ]
+    },
+    "INTC": {
+      "last_price": 54.06,
+      "history": [
+        "-2.33%"
+      ]
+    },
+    "ASML": {
+      "last_price": 1291.45,
+      "history": [
+        "-2.87%"
+      ]
+    },
+    "SKHY": {
+      "last_price": 126.38,
+      "history": [
+        "-1.07%"
+      ]
+    },
+    "SPCX": {
+      "last_price": 132.49,
+      "history": [
+        "-1.95%"
+      ]
+    },
+    "RKLB": {
+      "last_price": 56.2,
+      "history": [
+        "-1.65%"
+      ]
+    }
+  },
   "regular_tickers": {},
   "afterhours_tickers": {},
   "crypto_tickers": {
@@ -107174,18 +107253,54 @@
     "link_https://finance.yahoo.com/technology/ai/articles/zscaler-unveils-innovations-secure-agentic-080100337.html",
     "title_zscalerunveilsnewinnovationstosecuretheagenticenterprise_2026-12-09",
     "link_https://stocktwits.com/news-articles/markets/equity/gamestop-dumps-entire-bitcoin-treasury-sells-329m-in-btc-retail-investors-ask-why/cN5jF62R9vM?.tsrc=rss",
-    "title_gamestopdumpsitsentirebitcointreasurysells329minbtcnearly20belowpurchasepriceretailinvestorsaskwhyitsoldataloss_2026-12-09"
+    "title_gamestopdumpsitsentirebitcointreasurysells329minbtcnearly20belowpurchasepriceretailinvestorsaskwhyitsoldataloss_2026-12-09",
+    "link_https://finance.yahoo.com/news/rio-tinto-plans-2-9bn-083316867.html",
+    "title_riotintoplans29bninvestmenttoextendkennecottto2041_2026-12-09",
+    "link_https://finance.yahoo.com/markets/crypto/articles/wall-street-catching-tokenized-stocks-080858305.html",
+    "title_wallstreetiscatchinguptotokenizedstockswhatwillwininvestorsin2027_2026-12-09",
+    "link_https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-welcomes-state-ai-083641271.html",
+    "title_anthropicceowelcomesnewstateaisafetybillsseespromisingsafeguardsbutreservesposition_2026-12-09",
+    "link_https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-nvidia-collaborate-084935347.html",
+    "title_nokiasktelecomnvidiacollaborateonainativenetworks6gdevelopment_2026-12-09",
+    "link_https://finance.yahoo.com/markets/world-indices/articles/european-shares-tread-water-ahead-083524413.html",
+    "title_europeansharestreadwateraheadoffeddotplotandecbscomments_2026-12-09",
+    "link_https://finance.yahoo.com/markets/options/articles/kalshi-trader-made-nearly-1-083008118.html",
+    "title_kalshitradermadenearly1millionbettingonjensenhuangsreturnnowheseesteslaspacexmergertalksresuming_2026-12-09",
+    "link_https://finance.yahoo.com/news/hallador-approves-fid-460mw-turtle-084714847.html",
+    "title_halladorapprovesfidfor460mwturtlecreekgasplantinindiana_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/tesla-insider-sold-shares-worth-083757910.html",
+    "title_teslainsidersoldsharesworth1056782accordingtoarecentsecfiling_2026-12-09",
+    "link_https://finance.yahoo.com/news/slb-wins-contracts-chevron-ventures-083058498.html",
+    "title_slbwinscontractsforchevronventuresvenezueladrillingplans_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-fair-value-081053560.html",
+    "title_adobeadbestockfairvalueedgeslowerasanalystssplitongrowthrisks_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-worth-more-recent-081407935.html",
+    "title_isblackrockblkworthmoreafteritsrecentexpansionmoves_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/palantir-pltr-stock-looks-expensive-081139485.html",
+    "title_palantirpltrstocklooksexpensiveevenwithstrongcashflowhopes_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-insider-sold-shares-085158955.html",
+    "title_crowdstrikeholdingsinsidersoldsharesworth5165859accordingtoarecentsecfiling_2026-12-09",
+    "link_https://finance.yahoo.com/technology/ai/articles/samsung-buy-modexus-solutions-14-082927034.html",
+    "title_samsungtobuymodexussolutionsfor145blninaidatacentrepush_2026-12-09",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-did-sk-hynix-nasdaqgs-081227505.html",
+    "title_whydidskhynixnasdaqgsskhymovetoday_2026-12-09",
+    "link_https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-is-quietly-buying-zcash-calls-it-high-beta-bitcoin-and-plans-to-fire-the-bazooka-after-fed-signal/cN5jYfxR9vy?.tsrc=rss",
+    "title_arthurhayesisquietlybuyingzcashcallsithighbetabitcoinandplanstofirethebazookaafterfedsignal_2026-12-09",
+    "link_https://finance.yahoo.com/markets/crypto/articles/metaplanet-tse-3350-makes-bitcoin-081443574.html?.tsrc=rss",
+    "title_metaplanettse3350makesbitcoinitstopreserveassetisthepremiumalreadytoohigh_2026-12-09",
+    "link_https://finance.yahoo.com/video/nvidia-fears-overshadow-fomc-market-081624026.html?.tsrc=rss",
+    "title_nvidiafearsovershadowthefomcmarketanalysis_2026-12-09"
   ],
   "stats_today": {
-    "news_dispatches": 61,
-    "price_fires": 1,
+    "news_dispatches": 72,
+    "price_fires": 14,
     "earnings_cards": 310,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 46919,
-    "price_fires": 15050,
+    "news_dispatches": 46930,
+    "price_fires": 15063,
     "earnings_cards": 1310,
     "options_radars": 1304,
     "options_setups": 31400
