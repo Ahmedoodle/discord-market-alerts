@@ -1,6 +1,6 @@
 {
   "stock_session_date": "2026-12-08",
-  "crypto_session_date": "2026-12-08",
+  "crypto_session_date": "2026-12-09",
   "premarket_tickers": {
     "SI=F": {
       "last_price": 45.305,
@@ -1339,9 +1339,10 @@
       ]
     },
     "SMCI": {
-      "last_price": 23.0,
+      "last_price": 22.71,
       "history": [
-        "+2.95%"
+        "+2.95%",
+        "+1.66%"
       ]
     },
     "BZ=F": {
@@ -1459,51 +1460,93 @@
       "history": [
         "-1.14%"
       ]
+    },
+    "TSLA": {
+      "last_price": 361.011,
+      "history": [
+        "-1.01%"
+      ]
+    },
+    "CRM": {
+      "last_price": 181.25,
+      "history": [
+        "-1.16%"
+      ]
+    },
+    "ORCL": {
+      "last_price": 95.92,
+      "history": [
+        "-1.30%"
+      ]
+    },
+    "PLTR": {
+      "last_price": 182.0,
+      "history": [
+        "-1.31%"
+      ]
+    },
+    "LRCX": {
+      "last_price": 186.85,
+      "history": [
+        "-1.12%"
+      ]
+    },
+    "MU": {
+      "last_price": 656.11,
+      "history": [
+        "-1.36%"
+      ]
+    },
+    "CRWD": {
+      "last_price": 253.1571,
+      "history": [
+        "-1.58%"
+      ]
+    },
+    "ARM": {
+      "last_price": 151.0,
+      "history": [
+        "-1.58%"
+      ]
+    },
+    "RBLX": {
+      "last_price": 67.7185,
+      "history": [
+        "-1.04%"
+      ]
+    },
+    "MSTR": {
+      "last_price": 63.75,
+      "history": [
+        "-1.01%"
+      ]
+    },
+    "IREN": {
+      "last_price": 13.1119,
+      "history": [
+        "-1.78%"
+      ]
+    },
+    "CBRS": {
+      "last_price": 94.81,
+      "history": [
+        "-1.43%"
+      ]
+    },
+    "SKHY": {
+      "last_price": 126.4,
+      "history": [
+        "-1.06%"
+      ]
+    },
+    "SPCX": {
+      "last_price": 133.5,
+      "history": [
+        "-1.20%"
+      ]
     }
   },
-  "crypto_tickers": {
-    "BTC-USD": {
-      "last_price": 47430.2,
-      "history": [
-        "+2.23%",
-        "-2.61%",
-        "-0.03%"
-      ]
-    },
-    "XRP-USD": {
-      "last_price": 0.7867,
-      "history": [
-        "+2.31%",
-        "+1.94%",
-        "-1.37%"
-      ]
-    },
-    "SOL-USD": {
-      "last_price": 60.66,
-      "history": [
-        "-3.52%",
-        "-4.03%",
-        "-3.72%",
-        "+1.73%"
-      ]
-    },
-    "LINK-USD": {
-      "last_price": 7.332,
-      "history": [
-        "-2.09%",
-        "-1.18%",
-        "-1.33%"
-      ]
-    },
-    "ETH-USD": {
-      "last_price": 1425.9,
-      "history": [
-        "-2.70%",
-        "-1.10%",
-        "-1.73%"
-      ]
-    }
-  },
+  "crypto_tickers": {},
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -108203,18 +108246,46 @@
     "link_https://www.fool.com/coverage/charts/2026/12/08/robinhood-markets-vs-interactive-brokers-interactive-brokers-had-higher-revenue-in-eight-of-eight-quarters/?.tsrc=rss",
     "title_robinhoodmarketsvsinteractivebrokersinteractivebrokershadhigherrevenueineightofeightquarters_2026-12-08",
     "link_https://finance.yahoo.com/technology/ai/articles/cracks-emerge-memory-supercycle-threats-223000366.html?.tsrc=rss",
-    "title_cracksemergeinmemorysupercycleafterthreatstoaidemand_2026-12-08"
+    "title_cracksemergeinmemorysupercycleafterthreatstoaidemand_2026-12-08",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nova-minerals-secures-russell-index-233600927.html",
+    "title_novamineralssecuresrussellindexinclusionasuscriticalmineralsstrategygatherspace_2026-12-08",
+    "link_https://finance.yahoo.com/energy/articles/eu-gas-storage-retreat-leaves-230000580.html",
+    "title_eugasstorageretreatleaveseuropeexposedtolngprices_2026-12-08",
+    "link_https://finance.yahoo.com/markets/stocks/articles/anthony-scaramucci-once-called-microsofts-223006984.html",
+    "title_anthonyscaramuccioncecalledmicrosofts300billionmarketcapridiculousnowsaysheknowsathingortwoaboutgettingmarketswrong_2026-12-08",
+    "link_https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html",
+    "title_appleaaplwhatisbehindthefreshattentiononthisstock_2026-12-08",
+    "link_https://finance.yahoo.com/markets/stocks/articles/1-metric-makes-nvidia-screaming-232002185.html",
+    "title_1metricthatmakesnvidiaascreamingbuyfor2027_2026-12-08",
+    "link_https://finance.yahoo.com/healthcare/articles/ulta-bets-big-700-billion-233300053.html",
+    "title_ultabetsbigon700billiontrendwithhelpfromcostcofavorite_2026-12-08",
+    "link_https://finance.yahoo.com/markets/stocks/articles/big-short-investor-michael-burry-231850466.html",
+    "title_bigshortinvestormichaelburryisbettingagainsttheyearshottestcybersecuritystocksshouldyousell_2026-12-08",
+    "link_https://finance.yahoo.com/markets/stocks/articles/charles-schwab-schw-prepares-23-232236590.html",
+    "title_charlesschwabschwpreparesfor23hourstocktradingonusexchanges_2026-12-08",
+    "link_https://finance.yahoo.com/markets/stocks/articles/synopsys-inc-q4-2026-earnings-233119664.html",
+    "title_synopsysincq42026earningsliveupdatesofsnpsearningscallstockforecast_2026-12-08",
+    "link_https://finance.yahoo.com/markets/stocks/articles/lululemon-ceo-heidi-o-neill-224932553.html",
+    "title_lululemonceoheidioneillsetscourseforthefuture_2026-12-08",
+    "link_https://www.fool.com/coverage/stock-market-today/2026/12/08/crypto-market-today-dec-8-bitcoin-holds-near-usd47-000-as-sec-unveils-major-crypto-proposal/?.tsrc=rss",
+    "title_cryptomarkettodaydec8bitcoinholdsnear47000assecunveilsmajorcryptoproposal_2026-12-08",
+    "link_https://www.thestreet.com/crypto/retail/hackers-demand-millions-in-bitcoin-from-kitkat-owner?.tsrc=rss",
+    "title_hackersdemandmillionsinbitcoinfromkitkatowner_2026-12-08",
+    "link_https://www.cryptoprowl.com/releases/gamestop-dumps-entire-btc-position-8295?.tsrc=rss",
+    "title_gamestopdumpsentirebtcposition_2026-12-08",
+    "link_https://finance.yahoo.com/markets/stocks/articles/higher-profits-dividend-raise-impact-232004900.html?.tsrc=rss",
+    "title_howhigherprofitsanddividendraisewillimpacttdbankstockinvestors_2026-12-08"
   ],
   "stats_today": {
-    "news_dispatches": 1121,
-    "price_fires": 360,
+    "news_dispatches": 1132,
+    "price_fires": 375,
     "earnings_cards": 310,
     "options_radars": 14,
     "options_setups": 1400
   },
   "stats_lifetime": {
-    "news_dispatches": 46753,
-    "price_fires": 15029,
+    "news_dispatches": 46764,
+    "price_fires": 15044,
     "earnings_cards": 1310,
     "options_radars": 1304,
     "options_setups": 31400
