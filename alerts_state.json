@@ -4,7 +4,20 @@
   "premarket_tickers": {},
   "regular_tickers": {},
   "afterhours_tickers": {},
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "BTC-USD": {
+      "last_price": 47700.98,
+      "history": [
+        "+2.08%"
+      ]
+    },
+    "LINK-USD": {
+      "last_price": 7.223,
+      "history": [
+        "+2.09%"
+      ]
+    }
+  },
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -110472,18 +110485,62 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/european-stocks-risk-lagging-u-113403934.html",
     "title_europeanstocksrisklaggingusequitiesin2027asaitraderecovers_2026-12-12",
     "link_https://finance.yahoo.com/technology/ai/articles/hawley-wants-one-data-center-090758612.html",
-    "title_hawleywantsaoneyeardatacentermoratoriumsofarlocalbanshavestalledjust23gwgoodnewsforvertiv_2026-12-12"
+    "title_hawleywantsaoneyeardatacentermoratoriumsofarlocalbanshavestalledjust23gwgoodnewsforvertiv_2026-12-12",
+    "link_https://finance.yahoo.com/markets/commodities/articles/top-3-canadian-lithium-stocks-121218032.html",
+    "title_top3canadianlithiumstockstowatchindecember2026_2026-12-12",
+    "link_https://finance.yahoo.com/markets/articles/ap-top-financial-news-7-050000921.html",
+    "title_aptopfinancialnewsat707amest_2026-12-12",
+    "link_https://finance.yahoo.com/markets/stocks/articles/mcdonald-became-dividend-king-consumer-121502737.html",
+    "title_mcdonaldsbecameadividendkingthisyearthisconsumerstockcouldjoinitin2027_2026-12-12",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-faces-headache-washington-121334539.html",
+    "title_nvidiastockfacesanewheadachefromwashingtonoverjensenhuang_2026-12-12",
+    "link_https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-7-120000018.html",
+    "title_marketbeatweekinreview1271211_2026-12-12",
+    "link_https://finance.yahoo.com/technology/ai/articles/ibms-quantum-pitch-now-comes-120300431.html",
+    "title_ibmsquantumpitchnowcomeswithanumber_2026-12-12",
+    "link_https://finance.yahoo.com/markets/crypto/articles/investors-poured-769-million-fidelitys-115051769.html",
+    "title_investorspoured769millionintofidelitysbitcoinetfthenthefedhiked_2026-12-12",
+    "link_https://finance.yahoo.com/m/6a4e9d73-0f08-34e6-b242-fb32e217477e/after-spacex-tesla-merger.html",
+    "title_afterspacexteslamergertalksfailmusksbiggestfansarefeelingbetrayed_2026-12-12",
+    "link_https://finance.yahoo.com/markets/stocks/articles/broadcom-just-proved-why-better-122301111.html",
+    "title_broadcomjustprovedwhyitsabetterbuythannvidiafor2027_2026-12-12",
+    "link_https://finance.yahoo.com/markets/stocks/articles/apollo-global-management-ties-executive-121213663.html",
+    "title_apolloglobalmanagementtiesexecutivepayto220sharepricerevampsearningsreporting_2026-12-12",
+    "link_https://finance.yahoo.com/technology/ai/articles/broadcom-ai-revenue-goes-something-115044876.html",
+    "title_broadcomsairevenuegoesfromsomethinglike125billionto230billionplusperstephanielinkcanitdeliver_2026-12-12",
+    "link_https://finance.yahoo.com/markets/stocks/articles/amd-slid-since-october-why-105111751.html",
+    "title_amdhasslidsinceoctoberwhycitistillsees71upsideaftercuttingitstarget_2026-12-12",
+    "link_https://finance.yahoo.com/markets/stocks/articles/stephanie-says-don-t-sell-121732473.html",
+    "title_stephanielinksaysdontselltargetaftergoldmansdowngrade_2026-12-12",
+    "link_https://finance.yahoo.com/m/be63a84a-60a2-36c8-8670-b2bf157cabfa/cream-puffs%2C-shrimp-chips%2C.html",
+    "title_creampuffsshrimpchipsandmassivelinesinsidechinasfreshsnackcraze_2026-12-12",
+    "link_https://finance.yahoo.com/markets/stocks/articles/hedge-funds-resume-global-equity-115900419.html",
+    "title_hedgefundsresumeglobalequitybuyingafterfiveweeksasshortcoveringdrivesinflows_2026-12-12",
+    "link_https://finance.yahoo.com/technology/ai/articles/top-artificial-intelligence-ai-stock-115602132.html",
+    "title_mytopartificialintelligenceaistocktobuyindecemberisthisincrediblycheapinfrastructureproviderhintitisntmicronornvidia_2026-12-12",
+    "link_https://finance.yahoo.com/markets/stocks/articles/l3harris-general-dynamics-lockheed-martin-120000208.html",
+    "title_l3harrisgeneraldynamicslockheedmartinlandover15binpentagondealsbutsharesremainflatalookatthisweeksdefensecontracts_2026-12-12",
+    "link_https://finance.yahoo.com/energy/articles/baker-hughes-bkr-lands-major-120937781.html",
+    "title_bakerhughesbkrlandsmajorlngcanadaorderisthestockstilltradingatadiscount_2026-12-12",
+    "link_https://www.fool.com/investing/2026/12/12/bitcoin-at-usd50-000-is-ai-a-real-threat-to-its-encryption/?.tsrc=rss",
+    "title_bitcoinat50000isaiarealthreattoitsencryption_2026-12-12",
+    "link_https://unchainedcrypto.com/why-freezing-satoshis-1-1m-btc-is-the-wrong-fix-says-david-nage/?.tsrc=rss",
+    "title_whyfreezingsatoshis11mbtcisthewrongfixsaysdavidnage_2026-12-12",
+    "link_https://stocktwits.com/news-articles/markets/cryptocurrency/citi-bitcoin-crash-mirrors-past-bear-markets-warning-four-year-cycle/cN5qhuPR9zi?.tsrc=rss",
+    "title_citisaysbitcoinslatestcrashmirrorspastbearmarketsbutwarnsagainstrelyingonthefouryearcycle_2026-12-12",
+    "link_https://www.fool.com/investing/2026/12/12/social-security-s-retirement-fund-could-run-short-in-2032-here-s-the-overlooked-reason-why/?.tsrc=rss",
+    "title_socialsecuritysretirementfundcouldrunshortin2032herestheoverlookedreasonwhy_2026-12-12"
   ],
   "stats_today": {
-    "news_dispatches": 24,
-    "price_fires": 0,
+    "news_dispatches": 42,
+    "price_fires": 2,
     "earnings_cards": 310,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 47726,
-    "price_fires": 15314,
+    "news_dispatches": 47744,
+    "price_fires": 15316,
     "earnings_cards": 1310,
     "options_radars": 1313,
     "options_setups": 32300
