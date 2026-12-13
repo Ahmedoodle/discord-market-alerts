@@ -1,10 +1,23 @@
 {
-  "stock_session_date": "2026-12-12",
+  "stock_session_date": "2026-12-13",
   "crypto_session_date": "2026-12-13",
   "premarket_tickers": {},
   "regular_tickers": {},
   "afterhours_tickers": {},
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "BTC-USD": {
+      "last_price": 48514.69,
+      "history": [
+        "+2.24%"
+      ]
+    },
+    "ETH-USD": {
+      "last_price": 1489.37,
+      "history": [
+        "+2.16%"
+      ]
+    }
+  },
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -111148,18 +111161,22 @@
     "link_https://finance.yahoo.com/markets/crypto/articles/michael-saylor-fires-back-bitcoin-042252968.html",
     "title_michaelsaylorfiresbackatbitcoinquantumalarmistspanicwillmakebtcstronger_2026-12-12",
     "link_https://finance.yahoo.com/markets/stocks/articles/3-canadian-dividend-stocks-yields-041013439.html?.tsrc=rss",
-    "title_3canadiandividendstockswithyieldsover2towatch_2026-12-12"
+    "title_3canadiandividendstockswithyieldsover2towatch_2026-12-12",
+    "link_https://finance.yahoo.com/markets/commodities/articles/3-gold-mining-stocks-return-041238737.html",
+    "title_3goldminingstockswithreturnonequityover25_2026-12-12",
+    "link_https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-nears-major-033004600.html",
+    "title_elonmusksteslanearsmajoreuropebreakthroughaseupreparescrucialfsdvotenextweekgermantransportministerreportedlyexpectsdecisionincomingdays_2026-12-12"
   ],
   "stats_today": {
-    "news_dispatches": 268,
-    "price_fires": 5,
+    "news_dispatches": 0,
+    "price_fires": 2,
     "earnings_cards": 310,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
     "news_dispatches": 47970,
-    "price_fires": 15319,
+    "price_fires": 15321,
     "earnings_cards": 1310,
     "options_radars": 1313,
     "options_setups": 32300
