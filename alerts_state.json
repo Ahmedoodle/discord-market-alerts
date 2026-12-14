@@ -1,10 +1,17 @@
 {
-  "stock_session_date": "2026-12-13",
+  "stock_session_date": "2026-12-14",
   "crypto_session_date": "2026-12-14",
   "premarket_tickers": {},
   "regular_tickers": {},
   "afterhours_tickers": {},
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "BTC-USD": {
+      "last_price": 47336.84,
+      "history": [
+        "-2.23%"
+      ]
+    }
+  },
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -111954,18 +111961,36 @@
     "link_https://stocktwits.com/news-articles/markets/cryptocurrency/cathie-wood-bitcoin-ai-security-gap-neha-narula-cryptography/cN5v16rR9CO?.tsrc=rss",
     "title_bitcoinsaisecuritygapcathiewoodbacksmitresearchersconcernscoinbasesarmstrongbacksupgrades_2026-12-13",
     "link_https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/?.tsrc=rss",
-    "title_isshopifystockabuyafteritsbiggest1daygainsinceaugust_2026-12-13"
+    "title_isshopifystockabuyafteritsbiggest1daygainsinceaugust_2026-12-13",
+    "link_https://finance.yahoo.com/markets/commodities/articles/gold-slips-stronger-dollar-hawkish-043026615.html",
+    "title_goldslipsasstrongerdollarhawkishfedoutlookweigh_2026-12-13",
+    "link_https://finance.yahoo.com/energy/articles/chevron-stock-2-oil-giants-042439259.html",
+    "title_chevronstockand2oilgiantswithcashflowleveragetocrudeprices_2026-12-13",
+    "link_https://finance.yahoo.com/markets/stocks/articles/technology-stock-big-winner-2026-042537203.html",
+    "title_thistechnologystockhasbeenabigwinnerin2026evenasthesectorstrugglestokeepup_2026-12-13",
+    "link_https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-043828733.html",
+    "title_bigshortinvestorsteveeismandoubtsdojwillinvestigatejensenhuangbutsaystoosoontocallbottominnvdastock_2026-12-13",
+    "link_https://finance.yahoo.com/markets/stocks/articles/amazon-just-reiterated-plan-deploy-043301880.html",
+    "title_amazonjustreiterateditsplantodeploy2millionmorenvidiagpushereswhatithinkofnvidiastocknow_2026-12-13",
+    "link_https://finance.yahoo.com/technology/ai/articles/caris-life-sciences-2-other-042335233.html",
+    "title_carislifesciencesand2otheraistockstowatch_2026-12-13",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nand-contracts-could-game-changer-042339956.html",
+    "title_nandcontractscouldbeagamechangerforsandiskstocksndk_2026-12-13",
+    "link_https://finance.yahoo.com/markets/stocks/articles/intel-intc-telling-investors-alleged-042245318.html",
+    "title_whatisintelintctellinginvestorsaboutallegedgovernmentpressure_2026-12-13",
+    "link_https://www.fool.com/investing/2026/12/13/no-ai-disruption-this-moat-stock-is-up-23-during-the-nasdaq-correction/?.tsrc=rss",
+    "title_noaidisruptionthismoatstockisup23duringthenasdaqcorrection_2026-12-13"
   ],
   "stats_today": {
-    "news_dispatches": 308,
-    "price_fires": 2,
+    "news_dispatches": 9,
+    "price_fires": 1,
     "earnings_cards": 310,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 48278,
-    "price_fires": 15321,
+    "news_dispatches": 48287,
+    "price_fires": 15322,
     "earnings_cards": 1310,
     "options_radars": 1313,
     "options_setups": 32300
