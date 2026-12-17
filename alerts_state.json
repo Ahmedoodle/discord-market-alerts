@@ -1838,7 +1838,14 @@
       ]
     }
   },
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "LINK-USD": {
+      "last_price": 7.238,
+      "history": [
+        "+2.75%"
+      ]
+    }
+  },
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -122568,18 +122575,24 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/prediction-heres-2-500-investment-025001175.html",
     "title_predictionhereswhata2500investmentinarcheraviationwillbeworthin5yearsnowthatitowns3boeingbusinesses_2026-12-16",
     "link_https://finance.yahoo.com/markets/stocks/articles/leidos-holdings-ldos-supports-missile-021445093.html",
-    "title_leidosholdingsldossupportsmissiletestsisthestockstillcheap_2026-12-16"
+    "title_leidosholdingsldossupportsmissiletestsisthestockstillcheap_2026-12-16",
+    "link_https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-loads-030827163.html",
+    "title_cathiewoodsarkinvestloadsuponabsistockforaseconddayoffloadsnvdaamznmetapltrshop_2026-12-16",
+    "link_https://finance.yahoo.com/markets/stocks/articles/apple-just-picked-micron-memory-030302543.html",
+    "title_applejustpickedmicrontomakememorychipsinvirginiahereswhatthedealisactuallyworthtomicronstock_2026-12-16",
+    "link_https://finance.yahoo.com/markets/stocks/articles/jim-cramer-presses-starbucks-ceo-030300145.html",
+    "title_jimcramerpressesstarbucksceoonanaggingcustomerproblem_2026-12-16"
   ],
   "stats_today": {
-    "news_dispatches": 1135,
-    "price_fires": 431,
+    "news_dispatches": 1138,
+    "price_fires": 432,
     "earnings_cards": 310,
     "options_radars": 14,
     "options_setups": 1400
   },
   "stats_lifetime": {
-    "news_dispatches": 51768,
-    "price_fires": 16489,
+    "news_dispatches": 51771,
+    "price_fires": 16490,
     "earnings_cards": 1310,
     "options_radars": 1353,
     "options_setups": 36300
