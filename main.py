@@ -69,7 +69,7 @@ STOCK_ETF_WATCHLIST = [
     "RTX", "SPGI", "T", "BLK", "ELV", "SYK", "PLTR", "MDLZ", "TJX", "BSX",
     "PGR", "DE", "VRTX", "SBUX", "AXP", "MMC", "BA", "PANW", "LRCX", "ETN",
     "ADP", "MU", "REGN", "LMT", "CB", "GILD", "ADI", "MDT", "CI", "SCHW",
-    "CVS", "KLAC", "FI", "SNPS", "CDNS", "MO", "CRWD", "ICE", "ABNB", "WM",
+    "CVS", "KLAC", "FI", "SNPS", "CDNS", "MO", "CRWD", "ICE", "ABNB", "WM",  "ANT", "CRWV", "NBIS",
 
     # --- Nasdaq 100 Additions & High-Beta Growth ---
     "TMUS", "MELI", "PYPL", "MAR", "CSX", "CTAS", "ORLY", "NXPI", "PCAR", "WBD",
