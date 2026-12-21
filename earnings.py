@@ -29,7 +29,7 @@ CHUNK_SIZE = 15  # Maximum safe entries per Discord embed
 
 # Your Curated Watchlist
 WATCHLIST = [
-    "NVDA", "AMD", "MU", "INTC", "AVGO", "ASML", "IBM", "TSLA", "ANT", 
+    "NVDA", "AMD", "MU", "INTC", "AVGO", "ASML", "IBM", "TSLA", "ANT", "CRWV", "NBIS", 
     "RKLB", "PLTR", "META", "ORCL", "RBLX", "MSTR", "IREN", "SHOP.TO"
 ]
 
