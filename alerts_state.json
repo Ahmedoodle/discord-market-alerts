@@ -1,44 +1,10 @@
 {
   "stock_session_date": "2026-12-20",
-  "crypto_session_date": "2026-12-20",
+  "crypto_session_date": "2026-12-21",
   "premarket_tickers": {},
   "regular_tickers": {},
   "afterhours_tickers": {},
-  "crypto_tickers": {
-    "BTC-USD": {
-      "last_price": 46985.81,
-      "history": [
-        "+2.82%"
-      ]
-    },
-    "SOL-USD": {
-      "last_price": 58.81,
-      "history": [
-        "+4.38%",
-        "-2.23%"
-      ]
-    },
-    "LINK-USD": {
-      "last_price": 7.818,
-      "history": [
-        "-2.07%",
-        "+0.35%",
-        "-1.01%"
-      ]
-    },
-    "ETH-USD": {
-      "last_price": 1543.38,
-      "history": [
-        "-2.00%"
-      ]
-    },
-    "XRP-USD": {
-      "last_price": 0.7812,
-      "history": [
-        "-2.14%"
-      ]
-    }
-  },
+  "crypto_tickers": {},
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -127926,17 +127892,27 @@
     "link_https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html",
     "title_dowjonesfuturesriseafterbigmarketrallycrowdstriketeslaspacexamong17buys_2026-12-20",
     "link_https://finance.yahoo.com/markets/stocks/articles/musk-tesla-self-driving-incredible-225204855.html",
-    "title_muskteslaselfdrivingisincrediblejoeroganjustgavefsdtheadcampaignteslaneverpaidfor_2026-12-20"
+    "title_muskteslaselfdrivingisincrediblejoeroganjustgavefsdtheadcampaignteslaneverpaidfor_2026-12-20",
+    "link_https://finance.yahoo.com/markets/commodities/articles/billionaire-ray-dalio-called-gold-234400321.html",
+    "title_billionaireraydaliocalledgoldriskreducingandreturnenhancingin2019100000ingoldthenisnowabout252000anditbarelyslippedinthe2020crash_2026-12-20",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-procter-gamble-pg-tracking-231100577.html",
+    "title_whyisproctergamblepgtrackinginfluencercontenttosales_2026-12-20",
+    "link_https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-falls-weak-231036946.html",
+    "title_sandisksndkstockfallsasweaknandoutlookhitschipsector_2026-12-20",
+    "link_https://finance.yahoo.com/markets/stocks/articles/baker-hughes-bkr-schedules-m-231035577.html",
+    "title_bakerhughesbkrschedulesmandacallthatcouldreshapeitsbusiness_2026-12-20",
+    "link_https://finance.yahoo.com/markets/article/musk-says-spacexs-starship-flight-delay-is-prudent-eyes-monday-attempt-234412426.html",
+    "title_musksaysspacexsstarshipflightdelayisprudenteyesmondayattempt_2026-12-20"
   ],
   "stats_today": {
-    "news_dispatches": 215,
+    "news_dispatches": 217,
     "price_fires": 5,
     "earnings_cards": 310,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 54605,
+    "news_dispatches": 54607,
     "price_fires": 17385,
     "earnings_cards": 1310,
     "options_radars": 1382,
