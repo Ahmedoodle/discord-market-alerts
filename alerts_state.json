@@ -1476,7 +1476,26 @@
       ]
     }
   },
-  "afterhours_tickers": {},
+  "afterhours_tickers": {
+    "CL=F": {
+      "last_price": 84.49,
+      "history": [
+        "+3.11%"
+      ]
+    },
+    "NG=F": {
+      "last_price": 3.58,
+      "history": [
+        "+2.31%"
+      ]
+    },
+    "NQ=F": {
+      "last_price": 27791.25,
+      "history": [
+        "-1.37%"
+      ]
+    }
+  },
   "crypto_tickers": {
     "BTC-USD": {
       "last_price": 46320.88,
@@ -134275,18 +134294,22 @@
     "link_https://finance.yahoo.com/technology/ai/articles/five-customers-now-bring-half-201238861.html?.tsrc=rss",
     "title_fivecustomersnowbringinhalfofbroadcomsrevenue_2026-12-22",
     "link_https://finance.yahoo.com/video/spacex-recovers-entire-starship-rocket-201945978.html?.tsrc=rss",
-    "title_spacexrecoversentirestarshiprocketafterlaunch_2026-12-22"
+    "title_spacexrecoversentirestarshiprocketafterlaunch_2026-12-22",
+    "link_https://finance.yahoo.com/technology/ai/articles/nvidia-vs-broadcom-artificial-intelligence-205002550.html",
+    "title_nvidiavsbroadcomwhichartificialintelligenceaichipstockisthebetterbuyinto2027_2026-12-22",
+    "link_https://finance.yahoo.com/video/could-9-9-billion-bitcoin-210000115.html?.tsrc=rss",
+    "title_coulda99billionbitcoinoptionsexpiryonchristmasfuelvolatility_2026-12-22"
   ],
   "stats_today": {
-    "news_dispatches": 895,
-    "price_fires": 343,
+    "news_dispatches": 897,
+    "price_fires": 346,
     "earnings_cards": 310,
     "options_radars": 14,
     "options_setups": 1400
   },
   "stats_lifetime": {
-    "news_dispatches": 56563,
-    "price_fires": 18032,
+    "news_dispatches": 56565,
+    "price_fires": 18035,
     "earnings_cards": 1310,
     "options_radars": 1410,
     "options_setups": 42000
