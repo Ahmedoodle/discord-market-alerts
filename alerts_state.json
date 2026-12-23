@@ -1,7 +1,38 @@
 {
   "stock_session_date": "2026-12-23",
   "crypto_session_date": "2026-12-23",
-  "premarket_tickers": {},
+  "premarket_tickers": {
+    "SI=F": {
+      "last_price": 41.49,
+      "history": [
+        "+1.25%"
+      ]
+    },
+    "CL=F": {
+      "last_price": 82.48,
+      "history": [
+        "-2.21%"
+      ]
+    },
+    "BZ=F": {
+      "last_price": 89.22,
+      "history": [
+        "-4.98%"
+      ]
+    },
+    "NG=F": {
+      "last_price": 3.168,
+      "history": [
+        "-11.48%"
+      ]
+    },
+    "SPCX": {
+      "last_price": 152.08,
+      "history": [
+        "+1.15%"
+      ]
+    }
+  },
   "regular_tickers": {},
   "afterhours_tickers": {},
   "crypto_tickers": {
@@ -133492,18 +133523,34 @@
     "link_https://www.fool.com/investing/2026/12/23/greg-abel-s-berkshire-spent-usd308-4-million-on-delta-in-3-days-and-now-owns-more-than-10-of-the-airline/?.tsrc=rss",
     "title_gregabelsberkshirespent3084millionondeltain3daysandnowownsmorethan10oftheairline_2026-12-23",
     "link_https://finance.yahoo.com/markets/stocks/articles/drawing-attention-brookfield-infrastructure-partners-080751245.html?.tsrc=rss",
-    "title_whatisdrawingattentiontobrookfieldinfrastructurepartnersbip_2026-12-23"
+    "title_whatisdrawingattentiontobrookfieldinfrastructurepartnersbip_2026-12-23",
+    "link_https://finance.yahoo.com/markets/commodities/articles/3-forces-could-lift-gold-080000819.html",
+    "title_3forcescouldliftgoldin2027but3hurdlescomefirst_2026-12-23",
+    "link_https://finance.yahoo.com/energy/articles/venture-global-agrees-sell-thailand-083543199.html",
+    "title_ventureglobalagreestosellthailandspttnaturalgasfor20years_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-072600547.html",
+    "title_thezacksanalystbloghighlightsteslajjxpengandliauto_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-jpmorgan-073900321.html",
+    "title_thezacksanalystbloghighlightsjpmorganpalantircaterpillarkingswayandimmucell_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/3-numbers-microns-earnings-major-083102999.html",
+    "title_3numbersfrommicronsearningsthatareamajorwarningthatthestockmayhavealreadypeaked_2026-12-23",
+    "link_https://finance.yahoo.com/technology/ai/articles/jefferies-reiterates-anthropic-top-pick-082620606.html",
+    "title_jefferiesreiteratesanthropicastoppickafteropus56launch_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-altria-072700563.html",
+    "title_thezacksanalystbloghighlightsaltriajjsnackandolliesbargain_2026-12-23",
+    "link_https://stocktwits.com/news-articles/markets/equity/csco-stock-cisco-ai-opportunity-cyberattack-post-quantum-cryptocragy-tokens/cNdKLLLRae5?.tsrc=rss",
+    "title_cscostockheadsforbestyearsince2003ciscoproductchiefwarnsaiagentscouldpushcybersecurityintoalargermarketthancoding_2026-12-23"
   ],
   "stats_today": {
-    "news_dispatches": 53,
-    "price_fires": 0,
+    "news_dispatches": 56,
+    "price_fires": 5,
     "earnings_cards": 310,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 56809,
-    "price_fires": 18081,
+    "news_dispatches": 56812,
+    "price_fires": 18086,
     "earnings_cards": 1310,
     "options_radars": 1410,
     "options_setups": 42000
