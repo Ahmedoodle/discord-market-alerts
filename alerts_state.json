@@ -3,9 +3,10 @@
   "crypto_session_date": "2026-12-23",
   "premarket_tickers": {
     "SI=F": {
-      "last_price": 41.49,
+      "last_price": 41.06,
       "history": [
-        "+1.25%"
+        "+1.25%",
+        "+0.20%"
       ]
     },
     "CL=F": {
@@ -70,10 +71,11 @@
       ]
     },
     "ANSS": {
-      "last_price": 8.6295,
+      "last_price": 8.7205,
       "history": [
         "-1.47%",
-        "-2.60%"
+        "-2.60%",
+        "-1.57%"
       ]
     },
     "INTC": {
@@ -121,15 +123,17 @@
       ]
     },
     "MSTR": {
-      "last_price": 62.14,
+      "last_price": 60.88,
       "history": [
-        "+1.02%"
+        "+1.02%",
+        "-1.02%"
       ]
     },
     "NBIS": {
-      "last_price": 94.09,
+      "last_price": 92.57,
       "history": [
-        "+1.14%"
+        "+1.14%",
+        "-0.49%"
       ]
     },
     "CRWD": {
@@ -215,6 +219,54 @@
       "last_price": 108.14,
       "history": [
         "-1.24%"
+      ]
+    },
+    "SLV": {
+      "last_price": 36.7398,
+      "history": [
+        "-1.82%"
+      ]
+    },
+    "ETHA": {
+      "last_price": 34.06,
+      "history": [
+        "-1.16%"
+      ]
+    },
+    "AVGO": {
+      "last_price": 384.0,
+      "history": [
+        "-1.27%"
+      ]
+    },
+    "CAT": {
+      "last_price": 566.5,
+      "history": [
+        "-1.36%"
+      ]
+    },
+    "ETN": {
+      "last_price": 325.3737,
+      "history": [
+        "-1.23%"
+      ]
+    },
+    "ARM": {
+      "last_price": 184.79,
+      "history": [
+        "-1.25%"
+      ]
+    },
+    "SNDK": {
+      "last_price": 85.3678,
+      "history": [
+        "-1.13%"
+      ]
+    },
+    "SKHY": {
+      "last_price": 123.98,
+      "history": [
+        "-1.09%"
       ]
     }
   },
@@ -134234,18 +134286,116 @@
     "link_https://www.tikr.com/blog/cameco-just-gained-15-in-a-month-but-is-still-down-27-in-2026-did-november-mark-the-bottom?ref=yahoofinance&tlnk=yf-261223-f7wr47cx&.tsrc=rss",
     "title_camecojustgained15inamonthbutisstilldown27in2026didnovembermarkthebottom_2026-12-23",
     "link_https://finance.yahoo.com/technology/articles/bigcommerce-shopify-backup-optimum7-restores-130000751.html?.tsrc=rss",
-    "title_bigcommerceandshopifybackupbyoptimum7restoreseveryrecordabadimportchanged_2026-12-23"
+    "title_bigcommerceandshopifybackupbyoptimum7restoreseveryrecordabadimportchanged_2026-12-23",
+    "link_https://finance.yahoo.com/energy/articles/petrobras-acquires-remaining-50-stake-134312957.html",
+    "title_petrobrasacquiresremaining50stakeinoffshorebrazilassetssignsdealtoconstructp88fpsounit_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nog-stock-declines-13-3-124000661.html",
+    "title_nogstockdeclines13in3monthswhatshouldinvestorsdo_2026-12-23",
+    "link_https://finance.yahoo.com/energy/articles/evs-plug-hybrids-now-displace-134222029.html",
+    "title_evsandpluginhybridsnowdisplaceabout15millionbarrelsadayperjavierblasthatsaproblemforexxon_2026-12-23",
+    "link_https://finance.yahoo.com/technology/ai/articles/anthropic-opus-5-6-doubles-133608715.html",
+    "title_anthropicsopus56doublesopus55sscoreatthesametokenpricethatsaliftforanthropicspricingpower_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/spacex-historic-starship-catch-could-133218562.html",
+    "title_spacexshistoricstarshipcatchcouldunlockfasterlaunchesmorganstanleysaysalookatwallstreetstake_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/meta-just-gained-11-week-132600490.html",
+    "title_metajustgained11inaweekasaistocksbouncedtakeprofitsorbuymore_2026-12-23",
+    "link_https://finance.yahoo.com/markets/options/articles/park-edge-advisors-launch-park-133900377.html",
+    "title_parkedgeadvisorstolaunchtheparkedgeadaptiverisketfclosessection351exchangewindowforeligibleinvestorsonjanuary6th2027_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/tocvan-ventures-raises-ca-4-132721426.html",
+    "title_tocvanventuresraisesca42millionintotalafterclosingfinaltrancheofprivateplacement_2026-12-23",
+    "link_https://finance.yahoo.com/technology/ai/articles/meta-muse-rate-limited-literally-133304736.html",
+    "title_metasmuseisratelimitedliterallyoncosttoservecheaperchipswouldspeedmetaspayoff_2026-12-23",
+    "link_https://finance.yahoo.com/technology/ai/articles/analyst-sees-spacex-anthropic-benefiting-134820155.html",
+    "title_analystseesspacexanthropicbenefitingfromaicomputeboom_2026-12-23",
+    "link_https://finance.yahoo.com/technology/articles/rmx-industries-releases-2026-review-134600868.html",
+    "title_rmxindustriesreleases2026yearinreview_2026-12-23",
+    "link_https://finance.yahoo.com/energy/articles/elon-were-jim-cramer-backs-134500295.html",
+    "title_elonyouwererightjimcramerbacksmuskssolarplantopoweraiasthegridstrainscashinonthenextaiboom_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/amazon-vs-walmart-holiday-margins-133915496.html",
+    "title_amazonvswalmartholidaymarginsamznleadsonvaluationandecommercegrowth_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/bmo-raises-vistra-target-201-133719895.html",
+    "title_bmoraisesitsvistratargetto201isitstilltoolow_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/whats-one-risk-amazon-stock-132002992.html",
+    "title_whatstheoneriskamazonstockinvestorsshouldknow_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/apple-iphone-sales-ai-prospects-133000792.html",
+    "title_applesiphonesalesandaiprospectskeepyorkvilleat400_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-did-coherent-stock-move-133036264.html",
+    "title_whydidcoherentstockmoveontuesday_2026-12-23",
+    "link_https://finance.yahoo.com/healthcare/articles/icu-medical-participate-45th-annual-133000934.html",
+    "title_icumedicaltoparticipateinthe45thannualjpmorganhealthcareconference_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/palantir-soars-16-week-jpmorgan-132037444.html",
+    "title_palantirsoars16inaweekasjpmorganpicksitfor2027michaelburrycallsitsvaluationlaughablewhosright_2026-12-23",
+    "link_https://finance.yahoo.com/healthcare/articles/gilead-gild-stock-zenddmya-challenge-132705982.html",
+    "title_gileadgildstockcanzenddmyachallengecarvykti_2026-12-23",
+    "link_https://finance.yahoo.com/healthcare/articles/mark-cuban-says-hospitals-being-123004073.html",
+    "title_markcubansayshospitalsarebeingturnedintosubprimelendersbyamericashealthinsurancesystemifsomeonecantaffordtheirdeductible_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/could-rocket-lab-actually-climb-125140659.html",
+    "title_couldrocketlabactuallyclimb78orisbankofamericatotallywrong_2026-12-23",
+    "link_https://finance.yahoo.com/technology/ai/articles/rackspace-440-million-ai-bet-134500550.html",
+    "title_rackspaces440millionaibetcouldbeitstickettoacomeback_2026-12-23",
+    "link_https://finance.yahoo.com/technology/ai/articles/warning-nvidia-schumer-calls-13-134245541.html",
+    "title_warningfornvidiaschumercallsits13billionhuggingfacedealabidtobethesingulardominantforce_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-133315249.html",
+    "title_trumpsaysthechinachipbillcouldsendchipstocksdownverysubstantially_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/why-slice-coca-cola-steadies-134004801.html",
+    "title_whyasliceofcocacolasteadiesatechportfolio_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/dates-could-move-starbucks-stock-134004083.html",
+    "title_whichdatescouldmovestarbucksstockmost_2026-12-23",
+    "link_https://finance.yahoo.com/technology/ai/articles/trendforce-cuts-ai-server-growth-133010052.html",
+    "title_trendforcecutsaiservergrowthforecastwarnsofriskstooracle_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/cat-vs-caterpillar-leads-value-134525003.html",
+    "title_catvsdecaterpillarleadsonvalueheadinginto2027_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/varun-beverages-pulls-dairibord-deal-132545119.html",
+    "title_varunbeveragespullsoutofdairiborddeal_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/invested-1000-texas-instruments-decade-123003222.html",
+    "title_ifyouinvested1000intexasinstrumentsadecadeagothisishowmuchitdbeworthnow_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/dz-bank-wrong-verizon-wall-134051064.html",
+    "title_isdzbankwrongtogiveuponverizonwallstreetstillsees50_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/phillip-securities-1-800-target-134442610.html",
+    "title_phillipsecurities1800targetsaysmicronsselloffwenttoofar_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/two-memory-cycles-one-verdict-133720489.html",
+    "title_twomemorycyclesoneverdictowningmicronorsandiskintoq22027_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/navitas-semiconductor-just-gained-18-130702780.html",
+    "title_navitassemiconductorjustgained18inamonthtakeprofitsorbuymore_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/congress-sends-match-act-trump-133801261.html",
+    "title_congresssendsthematchacttotrumpbyavetoproofmarginthatsbadnewsforasmlschinasales_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/altria-announces-best-final-offer-133800417.html",
+    "title_altriaannouncesbestandfinalofferforimperialbrandsplc_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/invested-1000-analog-devices-decade-123002898.html",
+    "title_ifyouinvested1000inanalogdevicesadecadeagothisishowmuchitdbeworthnow_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/next-rocket-lab-stock-drop-134004620.html",
+    "title_whatnextforrocketlabstockafterthedrop_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nyse-celebrates-recent-launch-23-135500161.html",
+    "title_nysecelebratesrecentlaunchof235tradingonnysearcanysecontentupdate_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nu-holdings-expands-credit-exposure-124500478.html",
+    "title_nuholdingsexpandscreditexposurewillassetqualityhold_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-rally-china-135710253.html",
+    "title_rareearthstocksrallyonchinacurbfearswhichsetupsstandout_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/dollar-tree-vs-dollar-general-134348000.html",
+    "title_dollartreevsdollargeneralmarginsvaluationandcashflowcompared_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/history-says-biggest-ipos-struggle-135002776.html",
+    "title_historysaysthebiggestiposstruggleinyear1spacexisbacknearits135ipopricehereswhatiddo_2026-12-23",
+    "link_https://finance.yahoo.com/technology/articles/musk-spacex-soon-exceed-2m-134823022.html",
+    "title_muskspacexwillsoonexceed2mphasedarraystarlinkterminalspermonthcanstarlinksignupbuyersthatfast_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/intel-58-slide-vs-rocket-132308750.html",
+    "title_intels58slidevsrocketlabs357bbackloghereswhichturnaroundbreaksfirstin2027_2026-12-23",
+    "link_https://finance.yahoo.com/video/bitcoin-etfs-are-on-track-for-their-first-year-of-net-outflows-140053206.html?.tsrc=rss",
+    "title_bitcoinetfsareontrackfortheirfirstyearofnetoutflows_2026-12-23",
+    "link_https://www.ccn.com/news/crypto/we-ai-fact-check-cryptos-biggest-calls-heading-into-2027/?.tsrc=rss",
+    "title_10000xrp1mbitcoinweaskedaitofactcheckcryptosbiggest2026calls_2026-12-23",
+    "link_https://finance.yahoo.com/technology/articles/ap-top-financial-news-12-050000802.html?.tsrc=rss",
+    "title_aptopfinancialnewsat842amest_2026-12-23"
   ],
   "stats_today": {
-    "news_dispatches": 277,
-    "price_fires": 40,
+    "news_dispatches": 318,
+    "price_fires": 52,
     "earnings_cards": 310,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 57033,
-    "price_fires": 18121,
+    "news_dispatches": 57074,
+    "price_fires": 18133,
     "earnings_cards": 1310,
     "options_radars": 1410,
     "options_setups": 42000
