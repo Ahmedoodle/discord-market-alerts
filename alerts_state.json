@@ -936,7 +936,14 @@
       ]
     }
   },
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "XRP-USD": {
+      "last_price": 0.7812,
+      "history": [
+        "+2.02%"
+      ]
+    }
+  },
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -136646,18 +136653,34 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/cme-vs-paypal-stock-better-035003242.html",
     "title_cmevspaypalwhichstockisabetterbuyfor2027_2026-12-23",
     "link_https://finance.yahoo.com/technology/ai/articles/ai-biggest-backers-warm-regulation-033044544.html",
-    "title_aisbiggestbackerswarmuptoregulationgerstnersaysneverbeenmorecooperationbetweenelondariosamsunderasaltmanseeksfederalagency_2026-12-23"
+    "title_aisbiggestbackerswarmuptoregulationgerstnersaysneverbeenmorecooperationbetweenelondariosamsunderasaltmanseeksfederalagency_2026-12-23",
+    "link_https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-u-spending-040802181.html",
+    "title_goldpricesmixedasusspendingdatafedrateoutlookkeepinvestorscautious_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/amazon-stock-vs-york-citys-042003187.html",
+    "title_amazonstockvsnewyorkcitysnewdeliverylawwhatinvestorsneedtoknow_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nvidia-could-mag-9s-best-041433005.html",
+    "title_nvidiacouldbethemag9sbestperformingstockinh12027genemunsterseesrevenuegrowthbeating75_2026-12-23",
+    "link_https://finance.yahoo.com/economy/policy/articles/xi-holds-cards-steve-hanke-031510953.html",
+    "title_xiholdsallthecardsstevehankesaystrumpknowsuswouldloseatradewarwithchinaoverchipexportbill_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/rivian-reports-fourth-quarter-deliveries-040502957.html",
+    "title_rivianreportsfourthquarterdeliveriesinearlyjanuaryheresthenumberthatwouldchangemymindaboutthestock_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/trump-thanks-air-india-buying-032213998.html",
+    "title_trumpthanksairindiaforbuyingboeingdreamlinerscallsplanemakeragreatamericancompany_2026-12-23",
+    "link_https://finance.yahoo.com/markets/stocks/articles/tsm-gets-9m-ark-vote-034858836.html",
+    "title_tsmgetsa9markvoteofconfidenceascathiewoodtrimsshopifyandanthropic_2026-12-23",
+    "link_https://stocktwits.com/news-articles/markets/equity/tom-lee-bitmine-188-million-compensation-package-retail-backlash-bmnr-stock/cNdk05zRa7X?.tsrc=rss",
+    "title_tomleedefends188mbitminepaypackagebutsecfilingrevealsmillionsincashawardswithoutperformancetargets_2026-12-23"
   ],
   "stats_today": {
-    "news_dispatches": 998,
-    "price_fires": 194,
+    "news_dispatches": 1004,
+    "price_fires": 195,
     "earnings_cards": 310,
     "options_radars": 13,
     "options_setups": 1300
   },
   "stats_lifetime": {
-    "news_dispatches": 57754,
-    "price_fires": 18275,
+    "news_dispatches": 57760,
+    "price_fires": 18276,
     "earnings_cards": 1310,
     "options_radars": 1423,
     "options_setups": 43300
