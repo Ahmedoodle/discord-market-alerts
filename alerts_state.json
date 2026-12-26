@@ -4,7 +4,14 @@
   "premarket_tickers": {},
   "regular_tickers": {},
   "afterhours_tickers": {},
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "SOL-USD": {
+      "last_price": 59.8,
+      "history": [
+        "-2.46%"
+      ]
+    }
+  },
   "holiday_announced_date": "2026-12-25",
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -138272,18 +138279,22 @@
     "link_https://finance.yahoo.com/technology/articles/lucid-sends-elon-musk-35-030300170.html",
     "title_lucidsendselonmuska35000carmessage_2026-12-25",
     "link_https://finance.yahoo.com/markets/stocks/articles/were-20s-id-build-portfolio-032002181.html",
-    "title_ifiwereinmy20sidbuildaportfolioaroundthese3growthstocks_2026-12-25"
+    "title_ifiwereinmy20sidbuildaportfolioaroundthese3growthstocks_2026-12-25",
+    "link_https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html",
+    "title_elonmusksnetworthnears1trillionagainasinvestorsmovepasttheteslaandspacexmerger_2026-12-25",
+    "link_https://www.thestreet.com/investing/warren-buffetts-successor-sends-a-357-billion-signal?.tsrc=rss",
+    "title_warrenbuffettssuccessorsendsa357billionsignal_2026-12-25"
   ],
   "stats_today": {
-    "news_dispatches": 257,
-    "price_fires": 6,
+    "news_dispatches": 258,
+    "price_fires": 7,
     "earnings_cards": 312,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 58706,
-    "price_fires": 18410,
+    "news_dispatches": 58707,
+    "price_fires": 18411,
     "earnings_cards": 1312,
     "options_radars": 1431,
     "options_setups": 44100
