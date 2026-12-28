@@ -4,7 +4,14 @@
   "premarket_tickers": {},
   "regular_tickers": {},
   "afterhours_tickers": {},
-  "crypto_tickers": {},
+  "crypto_tickers": {
+    "XRP-USD": {
+      "last_price": 0.7858,
+      "history": [
+        "-2.02%"
+      ]
+    }
+  },
   "holiday_announced_date": null,
   "seen_news_fingerprints": [
     "https://finance.yahoo.com/m/1d0d31f1-73c3-342e-8317-5183a5bdada5/trump-says-us-scaling-back.html",
@@ -139400,18 +139407,26 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/spacex-first-full-public-company-005002577.html",
     "title_spacexsfirstfullyearasapubliccompanystartsnowhereswhatitcouldbeworthbytheendof2027_2026-12-27",
     "link_https://www.fool.com/investing/2026/12/27/2-stocks-to-buy-right-now-and-hold-for-a-decade/?.tsrc=rss",
-    "title_2stockstobuyrightnowandholdforadecade_2026-12-27"
+    "title_2stockstobuyrightnowandholdforadecade_2026-12-27",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nike-doesn-t-expect-sales-192100105.html",
+    "title_nikedoesntexpectsalestogrowagainuntil2029whatitmeansifyoureholdingnkestockforacomeback_2026-12-27",
+    "link_https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html",
+    "title_3chipstockstiedtononchinaaidemandafternewusexportcurbs_2026-12-27",
+    "link_https://finance.yahoo.com/healthcare/articles/does-eli-lilly-lly-see-010437501.html",
+    "title_whatdoeselilillyllyseeinits18billiongeneticmedicinebet_2026-12-27",
+    "link_https://finance.yahoo.com/markets/stocks/articles/cathie-wood-trims-top-bet-010300373.html",
+    "title_cathiewoodtrimstopbetafter11billionmusksurge_2026-12-27"
   ],
   "stats_today": {
-    "news_dispatches": 218,
-    "price_fires": 5,
+    "news_dispatches": 221,
+    "price_fires": 6,
     "earnings_cards": 312,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 59146,
-    "price_fires": 18423,
+    "news_dispatches": 59149,
+    "price_fires": 18424,
     "earnings_cards": 1312,
     "options_radars": 1431,
     "options_setups": 44100
