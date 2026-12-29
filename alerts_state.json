@@ -1,7 +1,56 @@
 {
   "stock_session_date": "2026-12-29",
   "crypto_session_date": "2026-12-29",
-  "premarket_tickers": {},
+  "premarket_tickers": {
+    "SI=F": {
+      "last_price": 43.025,
+      "history": [
+        "+3.54%"
+      ]
+    },
+    "CL=F": {
+      "last_price": 80.91,
+      "history": [
+        "+1.28%"
+      ]
+    },
+    "BZ=F": {
+      "last_price": 88.77,
+      "history": [
+        "-1.53%"
+      ]
+    },
+    "NG=F": {
+      "last_price": 2.755,
+      "history": [
+        "-7.77%"
+      ]
+    },
+    "SLV": {
+      "last_price": 38.59,
+      "history": [
+        "+2.31%"
+      ]
+    },
+    "ANT": {
+      "last_price": 155.85,
+      "history": [
+        "+1.10%"
+      ]
+    },
+    "CRWV": {
+      "last_price": 58.82,
+      "history": [
+        "+1.78%"
+      ]
+    },
+    "IREN": {
+      "last_price": 14.13,
+      "history": [
+        "+1.15%"
+      ]
+    }
+  },
   "regular_tickers": {},
   "afterhours_tickers": {},
   "crypto_tickers": {
@@ -141428,18 +141477,38 @@
     "link_https://finance.yahoo.com/technology/articles/handwave-closes-2026-palm-payments-080000723.html",
     "title_handwavecloses2026withitspalmpaymentsplatformliveandbalticpilotsahead_2026-12-29",
     "link_https://beincrypto.com/russia-crypto-mining-law-5-year-prison/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-    "title_russiascryptomininglawhasa5yearprisontermfewminerswilleverseeit_2026-12-29"
+    "title_russiascryptomininglawhasa5yearprisontermfewminerswilleverseeit_2026-12-29",
+    "link_https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-rise-085209401.html",
+    "title_ftse100todaystocksriseafterchristmasbreakasoilfirms_2026-12-29",
+    "link_https://finance.yahoo.com/energy/articles/national-grid-submits-york-state-083520581.html",
+    "title_nationalgridsubmitsnewyorkstaterequestsfornewyorkrateupdates_2026-12-29",
+    "link_https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-3-other-big-072040761.html",
+    "title_stanleydruckenmillerand3otherbigfundsboughtbarrickminingits35belowitshighbargainortrap_2026-12-29",
+    "link_https://finance.yahoo.com/markets/stocks/articles/stocks-fall-another-10-etf-084002348.html",
+    "title_ifstocksfallanother10thisistheetfillcontinuetobuy_2026-12-29",
+    "link_https://finance.yahoo.com/technology/ai/articles/buzz-hpc-president-says-data-083554039.html",
+    "title_buzzhpcpresidentsaysdatacenterdepositsforaitenantshavetripledinthreemonths_2026-12-29",
+    "link_https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-gave-nvidia-082002993.html",
+    "title_elonmuskjustgavenvidiaandspacexinvestorsgreatnewsfor2027_2026-12-29",
+    "link_https://finance.yahoo.com/markets/stocks/articles/market-chatter-jpmorgan-facilitates-747-084635014.html",
+    "title_marketchatterjpmorganfacilitates747millionzainpaymenttosyria_2026-12-29",
+    "link_https://finance.yahoo.com/markets/stocks/articles/investors-dumped-travel-tourism-cruise-085002068.html",
+    "title_investorsdumpedtraveltourismandcruisestockslikecarnivalafterthecubaattack_2026-12-29",
+    "link_https://beincrypto.com/bitrue-offers-80000-usdt-quantum-resistant/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+    "title_bitrueoffers80000usdtonquantumresistantcryptotowatchin2027_2026-12-29",
+    "link_https://cryptonews.com/news/llamarisk-aave-rseth-oseth-unwind-477m/?.tsrc=rss",
+    "title_llamariskproposesunwinding477mofrsethandosethloansonaave_2026-12-29"
   ],
   "stats_today": {
-    "news_dispatches": 31,
-    "price_fires": 2,
+    "news_dispatches": 39,
+    "price_fires": 10,
     "earnings_cards": 312,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 59943,
-    "price_fires": 18637,
+    "news_dispatches": 59951,
+    "price_fires": 18645,
     "earnings_cards": 1312,
     "options_radars": 1445,
     "options_setups": 45500
