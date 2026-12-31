@@ -633,9 +633,10 @@
       ]
     },
     "IVN.TO": {
-      "last_price": 6.51,
+      "last_price": 6.35,
       "history": [
-        "+6.72%"
+        "+6.72%",
+        "+4.10%"
       ]
     },
     "LUN.TO": {
@@ -1125,6 +1126,18 @@
       "last_price": 86.39,
       "history": [
         "-2.26%"
+      ]
+    },
+    "REGN": {
+      "last_price": 1026.56,
+      "history": [
+        "-2.05%"
+      ]
+    },
+    "CSX": {
+      "last_price": 49.07,
+      "history": [
+        "-2.11%"
       ]
     }
   },
@@ -148172,21 +148185,57 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/judge-halts-stock-perpetuals-finding-163642930.html",
     "title_ajudgehaltsstockperpetualsfindingtrumpscftclikelyoversteppedthatsasetbackforcoinbase_2026-12-31",
     "link_https://finance.yahoo.com/technology/articles/sk-hynix-just-ordered-another-171310658.html",
-    "title_skhynixjustorderedanother69billionofasmlmachines_2026-12-31"
+    "title_skhynixjustorderedanother69billionofasmlmachines_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/fed-now-lists-ai-spending-173207448.html",
+    "title_thefednowlistsanaispendingpullbackasarisktotheeconomyandnvidiastockisdown27_2026-12-31",
+    "link_https://finance.yahoo.com/energy/articles/oil-prices-surge-trump-reportedly-174957439.html",
+    "title_oilpricessurgeastrumpreportedlyconsidersmajorstrikesagainstiran_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-oil-174904667.html",
+    "title_updateusequityindexesfallasoilpricessurgeongeopoliticalconcerns_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-31-173925812.html",
+    "title_stockmarketmiddaydec31marketsslideasheadwindsmountcopperstocksgain_2026-12-31",
+    "link_https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-alphabet-stock-173002842.html",
+    "title_notnvidianotalphabetthisstockismytopholdingfortheaiera_2026-12-31",
+    "link_https://finance.yahoo.com/technology/ai/articles/microsoft-ai-chief-deeply-shaken-174243061.html",
+    "title_microsoftsaichiefisdeeplyshakenbywhatwereseeingthataddsregulatoryrisktomicrosoftsaispending_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/fund-liquidated-following-concerns-over-174138961.html",
+    "title_thefundliquidatedmicrosoftcorporationmsftfollowingconcernsoveraggressivedatacentercapexaccounting_2026-12-31",
+    "link_https://finance.yahoo.com/technology/articles/sector-tech-175009186.html",
+    "title_sectorupdatetech_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/ford-cut-recalls-2026-still-173447651.html",
+    "title_fordcutitsrecallsin2026andstillhadmorethananyotherautomaker_2026-12-31",
+    "link_https://finance.yahoo.com/technology/articles/amazon-says-next-leo-mission-174027397.html",
+    "title_amazonsaysnextleomissiontolaunchjan7_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/hedge-funds-bought-amd-dip-174546090.html",
+    "title_hedgefundsboughtamdsdipwhileretailfledwhy2027forcesarerating_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/hold-hims-hers-near-12-173946540.html",
+    "title_holdhimshersnear1230salesgrowthsoundscheapaftera69crashuntilyouseetheonemargintrapwreckingthestock_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/interviews-6-industry-leaders-helped-173954084.html",
+    "title_ayearininterviews6industryleaderswhohelpedexplainprivatemarketsin2026_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/datadog-vs-synopsys-tech-stock-174500256.html",
+    "title_datadogvssynopsyswhichtechstockisabetterbuyfor2027_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/prediction-tiny-ai-infrastructure-stock-173347174.html",
+    "title_predictionthistinyaiinfrastructurestockcouldbeabigwinnerin2027_2026-12-31",
+    "link_https://beincrypto.com/us-emergency-oil-reserve-legal-limit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+    "title_americasemergencyoilreservenearsalegallimit_2026-12-31",
+    "link_https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html?.tsrc=rss",
+    "title_watchtelsasoptimusgen3robotsfaceoffinasoccermatch_2026-12-31",
+    "link_https://www.tikr.com/blog/a-15-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261231-p6jx5j43&.tsrc=rss",
+    "title_a15billionfundboughtthese3dividendstockslastquarter_2026-12-31"
   ],
   "stats_today": {
-    "news_dispatches": 483,
-    "price_fires": 227,
+    "news_dispatches": 500,
+    "price_fires": 230,
     "earnings_cards": 312,
-    "options_radars": 7,
-    "options_setups": 700
+    "options_radars": 8,
+    "options_setups": 800
   },
   "stats_lifetime": {
-    "news_dispatches": 62104,
-    "price_fires": 19231,
+    "news_dispatches": 62121,
+    "price_fires": 19234,
     "earnings_cards": 1312,
-    "options_radars": 1480,
-    "options_setups": 49000
+    "options_radars": 1481,
+    "options_setups": 49100
   },
   "persistent_analytics": {
     "lifetime_total_messages": 2092,
