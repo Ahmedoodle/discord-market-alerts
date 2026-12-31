@@ -1,7 +1,80 @@
 {
   "stock_session_date": "2026-12-31",
   "crypto_session_date": "2026-12-31",
-  "premarket_tickers": {},
+  "premarket_tickers": {
+    "GC=F": {
+      "last_price": 3572.0,
+      "history": [
+        "+1.09%"
+      ]
+    },
+    "SI=F": {
+      "last_price": 42.4,
+      "history": [
+        "+5.28%"
+      ]
+    },
+    "CL=F": {
+      "last_price": 79.85,
+      "history": [
+        "+4.57%"
+      ]
+    },
+    "NG=F": {
+      "last_price": 2.714,
+      "history": [
+        "-1.24%"
+      ]
+    },
+    "SLV": {
+      "last_price": 38.06,
+      "history": [
+        "+4.50%"
+      ]
+    },
+    "IBIT": {
+      "last_price": 28.85,
+      "history": [
+        "+5.68%"
+      ]
+    },
+    "AMD": {
+      "last_price": 468.0,
+      "history": [
+        "-1.07%"
+      ]
+    },
+    "LRCX": {
+      "last_price": 173.59,
+      "history": [
+        "-1.28%"
+      ]
+    },
+    "MU": {
+      "last_price": 687.4979,
+      "history": [
+        "-1.54%"
+      ]
+    },
+    "MRVL": {
+      "last_price": 155.99,
+      "history": [
+        "-1.25%"
+      ]
+    },
+    "MRNA": {
+      "last_price": 264.89,
+      "history": [
+        "+1.93%"
+      ]
+    },
+    "MSTR": {
+      "last_price": 66.86,
+      "history": [
+        "+7.11%"
+      ]
+    }
+  },
   "regular_tickers": {},
   "afterhours_tickers": {},
   "crypto_tickers": {
@@ -145897,18 +145970,24 @@
     "link_https://finance.yahoo.com/markets/stocks/articles/boom-bubble-moderna-stock-soared-082002572.html",
     "title_boomorbubblemodernastockhassoared747in2026hereswhatitsvaluationsaysnow_2026-12-31",
     "link_https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-was-the-biggest-loser-of-2026-says-early-uber-investor-jason-calacanis/cN3G60DRaXs?.tsrc=rss",
-    "title_bitcoinwasthebiggestloserof2026saysearlyuberinvestorjasoncalacanisdoesntseeanotherrecordhigheveragain_2026-12-31"
+    "title_bitcoinwasthebiggestloserof2026saysearlyuberinvestorjasoncalacanisdoesntseeanotherrecordhigheveragain_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/company-news-dec-31-2026-072400777.html",
+    "title_companynewsfordec312026_2026-12-31",
+    "link_https://finance.yahoo.com/markets/stocks/articles/nvidias-business-strength-trump-support-083115826.html",
+    "title_nvidiasbusinessstrengthtrumpsupportandmountingprobeswallstreets2027pricetargetsshowa167chasm_2026-12-31",
+    "link_https://www.proactiveinvestors.com/companies/news/1104171/nativo-resources-jumps-as-first-cash-lands-for-peruvian-gold-plant-1104171.html?.tsrc=rss",
+    "title_nativoresourcesjumpsasfirstcashlandsforperuviangoldplant_2026-12-31"
   ],
   "stats_today": {
-    "news_dispatches": 46,
-    "price_fires": 1,
+    "news_dispatches": 48,
+    "price_fires": 13,
     "earnings_cards": 312,
     "options_radars": 0,
     "options_setups": 0
   },
   "stats_lifetime": {
-    "news_dispatches": 61667,
-    "price_fires": 19005,
+    "news_dispatches": 61669,
+    "price_fires": 19017,
     "earnings_cards": 1312,
     "options_radars": 1473,
     "options_setups": 48300
